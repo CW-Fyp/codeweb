@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Jana js/mcp-data.json (kod efek, animasi, komponen) untuk MCP Katalog, daripada halaman sebenar.
+"""Jana js/mcp-data.json (kod efek, animasi, komponen) dan js/mcp-rujukan.json (sumber luar, ralat) untuk MCP Katalog, daripada halaman sebenar.
    python3 tools/mcp_data.py          jana
    python3 tools/mcp_data.py --semak  gagal jika fail lapuk"""
 import functools, http.server, json, sys, threading
@@ -7,9 +7,12 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 R = Path(__file__).resolve().parent.parent
-KELUAR = R / 'js/mcp-data.json'
+KELUAR = [R / 'js/mcp-data.json', R / 'js/mcp-rujukan.json']
+DIR = {'api': 'API', 'aset': 'aset', 'ui': 'komponen UI', 'js': 'pustaka JavaScript', 'ai': 'alat AI'}
 KOMP = [('komponen-data', 'komponen-salin'), ('corak-data', 'corak-susun-atur'), ('layout-unik-data', 'layout-unik'),
-        ('prinsip-data', 'prinsip-animasi'), ('dashboard-data', 'dashboard-ui-lanjutan'), ('rtm-data', 'react-tailwind-motion')]
+        ('prinsip-data', 'prinsip-animasi'), ('dashboard-data', 'dashboard-ui-lanjutan'), ('rtm-data', 'react-tailwind-motion'), ('css-baharu-data', 'css-baharu')]
+RALAT = '''() => [...document.querySelectorAll('.rc')].map(a => ({nama: a.querySelector('h4 code').textContent.trim(), bahasa: a.dataset.c || '',
+  info: (a.querySelector('p')?.innerText || '').trim(), mesej: (a.querySelector('pre.ro')?.textContent || '').trim()}))'''
 
 EFEK = r'''() => [...document.querySelectorAll('article.fx')].map(a => ({
   nama: a.querySelector('h4').textContent.trim(), info: (a.querySelector('.info p')?.textContent || '').trim(),
@@ -49,9 +52,16 @@ def jana():
         g.goto(asal + 'robots.txt'); g.add_script_tag(path=str(R / 'js/banding-data.js'))
         tambah('komponen.banding', 'banding', [{'nama': i['nama'] + ' (CSS, Tailwind, Bootstrap)', 'info': i['nota'], 'kategori': 'Satu komponen, 3 cara', 'beban': '', 'anchor': '',
             'kod': {f'{c}_{k}': v for c in ('css', 'tw', 'bs') for k, v in i[c].items()}} for i in g.evaluate('() => window.BANDING')])
+        sumber = []
+        for f, jenis in DIR.items():
+            g.goto(asal + 'robots.txt'); g.add_script_tag(path=str(R / f'js/dir-{f}.js'))
+            d = g.evaluate('() => window.DIR'); kat = dict(d['cats'])
+            sumber += [{'nama': i[1], 'url': i[2], 'info': i[3], 'harga': i[4], 'tag': ' '.join(i[5] if len(i) > 5 and i[5] else []), 'nota': i[6] if len(i) > 6 else '',
+                        'jenis': jenis, 'kategori': kat.get(i[0], ''), 'laman': f'direktori-{f}.html'} for i in d['items'] if i[2].startswith('http')]
+        g.goto(asal + 'kamus-ralat.html', wait_until='load'); ralat = g.evaluate(RALAT)
         b.close()
     pelayan.shutdown()
-    return json.dumps(item, ensure_ascii=False, separators=(',', ':')) + '\n'
+    return [json.dumps(x, ensure_ascii=False, separators=(',', ':')) + '\n' for x in (item, {'sumber': sumber, 'ralat': ralat})]
 
 
 class Senyap(http.server.SimpleHTTPRequestHandler):
@@ -61,7 +71,7 @@ class Senyap(http.server.SimpleHTTPRequestHandler):
 if __name__ == '__main__':
     baru = jana()
     if '--semak' in sys.argv:
-        if not KELUAR.exists() or KELUAR.read_text() != baru: raise SystemExit('GAGAL js/mcp-data.json lapuk: python3 tools/mcp_data.py')
-        print('OK mcp-data.json terkini')
+        if any(not f.exists() or f.read_text() != b for f, b in zip(KELUAR, baru)): raise SystemExit('GAGAL data MCP lapuk: python3 tools/mcp_data.py')
+        print('OK data MCP terkini')
     else:
-        KELUAR.write_text(baru); print(len(json.loads(baru)), 'item,', len(baru.encode()) // 1024, 'KB')
+        for f, b in zip(KELUAR, baru): f.write_text(b); print(f.name, {k: len(v) for k, v in d.items()} if isinstance(d := json.loads(b), dict) else len(d), len(b.encode()) // 1024, 'KB')

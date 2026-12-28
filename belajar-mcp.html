@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belajar MCP: sambung Claude dengan sistem sendiri</title>
+<meta name="description" content="Fahami MCP dengan simulasi mesej, permainan izin dan kit PHP satu fail. Bina pelayan MCP sendiri di cPanel dan sambungkan ke Claude.">
+<meta name="theme-color" content="#f3f8ee">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<script src="js/tema.js?v=73"></script><link rel="stylesheet" href="css/tema-token.css?v=73">
+<link rel="stylesheet" href="css/main.css?v=73">
+<link rel="stylesheet" href="css/site.css?v=73">
+<link rel="stylesheet" href="css/belajar-anim.css?v=73">
+<link rel="stylesheet" href="css/belajar-core.css?v=73">
+<link rel="stylesheet" href="css/belajar-pages.css?v=73">
+<style>
+.sm{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}.sm li{border-radius:16px;padding:12px 16px;border:2px solid var(--line);background:var(--jW);max-width:min(100%,560px);min-width:0}.sm small{display:block;font-weight:700;color:var(--mut)}.sm p{margin:2px 0 8px}.sm pre.cd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}.sm-pelayan{justify-self:end}.sm-anda{background:var(--jP)!important}
+.sm-t{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}.gm-j{min-height:1.5em;margin:8px 0 0}
+.kod-p{max-height:520px;overflow:auto}
+</style>
+<link rel="stylesheet" href="css/tema.css?v=73">
+<!--seo--><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://kataloghtml.unisoc.cc/belajar-mcp.html"><meta property="og:type" content="article"><meta property="og:site_name" content="Katalog Web"><meta property="og:locale" content="ms_MY"><meta property="og:url" content="https://kataloghtml.unisoc.cc/belajar-mcp.html"><meta property="og:title" content="Belajar MCP: sambung Claude dengan sistem sendiri"><meta property="og:description" content="Fahami MCP dengan simulasi mesej, permainan izin dan kit PHP satu fail. Bina pelayan MCP sendiri di cPanel dan sambungkan ke Claude."><meta property="og:image" content="https://kataloghtml.unisoc.cc/img/og/belajar-mcp.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Belajar MCP: sambung Claude dengan sistem sendiri"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Belajar MCP: sambung Claude dengan sistem sendiri"><meta name="twitter:description" content="Fahami MCP dengan simulasi mesej, permainan izin dan kit PHP satu fail. Bina pelayan MCP sendiri di cPanel dan sambungkan ke Claude."><meta name="twitter:image" content="https://kataloghtml.unisoc.cc/img/og/belajar-mcp.png"><meta name="twitter:image:alt" content="Belajar MCP: sambung Claude dengan sistem sendiri"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Belajar MCP: sambung Claude dengan sistem sendiri", "description": "Fahami MCP dengan simulasi mesej, permainan izin dan kit PHP satu fail. Bina pelayan MCP sendiri di cPanel dan sambungkan ke Claude.", "url": "https://kataloghtml.unisoc.cc/belajar-mcp.html", "image": "https://kataloghtml.unisoc.cc/img/og/belajar-mcp.png", "inLanguage": "ms", "dateModified": "2026-12-28", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Katalog Web", "url": "https://kataloghtml.unisoc.cc/", "logo": "https://kataloghtml.unisoc.cc/icons/icon-512.png"}, "learningResourceType": "Tutorial", "educationalLevel": "Beginner", "isPartOf": {"@type": "WebSite", "name": "Katalog Web", "url": "https://kataloghtml.unisoc.cc/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Katalog Web", "item": "https://kataloghtml.unisoc.cc/"}, {"@type": "ListItem", "position": 2, "name": "Belajar MCP: sambung Claude dengan sistem sendiri", "item": "https://kataloghtml.unisoc.cc/belajar-mcp.html"}]}</script><!--/seo-->
+</head>
+<body>
+<div class="wrap bl"><header class="pg-head"><h1>Belajar MCP</h1><p>MCP membolehkan Claude menggunakan sistem anda: mencari dalam katalog, mengira harga, atau membaca laporan.</p></header>
+<div class="bar" style="justify-content:flex-start"><a class="chip" href="#s-1">Apa itu MCP</a><a class="chip" href="#s-2">Lihat mesejnya</a><a class="chip" href="#s-3">Beri izin</a><a class="chip" href="#s-4">Bina sendiri</a><a class="chip" href="#s-5">Keselamatan</a><a class="chip" href="#s-6">Kuiz</a></div>
+<section class="sec" id="s-1"><h2><span class="n">1</span>Apa itu MCP</h2><p class="lead">Bayangkan Claude sebagai pelanggan, dan pelayan MCP sebagai pelayan restoran yang membawa menu.</p><div class="crd"><div class="it"><h4>Menu ialah senarai alat</h4><p>Pelayan memberitahu apa yang boleh diminta, dan maklumat yang diperlukan.</p></div><div class="it"><h4>Pesanan ialah panggilan alat</h4><p>Claude memilih satu alat dan mengisi inputnya.</p></div><div class="it"><h4>Hidangan ialah hasil</h4><p>Dapur anda yang bekerja. Claude hanya nampak apa yang dihidangkan.</p></div></div><p>MCP ialah singkatan Model Context Protocol. Ia standard terbuka, jadi pelayan yang sama boleh digunakan oleh aplikasi AI lain yang menyokongnya.</p></section>
+<section class="sec" id="s-2"><h2><span class="n">2</span>Lihat mesej yang bergerak</h2><p class="lead">Pilih soalan, kemudian tekan butang untuk melihat setiap mesej. Ini simulasi, bukan panggilan sebenar.</p><div class="chips" id="sm-q"></div><ol class="sm" id="sm-l"></ol><div class="sm-t"><button type="button" class="bt" id="sm-n">Langkah seterusnya</button><span id="sm-k" translate="no"></span></div></section>
+<section class="sec" id="s-3"><h2><span class="n">3</span>Patut beri izin atau tidak?</h2><p class="lead">Anda mereka alat untuk kedai sendiri. Tentukan izin bagi setiap satu.</p><div class="crd" id="gm"></div><p class="tip" id="gm-m" hidden><span>Pilihan selamat anda:</span> <b></b></p></section>
+<section class="sec" id="s-4"><h2><span class="n">4</span>Bina pelayan sendiri</h2><p class="lead">Satu fail PHP, dua alat, tanpa pangkalan data. Sesuai untuk cPanel dengan PHP 8.2 ke atas.</p><ol><li><a href="php-kit/mcp-mula-php-kit.zip" download>Muat turun kit MCP</a> dan muat naik foldernya ke <code>public_html</code>.</li><li>Tukar data dalam <code>MENU</code> kepada data anda.</li><li>Uji dengan arahan di bawah.</li><li>Sambungkan di claude.ai seperti dalam <a href="sambung-claude.html">panduan sambungan</a>, tetapi guna alamat anda sendiri.</li></ol><pre class="cd" translate="no">curl -X POST https://domain-anda/mcp-mula/index.php \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'</pre><details><summary>Lihat kod penuh index.php</summary><pre class="cd kod-p" id="kod" translate="no" tabindex="0">&lt;?php
+// Pelayan MCP paling ringkas: dua alat, baca sahaja, tanpa pangkalan data. PHP 8.2+.
+declare(strict_types=1);
+ini_set('display_errors', '0');
+
+// 1. Data anda. Tukar kepada data sendiri, contohnya daripada pangkalan data.
+const MENU = ['laksa' =&gt; 9.50, 'nasi lemak' =&gt; 7.00, 'mi kolok' =&gt; 8.00, 'teh ais' =&gt; 3.00];
+
+// 2. Senarai alat yang Claude boleh nampak
+const ALAT = [
+    ['name' =&gt; 'cari_menu', 'description' =&gt; 'Cari makanan dan harga dalam menu kedai.',
+     'inputSchema' =&gt; ['type' =&gt; 'object', 'properties' =&gt; ['kata' =&gt; ['type' =&gt; 'string']], 'required' =&gt; ['kata']],
+     'annotations' =&gt; ['readOnlyHint' =&gt; true]],
+    ['name' =&gt; 'kira_jumlah', 'description' =&gt; 'Kira jumlah harga satu makanan ikut kuantiti.',
+     'inputSchema' =&gt; ['type' =&gt; 'object', 'properties' =&gt; ['makanan' =&gt; ['type' =&gt; 'string'], 'kuantiti' =&gt; ['type' =&gt; 'integer', 'minimum' =&gt; 1, 'maximum' =&gt; 100]], 'required' =&gt; ['makanan', 'kuantiti']],
+     'annotations' =&gt; ['readOnlyHint' =&gt; true]],
+];
+
+// 3. Kerja sebenar setiap alat. Semak input, jangan percaya terus.
+function jalankan(string $nama, array $a): string
+{
+    if ($nama === 'cari_menu' &amp;&amp; is_string($a['kata'] ?? null)) {
+        $jumpa = array_filter(MENU, fn($m) =&gt; str_contains($m, mb_strtolower(trim($a['kata']))), ARRAY_FILTER_USE_KEY);
+        return $jumpa ? implode("\n", array_map(fn($m, $h) =&gt; sprintf('%s: RM%.2f', $m, $h), array_keys($jumpa), $jumpa)) : 'Tiada dalam menu.';
+    }
+    if ($nama === 'kira_jumlah' &amp;&amp; is_string($a['makanan'] ?? null) &amp;&amp; is_int($a['kuantiti'] ?? null)) {
+        $harga = MENU[mb_strtolower($a['makanan'])] ?? null;
+        if ($harga === null || $a['kuantiti'] &lt; 1 || $a['kuantiti'] &gt; 100) throw new InvalidArgumentException('Makanan atau kuantiti tidak sah.');
+        return sprintf('Jumlah: RM%.2f', $harga * $a['kuantiti']);
+    }
+    throw new InvalidArgumentException('Alat atau input tidak sah.');
+}
+
+// 4. Bahasa MCP: terima JSON, pulangkan JSON
+function hantar(int $kod, ?array $isi = null): never
+{
+    http_response_code($kod);
+    header('Content-Type: application/json');
+    if ($isi !== null) echo json_encode($isi, JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR);
+    exit;
+}
+
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') hantar(405);
+$m = json_decode((string) file_get_contents('php://input', false, null, 0, 65536), true);
+if (!is_array($m) || !is_string($m['method'] ?? null)) hantar(400, ['error' =&gt; 'JSON tidak sah']);
+if (!isset($m['id'])) hantar(202); // pemberitahuan, tiada jawapan
+
+$p = is_array($m['params'] ?? null) ? $m['params'] : [];
+try {
+    $hasil = match ($m['method']) {
+        'initialize' =&gt; ['protocolVersion' =&gt; '2025-06-18', 'capabilities' =&gt; ['tools' =&gt; new stdClass], 'serverInfo' =&gt; ['name' =&gt; 'kedai-contoh', 'version' =&gt; '1.0.0']],
+        'ping' =&gt; new stdClass,
+        'tools/list' =&gt; ['tools' =&gt; ALAT],
+        'tools/call' =&gt; ['content' =&gt; [['type' =&gt; 'text', 'text' =&gt; jalankan((string) ($p['name'] ?? ''), (array) ($p['arguments'] ?? []))]]],
+        default =&gt; null,
+    };
+} catch (InvalidArgumentException $e) {
+    $hasil = ['content' =&gt; [['type' =&gt; 'text', 'text' =&gt; $e-&gt;getMessage()]], 'isError' =&gt; true];
+}
+hantar(200, ['jsonrpc' =&gt; '2.0', 'id' =&gt; $m['id']] + ($hasil === null ? ['error' =&gt; ['code' =&gt; -32601, 'message' =&gt; 'Tidak disokong']] : ['result' =&gt; $hasil]));</pre></details></section>
+<section class="sec" id="s-5"><h2><span class="n">5</span>Enam peraturan keselamatan</h2><div class="crd"><div class="it"><h4>Mula dengan baca sahaja</h4><p>Tambah alat yang menulis selepas anda yakin dengan yang membaca.</p></div><div class="it"><h4>Buat alat kecil</h4><p>“Cari menu” lebih selamat daripada “jalankan SQL”.</p></div><div class="it"><h4>Semak setiap input</h4><p>Hadkan jenis, panjang dan julat. Tolak yang lain dengan mesej jelas.</p></div><div class="it"><h4>Simpan rahsia di luar</h4><p>Kata laluan dan kunci API tidak patut muncul dalam hasil alat.</p></div><div class="it"><h4>Pasang log masuk bila perlu</h4><p>Data peribadi dan alat menulis perlukan OAuth.</p></div><div class="it"><h4>Buat backup sebelum menulis</h4><p>Kesilapan mesti boleh diundur.</p></div></div></section>
+<section class="sec" id="s-6"><h2><span class="n">6</span>Uji kefahaman</h2><div id="qz"></div></section>
+</div>
+<script src="js/site.js?v=73"></script><script src="js/belajar-core.js?v=73"></script><script src="js/belajar-mcp.js?v=73"></script>
+</body></html>

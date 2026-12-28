@@ -24,7 +24,7 @@ def alat(nama, **a):
 try:
     # protokol
     r = rpc('initialize', {'protocolVersion': '2025-06-18'})['result']; ok(r['protocolVersion'] == '2025-06-18' and r['serverInfo']['name'] == 'katalog-web', 'initialize')
-    L = rpc('tools/list')['result']['tools']; ok(len(L) == 4 and all(a['annotations']['readOnlyHint'] for a in L), 'senarai alat')
+    L = rpc('tools/list')['result']['tools']; ok(len(L) == 7 and all(a['annotations']['readOnlyHint'] for a in L), 'senarai alat')
     ok(minta(b'{"jsonrpc":"2.0","method":"notifications/initialized"}')[0] == 202, 'pemberitahuan'); ok(minta(kaedah='GET')[0] == 405, 'GET')
     ok('error' in rpc('resources/list'), 'kaedah tidak disokong'); ok(minta(b'bukan json')[0] == 400, 'json rosak'); ok(minta(b'[1]')[0] == 400, 'senarai')
     h = minta(kaedah='GET', laluan='/mcp/'); ok(h[0] == 302 and h[1]['Location'].endswith('/sambung-claude.html'), 'browser ke panduan')
@@ -36,6 +36,22 @@ try:
     for kata, jangka in [('beli domain', 'omain'), ('hosting cPanel', 'osting'), ('borang PHP', 'php'), ('flexbox', 'lex'), ('SEO google', 'seo')]:
         t, e = alat('cari_pelajaran', kata=kata); ok(not e and jangka in t.lower() + t, f'pelajaran {kata}: {t[:120]}')
     ok('Tiada padanan' in alat('cari', kata='zzqxw')[0], 'carian kosong'); t = alat('senarai_kategori')[0]; ok(all(x in t for x in ('efek (', 'animasi (', 'komponen (', 'templat (')), 'kategori')
+    # rancangan, sumber luar, ralat
+    J = L[[a['name'] for a in L].index('rancang_laman')]['inputSchema']['properties']['jenis_laman']['enum']; bina = open(R + '/js/bina-laman.js').read()
+    for j in J:
+        t, e = alat('rancang_laman', jenis_laman=j); ok(not e and t.count('| templat-') + t.count('- templat-') >= 2 and 'komponen' in t and '4. PELAJARAN' in t and 'Tiada p' not in t, f'rancang {j}: {t[:200]}')
+        m = re.search(r'set=(\w+)', t); ok(not m or re.search(rf"\b{m[1]}\s*:", bina), f'set {j}')
+        for u in re.findall(r'https://kataloghtml\.unisoc\.cc/([\w./-]+\.html)', t): ok(os.path.exists(f'{R}/{u}'), 'pautan ' + u)
+    for kata, a, jangka in [('cuaca', {}, 'Open-Meteo'), ('waktu solat', {}, 'olat'), ('ikon', {'percuma_sahaja': True}, 'percuma'), ('carta', {}, 'art')]:
+        t, e = alat('cari_sumber', kata=kata, **a); ok(not e and jangka in t and 'https://' in t, f'sumber {kata}: {t[:150]}')
+    t = alat('cari_sumber', kata='ikon', percuma_sahaja=True)[0]; ok('berbayar)' not in t and 'sebahagian' not in t, 'percuma sahaja')
+    for m, jangka in [('Uncaught TypeError: Cannot read properties of undefined (reading "map")', 'undefined'), ('PHP Parse error: syntax error, unexpected token', 'arse'), ('ModuleNotFoundError: No module named requests', 'ModuleNotFoundError'), ('SQLSTATE[HY000] [1045] Access denied for user', 'enied')]:
+        t, e = alat('jelaskan_ralat', mesej=m); ok(not e and jangka in t.split('\n\n')[0], f'ralat {m[:30]}: {t[:200]}')
+    ok('tiada dalam kamus' in alat('jelaskan_ralat', mesej='zzqxw')[0] and 'Tiada sumber' in alat('cari_sumber', kata='zzqxw')[0], 'kosong baharu')
+    for nm, k in (('rancang_laman', 'jenis_laman'), ('cari_sumber', 'kata'), ('jelaskan_ralat', 'mesej')):
+        for v in ('../../rahsia.html', ['x'], {'a': 1}, 'x' * 5000, '', None):
+            t, e = alat(nm, **{k: v}); ok('RAHSIA' not in t and T not in t and R not in t and (e or isinstance(v, str)), f'serangan {nm} {str(v)[:20]}')
+    kaunter()
     # setiap item mesti boleh diambil
     data = json.load(open(R + '/js/mcp-data.json')); ids = [x['id'] for x in data]; ok(len(ids) == len(set(ids)) > 900, 'id berulang')
     for x in data[::25]:

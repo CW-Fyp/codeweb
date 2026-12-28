@@ -1,6 +1,6 @@
 {
  "arahan": "Bila pengguna beri pautan mana-mana templat: hasil akhir sebiji macam asal, tukar maklumat sahaja. Lihat GUNA-TEMPLAT.md.",
- "jumlah": 212,
+ "jumlah": 214,
  "templat": [
   {
    "fail": "penuh-pelancongan",
@@ -1278,6 +1278,50 @@
    "pautan": "https://cw-fyp.github.io/katalog-efek-html/templates/dash-pejabat-3d.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/katalog-efek-html/main/templates/dash-pejabat-3d.html",
    "thumbnail": "https://cw-fyp.github.io/katalog-efek-html/templates/thumbs/dash-pejabat-3d.jpg"
+  },
+  {
+   "fail": "port-kristal",
+   "nama": "Kristal — Portfolio dengan 3D",
+   "kategori": "Portfolio",
+   "gaya": "Kelabu cerah, oren, ungu + limau",
+   "penerangan": "Portfolio satu halaman: nama gergasi di belakang gambar anda, kristal yang membiaskan semuanya, baju 3D yang boleh ditulis nama, pondok foto yang guna kamera sebenar, filem penuh skrin dan jalur hover pada senarai projek.",
+   "ciri": [
+    "Kristal pembias (WebGL)",
+    "Baju 3D + nama dan nombor",
+    "Pondok foto dengan kamera",
+    "Banding gambar"
+   ],
+   "warna": [
+    "#ebe9e3",
+    "#ff5a1f",
+    "#4420c9",
+    "#d9f35c"
+   ],
+   "pautan": "https://cw-fyp.github.io/katalog-efek-html/templates/port-kristal.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/katalog-efek-html/main/templates/port-kristal.html",
+   "thumbnail": "https://cw-fyp.github.io/katalog-efek-html/templates/thumbs/port-kristal.jpg"
+  },
+  {
+   "fail": "biz-chalet-laut",
+   "nama": "Chalet Ombak — Homestay 3D sehari penuh",
+   "kategori": "Perniagaan & Servis",
+   "gaya": "Biru laut, pasir + karang",
+   "penerangan": "Skrol dari subuh ke malam, kemudian kamera berjalan masuk melalui pintu ke ruang tamu, dapur dan bilik. Ada rak kemudahan, lihat dari dekat dengan suis lampu, jarak, soalan lazim dan kalkulator tempahan.",
+   "ciri": [
+    "Chalet 3D siang ke malam",
+    "Lawatan masuk ke bilik",
+    "Kalkulator tempahan",
+    "Bunyi ombak dan cengkerik"
+   ],
+   "warna": [
+    "#0d3440",
+    "#f6ecd9",
+    "#c63d22",
+    "#2c7f8c"
+   ],
+   "pautan": "https://cw-fyp.github.io/katalog-efek-html/templates/biz-chalet-laut.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/katalog-efek-html/main/templates/biz-chalet-laut.html",
+   "thumbnail": "https://cw-fyp.github.io/katalog-efek-html/templates/thumbs/biz-chalet-laut.jpg"
   },
   {
    "fail": "dash-gudang-3d",

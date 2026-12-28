@@ -399,6 +399,15 @@ Pengguna menghantar 5 video; semuanya dibina semula dengan rekaan dan kod sendir
 - Jangan tulis domain sebenar dalam repo awam ini.
 - Keselamatan: blok `# BEGIN katalog` dalam `.htaccess` laman ditulis oleh skrip (baris cPanel dikekalkan): tiada senarai folder, PHP/ini/fail tersembunyi disekat, HTTPS dipaksa, pengepala keselamatan. Tukar peraturan dalam `cpanel_deploy.sh`, bukan di cPanel.
 
+## v9.57 (28 Dis 2026): Pembina Laman, CSS baharu, Belajar MCP, 2 templat 3D, 3 alat MCP
+- **`bina-laman.html`** (`js/bina-laman.js`, `css/bina-laman.css`): 15 blok, 4 set (`?set=kedai|servis|portfolio|acara`), hasil = satu `index.html` tanpa JavaScript. Tambah blok = satu entri dalam `BLOK` (`data-e` teks, `data-g` gambar, `data-nama`, `data-wa`). Pratonton `sandbox="allow-same-origin"` tanpa skrip; teks pengguna sentiasa `textContent`. JANGAN tambah `allow-scripts`.
+- **`css-baharu.html`** (`js/css-baharu-data.js`, 12 item, enjin KOMP): medan `u` = ungkapan ujian sokongan pelayar yang dijalankan di halaman.
+- **`belajar-mcp.html`** + kit `php-kit/mcp-mula/` (+ ZIP dibuat dengan `zip -qrX`). Kod dalam halaman mesti sama dengan `index.php` kit; ujian `bina_baharu` menyemaknya.
+- **`templates/port-kristal.html`** dan **`templates/biz-chalet-laut.html`** (214 templat): struktur dan efek diilhamkan daripada dua video pengguna; warna, lukisan, model 3D, data dan kod sendiri. Tukar kandungan di blok `TETAPAN` / `CHALET` di atas skrip. Fon OFL dalam `templates/pustaka/` (Mona Sans, Young Serif) dengan sandaran jsDelivr. Kristal = WebGL tulen (`susun()` menggabung latar, nama, potret; kristal membiaskan hasilnya). Chalet = satu dunia Three.js untuk 3 bahagian, disalin ke kanvas 2D setiap bahagian; laluan kamera dalam `LALU`, langit dalam `WAKTU`; `mutu` turun sendiri pada peranti perlahan.
+- **MCP Katalog 1.1**: + `rancang_laman`, `cari_sumber`, `jelaskan_ralat` (7 alat). Data `js/mcp-rujukan.json` dijana `tools/mcp_data.py`. Selepas ubah `tools/mcp-katalog/index.php`, muat naik sendiri ke `mcp/`; kemas kini data dahulu (push), kemudian PHP.
+- Pengajaran: kelas `.bn-p` milik bar bawah (`site.css`); `.pk [hidden]` perlu `!important` jika elemen ada `display`; nilai negatif `** 1.25` = NaN dalam geometri; pelayan ujian 8770 menyajikan laman di `/katalog-efek-html/`.
+- Ujian baharu: `bina_baharu` (99), `kristal_chalet` (70), `mcp_katalog` (432). sw v73.
+
 ## v9.56 (28 Dis 2026): MCP Katalog (sambung ke Claude)
 - **`https://kataloghtml.unisoc.cc/mcp/api`**: pelayan MCP awam, tanpa login, baca sahaja. 4 alat: `senarai_kategori`, `cari`, `ambil_kod`, `cari_pelajaran`. Panduan pengguna: `sambung-claude.html` (menu Tips, 109 halaman).
 - **Sumber:** `tools/mcp-katalog/index.php` + `htaccess.txt`. TIDAK dipasang oleh cron (PHP sengaja tidak disalin). Selepas ubah: muat naik sendiri ke folder `mcp/` dalam laman katalog (`htaccess.txt` dinamakan `.htaccess`). Folder itu tidak disentuh oleh `cpanel_deploy.sh`, dan `.htaccess`nya hanya membenarkan `index.php`; PHP lain kekal disekat.
