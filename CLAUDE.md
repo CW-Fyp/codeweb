@@ -406,7 +406,7 @@ Pengguna menghantar 5 video; semuanya dibina semula dengan rekaan dan kod sendir
 - **`templates/port-kristal.html`** dan **`templates/biz-chalet-laut.html`** (214 templat): struktur dan efek diilhamkan daripada dua video pengguna; warna, lukisan, model 3D, data dan kod sendiri. Tukar kandungan di blok `TETAPAN` / `CHALET` di atas skrip. Fon OFL dalam `templates/pustaka/` (Mona Sans, Young Serif) dengan sandaran jsDelivr. Kristal = WebGL tulen (`susun()` menggabung latar, nama, potret; kristal membiaskan hasilnya). Chalet = satu dunia Three.js untuk 3 bahagian, disalin ke kanvas 2D setiap bahagian; laluan kamera dalam `LALU`, langit dalam `WAKTU`; `mutu` turun sendiri pada peranti perlahan.
 - **MCP Katalog 1.1**: + `rancang_laman`, `cari_sumber`, `jelaskan_ralat` (7 alat). Data `js/mcp-rujukan.json` dijana `tools/mcp_data.py`. Selepas ubah `tools/mcp-katalog/index.php`, muat naik sendiri ke `mcp/`; kemas kini data dahulu (push), kemudian PHP.
 - Pengajaran: kelas `.bn-p` milik bar bawah (`site.css`); `.pk [hidden]` perlu `!important` jika elemen ada `display`; nilai negatif `** 1.25` = NaN dalam geometri; pelayan ujian 8770 menyajikan laman di `/katalog-efek-html/`.
-- Ujian baharu: `bina_baharu` (99), `kristal_chalet` (70), `mcp_katalog` (432). sw v73.
+- Ujian baharu: `bina_baharu` (99), `kristal_chalet` (70), `mcp_katalog` (432). sw v74.
 
 ## v9.56 (28 Dis 2026): MCP Katalog (sambung ke Claude)
 - **`https://kataloghtml.unisoc.cc/mcp/api`**: pelayan MCP awam, tanpa login, baca sahaja. 4 alat: `senarai_kategori`, `cari`, `ambil_kod`, `cari_pelajaran`. Panduan pengguna: `sambung-claude.html` (menu Tips, 109 halaman).
