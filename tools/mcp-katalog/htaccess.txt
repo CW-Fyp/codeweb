@@ -1,0 +1,7 @@
+# Simpan sebagai .htaccess dalam folder mcp/ di laman katalog.
+# Folder katalog menyekat semua PHP; hanya index.php dalam folder ini dibenarkan.
+<FilesMatch "^index\.php$">
+  Require all granted
+</FilesMatch>
+RewriteEngine On
+RewriteRule !^index\.php$ index.php [L]

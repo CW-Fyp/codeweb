@@ -75,6 +75,7 @@ clk $PENUH"; fi
 echo "== gerak"; node php-kit/gerak/ujian/sim.test.js | tail -1; node php-kit/gerak/ujian/sim.test.js >/dev/null 2>&1 || { echo "GAGAL: gerak"; GAGAL=1; }
 echo "== cpanel_deploy"; python3 tools/tests/cpanel_deploy_test.py || { echo "GAGAL: cpanel_deploy"; GAGAL=1; }
 echo "== api_php"; python3 tools/api_php.py --semak || { echo "GAGAL: api_php"; GAGAL=1; }
+echo "== mcp_katalog"; python3 tools/tests/mcp_katalog.py || { echo "GAGAL: mcp_katalog"; GAGAL=1; }
 echo "== php_sistem"; python3 tools/tests/php_sistem_test.py > "$T/php.txt" 2>&1; cat "$T/php.txt" | cut -c1-200 | tail -15
 grep -qE "GAGAL|Traceback" "$T/php.txt" && { echo "GAGAL: php_sistem"; GAGAL=1; }
 IFS='

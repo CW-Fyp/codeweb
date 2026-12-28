@@ -399,6 +399,14 @@ Pengguna menghantar 5 video; semuanya dibina semula dengan rekaan dan kod sendir
 - Jangan tulis domain sebenar dalam repo awam ini.
 - Keselamatan: blok `# BEGIN katalog` dalam `.htaccess` laman ditulis oleh skrip (baris cPanel dikekalkan): tiada senarai folder, PHP/ini/fail tersembunyi disekat, HTTPS dipaksa, pengepala keselamatan. Tukar peraturan dalam `cpanel_deploy.sh`, bukan di cPanel.
 
+## v9.56 (28 Dis 2026): MCP Katalog (sambung ke Claude)
+- **`https://kataloghtml.unisoc.cc/mcp/api`**: pelayan MCP awam, tanpa login, baca sahaja. 4 alat: `senarai_kategori`, `cari`, `ambil_kod`, `cari_pelajaran`. Panduan pengguna: `sambung-claude.html` (menu Tips, 109 halaman).
+- **Sumber:** `tools/mcp-katalog/index.php` + `htaccess.txt`. TIDAK dipasang oleh cron (PHP sengaja tidak disalin). Selepas ubah: muat naik sendiri ke folder `mcp/` dalam laman katalog (`htaccess.txt` dinamakan `.htaccess`). Folder itu tidak disentuh oleh `cpanel_deploy.sh`, dan `.htaccess`nya hanya membenarkan `index.php`; PHP lain kekal disekat.
+- **Data:** `js/mcp-data.json` DIJANA oleh `python3 tools/mcp_data.py` daripada halaman sebenar (efek, pustaka, 6 fail KOMP, banding). **Jalankan semula selepas ubah efek, pustaka atau komponen**; ujian `mcp_katalog` gagal jika lapuk. Templat dibaca daripada `templates/index.json`, pelajaran daripada `js/search-index.json`. Data ini ikut cron seperti biasa.
+- **Keselamatan (jangan longgarkan):** input tidak pernah menjadi nama fail, hanya dipadankan dengan ID dalam senarai; tiada tulis, tiada kuki, tiada pangkalan data; had 300 permintaan seminit untuk semua (IP Claude dikongsi), badan 64 KB. Ujian: `tools/tests/mcp_katalog.py` (301 semakan termasuk serangan).
+- ID ikut kedudukan dalam halaman (`efek-12`), jadi boleh beralih bila item baharu diselit. Claude mencari dahulu setiap kali, jadi tidak mengapa.
+- Pengajaran: kelas `.sc` milik `css/belajar-anim.css` (kad); `i18n_halaman.py` mengambil ~2 minit. sw v72.
+
 ## v9.55 (25 Dis 2026): dua dashboard 3D
 - **`dash-gudang-3d`** (Dermaga) dan **`dash-pejabat-3d`** (Anjung), diilhamkan daripada dua video pengguna; jenama, data dan kod sendiri. 212 templat.
 - **Three.js** (pilihan pengguna, pengecualian kepada peraturan tanpa library): `templates/pustaka/three-3d.min.js` (esbuild, hanya kelas yang diguna, 150 KB gzip) + `LICENSE-three.txt`. Jika fail tiada (templat dimuat turun sendirian), ia diambil dari jsDelivr. Tanpa WebGL, semua halaman lain tetap berfungsi.
