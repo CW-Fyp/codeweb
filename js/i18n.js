@@ -19374,7 +19374,21 @@
     "2. Senarai alat yang Claude boleh nampak": "2. The tools Claude can see",
     "3. Kerja sebenar setiap alat. Semak input, jangan percaya terus.": "3. The real work of each tool. Check the input, never trust it as is.",
     "4. Bahasa MCP: terima JSON, pulangkan JSON": "4. The MCP language: take JSON, return JSON",
-    "pemberitahuan, tiada jawapan": "notification, no reply"
+    "pemberitahuan, tiada jawapan": "notification, no reply",
+    "Job Operasi — Penghantaran & kerja lapangan": "Operation Jobs — Deliveries & field work",
+    "Merah, putih, hitam + sedikit kuning": "Red, white, black + a little yellow",
+    "Papan kerja pasukan operasi untuk telefon. Invois yang ditanda “Pasukan kita” terus menjadi job: urgent, bila boleh keluar, tarikh disahkan customer, krew, telefon, WhatsApp dan Waze. Van bergerak di peta jalan ikut job siap, leret untuk bertolak, tandatangan dan gambar sebagai bukti. Ada kad kecil untuk skrin OS dan kit PHP + SQL.": "A phone work board for the operations team. Invoices marked “Our team” become jobs straight away: urgent, when stock is ready, customer-confirmed date, crew, phone, WhatsApp and Waze. A van moves along the road as jobs finish, slide to set off, signature and photos as proof. Includes a small card for your OS screen and a PHP + SQL kit.",
+    "Job automatik daripada invois": "Automatic jobs from invoices",
+    "Leret untuk bertolak": "Slide to set off",
+    "Tandatangan + gambar bukti": "Signature + photo proof",
+    "Kad untuk OS": "Card for your OS",
+    "Inventori QR — Imbas stok masuk & keluar": "QR Inventory — Scan stock in & out",
+    "Merah dan putih, rak 3D kotak": "Red and white, 3D rack of boxes",
+    "Stok untuk telefon: rak isometrik yang menunjukkan kotak sebenar, imbas banyak barang berturut-turut dengan kamera (Android dan iPhone) atau pembaca USB, masuk, keluar dan kira stok, cetak label A4 atau termal 50×30 mm, rekod dan CSV. Bersambung dengan templat Job Operasi. Ada kit PHP + SQL.": "Stock for your phone: an isometric rack that shows real boxes, scan many items in a row with the camera (Android and iPhone) or a USB reader, stock in, out and count, print A4 or 50×30 mm thermal labels, history and CSV. Connects to the Operation Jobs template. Includes a PHP + SQL kit.",
+    "Rak 3D ikut stok": "3D rack follows stock",
+    "Imbas berturut-turut": "Continuous scanning",
+    "Cetak label QR": "Print QR labels",
+    "Sambung ke Job Operasi": "Connects to Operation Jobs",
   };  if (window.I18N) { I18N.tambah(D); return; } /* fail penuh dimuat selepas fail halaman (js/en/): tambah kamus sahaja */
   const attrs = ['aria-label', 'title', 'placeholder', 'alt'];
   const orig = new WeakMap();

@@ -15437,7 +15437,53 @@
 "Soalan yang selalu ditanya": "Common questions",
 "Kira harga tempahan": "Work out your booking",
 "Mari masuk": "Come on in",
-"Chalet kayu di tepi laut, dari RM# semalam. Skrol untuk lihat siang bertukar malam.": "A wooden chalet by the sea, from RM# a night. Scroll to watch day turn to night."
+"Chalet kayu di tepi laut, dari RM# semalam. Skrol untuk lihat siang bertukar malam.": "A wooden chalet by the sea, from RM# a night. Scroll to watch day turn to night.",
+"# job": "# jobs",
+"# job lagi": "# jobs left",
+"# urgent. Job hari ini sedang berjalan.": "# urgent. Today’s jobs are under way.",
+"# × Buku panduan, Mesin vakum (sudah di lokasi)": "# × User manual, Vacuum machine (already on site)",
+"# × Mesin pelabel botol": "# × Bottle labelling machine",
+"# × Mesin pengedap band, Meja penghantar # m": "# × Band sealer, Conveyor table # m",
+"# × Mesin pengisi cecair": "# × Liquid filling machine",
+"# × Pengisar rempah # HP": "# × Spice grinder # HP",
+"# × Kompresor # L": "# × Compressor # L",
+"# × Mesin pembungkus kerepek": "# × Chip packing machine",
+"# × Gulung plastik # mm": "# × Plastic roll # mm",
+"# × Mesin pemotong mi": "# × Noodle cutter",
+"# × Elemen pemanas": "# × Heating element",
+"# × Ketuhar dek # tingkat": "# × Deck oven, # tiers",
+"# × Buku panduan": "# × User manual",
+"# × Mesin vakum (sudah di lokasi)": "# × Vacuum machine (already on site)",
+"# × Mesin pengedap band": "# × Band sealer",
+"# × Meja penghantar # m": "# × Conveyor table # m",
+"Encik Rosli. Lot #, Kawasan Perindustrian Ringan, Kulim": "Mr Rosli. Lot #, Light Industrial Area, Kulim",
+"Lot #, Kawasan Perindustrian Ringan, Kulim": "Lot #, Light Industrial Area, Kulim",
+"Ketuhar dek # tingkat": "Deck oven, # tiers",
+"Mesin pembungkus kerepek, # × Gulung plastik # mm": "Chip packing machine, # × Plastic roll # mm",
+"Mesin pengisi cecair, Kompresor # L": "Liquid filling machine, Compressor # L",
+"Pengisar rempah # HP": "Spice grinder # HP",
+"Masuk ikut pintu belakang. Forklift ada sampai pukul #.": "Use the back entrance. A forklift is available until #.",
+"# jadi #": "# to #",
+"BRG-#, rak A-#-#": "BRG-#, rack A-#-#",
+"BRG-#, rak B-#-#": "BRG-#, rack B-#-#",
+"BRG-#, rak C-#-#": "BRG-#, rack C-#-#",
+"Botol # ml (kotak)": "Bottle # ml (box)",
+"Gulung plastik # mm": "Plastic roll # mm",
+"Kompresor # L": "Compressor # L",
+"Label pelekat # × #": "Sticker label # × #",
+"Meja penghantar # m": "Conveyor table # m",
+"Mesin vakum # mm": "Vacuum machine # mm",
+"Minyak gred makanan # L": "Food-grade oil # L",
+"Pelekat A#, # sekeping": "A# stickers, # per sheet",
+"Rak #D. Ketik satu kotak untuk melihat barang.": "#D rack. Tap a box to see the item.",
+"Sistem kata #": "System says #",
+"Taip kod, contoh BRG-#": "Type a code, e.g. BRG-#",
+"Termal # × # mm": "Thermal # × # mm",
+"Habis, minimum #": "Out of stock, minimum #",
+"Tinggal #, minimum #": "# left, minimum #",
+"minimum #, penuh #": "minimum #, full #",
+"# jenis barang. # perlu ditambah.": "# item types. # need topping up.",
+"# jenis barang. Semua cukup.": "# item types. All stocked."
 },
 "dinamik": {
 "acara": [
@@ -59630,6 +59676,182 @@
 "Tekan Ctrl+C",
 "Tekan skrin",
 "Tekan untuk mula"
+],
+"ops-job-operasi": [
+"Ahad",
+"Ajar guna",
+"Akan datang",
+"Alamat belum diisi",
+"Ambil balik",
+"Atur",
+"Barang sedia",
+"Bebas",
+"Belum ada krew",
+"Belum disahkan",
+"Belum disimpan. Semak internet dan cuba lagi.",
+"Belum ditetapkan",
+"Belum jadual",
+"Belum sahkan",
+"Bertolak",
+"Bila keluar",
+"Bila-bila",
+"Buang barang",
+"Buka job",
+"Bukti serahan",
+"Cuba nama pelanggan, kawasan atau nombor invois.",
+"Customer",
+"Dah sampai?",
+"Data contoh dimulakan semula.",
+"Elemen pemanas",
+"Esok",
+"Gulung plastik 200 mm",
+"Hantar",
+"Ini baru sebut harga. Job boleh dijadualkan selepas ia menjadi invois.",
+"Isi nama penerima.",
+"Isi sekurang-kurangnya satu barang.",
+"Isnin",
+"Jadikan invois",
+"Jalan",
+"Job baharu daripada jualan akan muncul di sini.",
+"Job hari ini sedang berjalan.",
+"Job siap",
+"Jumaat",
+"Jun",
+"Kerja bagus. Balik dan rehat.",
+"Ketuhar dek 2 tingkat",
+"Khamis",
+"Kompresor 50 L",
+"Kosong",
+"Krew perlukan alamat.",
+"Kuantiti",
+"Lapang",
+"Leret bila sampai",
+"Leret untuk bertolak",
+"Leret untuk siapkan",
+"Lihat bukti",
+"Lihat butiran",
+"Lot 8, Kawasan Perindustrian Ringan, Kulim",
+"Mac",
+"Masa",
+"Masa berubah. Sahkan semula dengan customer.",
+"Masuk daripada invois",
+"Masuk daripada sebut harga",
+"Masuk ikut pintu belakang. Forklift ada sampai pukul 11.",
+"Mei",
+"Meja penghantar 1.5 m",
+"Mesin lama rosak. Customer minta secepat mungkin.",
+"Mesin pelabel botol",
+"Mesin pembungkus kerepek",
+"Mesin pemotong mi",
+"Mesin pengedap band",
+"Mesin pengisi cecair",
+"Minta penerima tandatangan.",
+"Nama barang",
+"Nama penerima",
+"Okt",
+"Padam tandatangan",
+"Pasang",
+"Pengisar rempah 5 HP",
+"Perjalanan job",
+"Pilih siapa yang pergi dahulu.",
+"Pilih tarikh dahulu.",
+"Rabu",
+"Ruang tandatangan",
+"Sahkan customer",
+"Sampai",
+"Sampai di lokasi",
+"Sebut harga",
+"Sebut harga sahaja",
+"Selamat malam",
+"Selamat pagi",
+"Selamat petang",
+"Selamat tengah hari",
+"Selasa",
+"Semak tab Belum jadual untuk job yang menunggu.",
+"Semalam",
+"Semua siap",
+"Servis",
+"Siap",
+"Siapa pergi",
+"Siapkan job",
+"Simpan jadual",
+"Sudah sahkan",
+"Tambah gambar",
+"Tanda semua barang dahulu, supaya tiada yang tertinggal.",
+"Tanda urgent",
+"Tandatangan",
+"Tarikh",
+"Tetapkan tarikh",
+"Tiada job hari ini",
+"Tiada job lagi untuk hari ini.",
+"Tiada padanan",
+"Tiga orang staf akan belajar.",
+"Tunggu",
+"jadual",
+"job belum disahkan dengan customer",
+"job sedia keluar, belum ada tarikh",
+"job terlepas tarikh",
+"nota",
+"siap",
+"tema"
+],
+"ops-inventori-qr": [
+"Baki",
+"Barang",
+"Barang baharu",
+"Belum ada pergerakan.",
+"Belum ada.",
+"Belum disimpan. Semak internet.",
+"Botol 500 ml (kotak)",
+"Bukan untuk job",
+"Cetak",
+"Dakwat pencetak tarikh",
+"Elemen pemanas",
+"Gulung plastik 200 mm",
+"Gulung plastik 300 mm",
+"Habis",
+"Halakan kamera pada label.",
+"Hampir habis",
+"Imbas barang dahulu",
+"Kamera disekat. Benarkan dalam tetapan pelayar, atau taip kod.",
+"Kamera perlukan alamat https. Taip kod di bawah.",
+"Kamera tidak dijumpai. Taip kod di bawah.",
+"Keluar",
+"Kira",
+"Kiraan",
+"Kiraan disimpan.",
+"Kompresor 50 L",
+"Kuantiti",
+"Label pelekat 50 × 30",
+"Luar rak",
+"Masa",
+"Masuk",
+"Meja penghantar 1.5 m",
+"Mesin pembungkus kerepek",
+"Mesin pemotong mi",
+"Mesin pengedap band",
+"Mesin pengisi cecair",
+"Mesin vakum 400 mm",
+"Minyak gred makanan 1 L",
+"Nama barang",
+"Pengisar rempah 5 HP",
+"Penuh",
+"Pergerakan",
+"Pilih label dahulu",
+"Pita pengedap teflon",
+"Sarung tangan haba",
+"Simpan dan jana QR",
+"Stok sekarang",
+"Tali sawat penghantar",
+"Tambah",
+"Tambah barang",
+"Tempat di rak",
+"Tiada barang yang sepadan.",
+"Tiada rekod.",
+"Ubah barang",
+"siap",
+"tema",
+"unit di rak"
 ]
 },
 "js": {
@@ -60083,6 +60305,346 @@
 [
 "', ' + T_(x[2])",
 "', ' + ({'set BBQ':'BBQ set','tilam tambahan':'extra mattress'}[x[2]]||x[2])"
+]
+],
+"ops-job-operasi": [
+[
+"'menuju ke' : 'berada di'",
+"'heading to' : 'at'"
+],
+[
+"`${siap} daripada ${h.length} sudah siap.`",
+"`${siap} of ${h.length} done.`"
+],
+[
+"`${baki} job lagi`",
+"`${baki} job${baki > 1 ? 's' : ''} left`"
+],
+[
+"`${u} urgent. Job hari ini sedang berjalan.`",
+"`${u} urgent. Today’s jobs are under way.`"
+],
+[
+"m.length + ' job' : 'Lapang'}",
+"m.length + (m.length > 1 ? ' jobs' : ' job') : 'Free'}"
+],
+[
+"aria-label=\"Telefon ${e(c.orang)}\"",
+"aria-label=\"Call ${e(c.orang)}\""
+],
+[
+"aria-label=\"Buka peta ke ${e(c.nama)}\"",
+"aria-label=\"Open map to ${e(c.nama)}\""
+],
+[
+"'job ' + j.id : 'pasukan kita') : d.hantar === 'ambil' ? 'ambil sendiri' : 'kurier'",
+"'job ' + j.id : 'our team') : d.hantar === 'ambil' ? 'self pickup' : 'courier'"
+],
+[
+"${boleh && belum ? `, ${belum} belum naik lori` : ''}",
+"${boleh && belum ? `, ${belum} not loaded yet` : ''}"
+],
+[
+"`${q.id} kini boleh dijadualkan.`",
+"`${q.id} can now be scheduled.`"
+],
+[
+"`${j.id} masuk ke Operasi.`",
+"`${j.id} is now in Operations.`"
+],
+[
+"`${dok.id} disimpan.`",
+"`${dok.id} saved.`"
+],
+[
+"`${j.pelanggan.nama} siap.`",
+"`${j.pelanggan.nama} done.`"
+],
+[
+"'Customer sahkan ' + tarikh(j.tarikh).toLowerCase() : 'Pengesahan dibatalkan'",
+"'Customer confirmed ' + tarikh(j.tarikh) : 'Confirmation cancelled'"
+],
+[
+"'Dijadualkan ' + tarikh(j.tarikh).toLowerCase()",
+"'Scheduled ' + tarikh(j.tarikh)"
+],
+[
+"'Ditanda urgent' : 'Tidak lagi urgent'",
+"'Marked urgent' : 'No longer urgent'"
+],
+[
+"'Masuk daripada ' + d.jenis.toLowerCase() + ' ' + d.id",
+"'Came from ' + (d.jenis === 'Invois' ? 'invoice ' : 'quotation ') + d.id"
+],
+[
+"'Sebut harga menjadi invois ' + d.id",
+"'Quotation became invoice ' + d.id"
+],
+[
+"'sedia ' + tarikh(j.sedia).toLowerCase() : 'tarikh'",
+"'ready ' + tarikh(j.sedia) : 'a date'"
+],
+[
+"const HR = ['Ahad', 'Isnin', 'Selasa', 'Rabu', 'Khamis', 'Jumaat', 'Sabtu'], BL = ['Jan', 'Feb', 'Mac', 'Apr', 'Mei', 'Jun', 'Jul', 'Ogos', 'Sep', 'Okt', 'Nov', 'Dis']",
+"const HR = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], BL = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']"
+],
+[
+"return 'Belum ditetapkan'; if (s === HARI()) return 'Hari ini'; if (s === tambah(1)) return 'Esok'; if (s === tambah(-1)) return 'Semalam'",
+"return 'Not set'; if (s === HARI()) return 'Today'; if (s === tambah(1)) return 'Tomorrow'; if (s === tambah(-1)) return 'Yesterday'"
+],
+[
+"h < 12 ? 'pagi' : h < 14 ? 'tgh' : h < 19 ? 'ptg' : 'mlm'",
+"h < 12 ? 'am' : 'pm'"
+],
+[
+"`Salam ${j.pelanggan.orang}, kami dari Syarikat Contoh. Pasukan kami merancang untuk datang pada ${tarikh(j.tarikh)}${j.masa ? ' pukul ' + jam(j.masa) : ''} untuk ${j.kerja.map(k => KERJA[k][0].toLowerCase()).join(' dan ')}: ${j.barang.map(b => b.q + ' x ' + b.n).join(', ')}. Boleh sahkan masa ini sesuai? Terima kasih.`",
+"`Hello ${j.pelanggan.orang}, this is Sample Company. Our team plans to visit on ${tarikh(j.tarikh)}${j.masa ? ' at ' + jam(j.masa) : ''} to ${j.kerja.map(k => KERJA[k][0].toLowerCase()).join(' and ')}: ${j.barang.map(b => b.q + ' x ' + b.n).join(', ')}. Can you confirm this time works? Thank you.`"
+],
+[
+"Diterima oleh <b>",
+"Received by <b>"
+],
+[
+"job sedia keluar, belum ada tarikh",
+"jobs ready to go, no date yet"
+],
+[
+"hantar: ['Hantar'",
+"hantar: ['Deliver'"
+],
+[
+"pasang: ['Pasang'",
+"pasang: ['Install'"
+],
+[
+"latihan: ['Ajar guna'",
+"latihan: ['Training'"
+],
+[
+"servis: ['Servis'",
+"servis: ['Service'"
+],
+[
+"ambil: ['Ambil balik'",
+"ambil: ['Collect back'"
+],
+[
+"{ n: 'Mesin vakum (sudah di lokasi)'",
+"{ n: 'Vacuum machine (already on site)'"
+],
+[
+"n: 'Mesin pembungkus kerepek",
+"n: 'Chip packing machine"
+],
+[
+"n: 'Mesin pengedap band",
+"n: 'Band sealer"
+],
+[
+"n: 'Meja penghantar",
+"n: 'Conveyor table"
+],
+[
+"n: 'Gulung plastik",
+"n: 'Plastic roll"
+],
+[
+"n: 'Elemen pemanas",
+"n: 'Heating element"
+],
+[
+"n: 'Pengisar rempah",
+"n: 'Spice grinder"
+],
+[
+"n: 'Mesin pengisi cecair",
+"n: 'Liquid filling machine"
+],
+[
+"n: 'Kompresor",
+"n: 'Compressor"
+],
+[
+"n: 'Mesin pemotong mi",
+"n: 'Noodle cutter"
+],
+[
+"n: 'Mesin pelabel botol",
+"n: 'Bottle labelling machine"
+],
+[
+"n: 'Ketuhar dek 2 tingkat",
+"n: 'Deck oven, 2 tiers"
+],
+[
+"n: 'Buku panduan",
+"n: 'User manual"
+]
+],
+"ops-inventori-qr": [
+[
+"['Mesin pembungkus kerepek",
+"['Chip packing machine"
+],
+[
+"['Mesin pengedap band",
+"['Band sealer"
+],
+[
+"['Mesin vakum",
+"['Vacuum machine"
+],
+[
+"['Meja penghantar",
+"['Conveyor table"
+],
+[
+"['Gulung plastik",
+"['Plastic roll"
+],
+[
+"['Pita pengedap teflon",
+"['Teflon sealing tape"
+],
+[
+"['Elemen pemanas",
+"['Heating element"
+],
+[
+"['Pengisar rempah",
+"['Spice grinder"
+],
+[
+"['Mesin pengisi cecair",
+"['Liquid filling machine"
+],
+[
+"['Kompresor",
+"['Compressor"
+],
+[
+"['Mesin pemotong mi",
+"['Noodle cutter"
+],
+[
+"['Botol 500 ml (kotak)",
+"['Bottle 500 ml (box)"
+],
+[
+"['Label pelekat",
+"['Sticker label"
+],
+[
+"['Dakwat pencetak tarikh",
+"['Date printer ink"
+],
+[
+"['Minyak gred makanan",
+"['Food-grade oil"
+],
+[
+"['Sarung tangan haba",
+"['Heat gloves"
+],
+[
+"['Tali sawat penghantar",
+"['Conveyor belt"
+],
+[
+"' unit'; $('#r-s').textContent = `${D.barang.length} jenis barang. ${rd.length ? rd.length + ' perlu ditambah.' : 'Semua cukup.'}`",
+"' units'; $('#r-s').textContent = `${D.barang.length} item types. ${rd.length ? rd.length + ' running low.' : 'All stocked.'}`"
+],
+[
+"`Tinggal ${b.q}` : 'Habis'}, minimum",
+"`${b.q} left` : 'Out of stock'}, minimum"
+],
+[
+"['semua', 'Semua'], ['rendah', 'Hampir habis'], ...RAK.map(r => [r, 'Rak ' + r])",
+"['semua', 'All'], ['rendah', 'Running low'], ...RAK.map(r => [r, 'Rack ' + r])"
+],
+[
+"${b.id}, rak ${b.lok}</small>",
+"${b.id}, rack ${b.lok}</small>"
+],
+[
+"<span>${b.id}, rak ${b.lok}</span>",
+"<span>${b.id}, rack ${b.lok}</span>"
+],
+[
+"unit di rak<br>minimum ${b.min}, penuh ${b.maks}",
+"units on the rack<br>minimum ${b.min}, full ${b.maks}"
+],
+[
+"`Cetak ${pilihL.size} label`",
+"`Print ${pilihL.size} labels`"
+],
+[
+"`${b.n} tinggal ${b.q} sahaja.`); return false; } }",
+"`Only ${b.q} ${b.n} left.`); return false; } }"
+],
+[
+"b.q ? `${b.n} tinggal ${b.q} sahaja.` : `${b.n} sudah habis.`",
+"b.q ? `Only ${b.q} ${b.n} left.` : `${b.n} is out of stock.`"
+],
+[
+"” tiada dalam stok.`",
+"” is not in stock.`"
+],
+[
+"'Sistem kata ' + b.q : mod === 'masuk' ? `${b.q} jadi ${b.q + t.q}` : `${b.q} jadi ${b.q - t.q}`",
+"'System says ' + b.q : mod === 'masuk' ? `${b.q} to ${b.q + t.q}` : `${b.q} to ${b.q - t.q}`"
+],
+[
+"'Imbas barang dahulu' : mod === 'kira' ? `Simpan kiraan ${troli.length} barang` : `${mod === 'masuk' ? 'Masukkan' : 'Keluarkan'} ${j} unit`",
+"'Scan an item first' : mod === 'kira' ? `Save count of ${troli.length} items` : `${mod === 'masuk' ? 'Add' : 'Take out'} ${j} units`"
+],
+[
+"`${n} unit ${m}${job ? ' untuk ' + job : ''}.`",
+"`${n} units ${m === 'masuk' ? 'in' : 'out'}${job ? ' for ' + job : ''}.`"
+],
+[
+"masuk: ['Masuk', '+'], keluar: ['Keluar', '−'], kira: ['Kiraan', '']",
+"masuk: ['In', '+'], keluar: ['Out', '−'], kira: ['Count', '']"
+],
+[
+"j < 12 ? 'pagi' : j < 14 ? 'tgh' : j < 19 ? 'ptg' : 'mlm'",
+"j < 12 ? 'am' : 'pm'"
+],
+[
+"'Hari ini, ' + s",
+"'Today, ' + s"
+],
+[
+"${masaS(r.t)}. Baki ${r.baki}",
+"${masaS(r.t)}. ${r.baki} left"
+],
+[
+"aria-label=\"Kuantiti ${e(b.n)}\"",
+"aria-label=\"Quantity ${e(b.n)}\""
+],
+[
+"aria-label=\"Cuba imbas ${e(b.n)}\"",
+"aria-label=\"Try scanning ${e(b.n)}\""
+],
+[
+"aria-label=\"Rak ${r}\"",
+"aria-label=\"Rack ${r}\""
+],
+[
+"['Masa', 'Jenis', 'Kod', 'Barang', 'Kuantiti', 'Job', 'Baki']",
+"['Time', 'Type', 'Code', 'Item', 'Quantity', 'Job', 'Balance']"
+],
+[
+"['keluar', 'Keluar'], ['masuk', 'Masuk'], ['kira', 'Kiraan']",
+"['keluar', 'Out'], ['masuk', 'In'], ['kira', 'Counts']"
+],
+[
+"${m === 'kira' ? 'Kira' : JENIS[m][0]}",
+"${m === 'kira' ? 'Count' : JENIS[m][0]}"
+],
+[
+"a.download = 'rekod-stok.csv'",
+"a.download = 'stock-history.csv'"
 ]
 ]
 },
@@ -61768,6 +62330,341 @@
 "Bilik utama": "Main bedroom",
 "malam": "night(s)",
 "Malam": "Night"
+},
+"ops-job-operasi": {
+"Akan datang": "Coming up",
+"Disahkan": "Confirmed",
+"Bertolak": "Set off",
+"Nama penerima": "Receiver’s name",
+"Orang dihubungi": "Contact person",
+"Pergerakan": "Movements",
+"Rekod": "History",
+"Jalan": "On the way",
+"Sampai": "Arrived",
+"Siap": "Done",
+"Masa": "Time",
+"Jualan": "Sales",
+"Barang": "Items",
+"Servis": "Service",
+"Customer": "Customer",
+"Simpan": "Save",
+"Jadual": "Schedule",
+"Dokumen": "Document",
+"Job hari ini sedang berjalan.": "Today’s jobs are under way.",
+"Tiada job lagi untuk hari ini.": "No more jobs for today.",
+"Mesin pelabel botol": "Bottle labelling machine",
+"Aha": "Sun",
+"Ajar guna": "Training",
+"Alamat penghantaran": "Delivery address",
+"Ambil sendiri": "Self pickup",
+"Ambil balik": "Collect back",
+"Atur": "To plan",
+"Barang sedia": "Stock ready",
+"Belum disahkan": "Not confirmed",
+"Belum jadual": "Unscheduled",
+"Belum sahkan": "Not yet confirmed",
+"Sudah sahkan": "Confirmed",
+"Bila keluar": "When to go",
+"Bila-bila": "Any time",
+"Buang barang": "Remove item",
+"Buka job": "Open job",
+"Bukti serahan": "Proof of delivery",
+"Cara penghantaran": "Delivery method",
+"Cari job": "Search jobs",
+"Cuba nama pelanggan, kawasan atau nombor invois.": "Try a customer name, area or invoice number.",
+"Customer mahu": "Customer wants",
+"Dah sampai?": "Arrived?",
+"Dokumen terkini": "Latest documents",
+"Elemen pemanas": "Heating element",
+"Hantar": "Deliver",
+"Hantar mesej pengesahan": "Send confirmation message",
+"Ini baru sebut harga. Job boleh dijadualkan selepas ia menjadi invois.": "This is only a quotation. The job can be scheduled once it becomes an invoice.",
+"Inventori QR": "QR Inventory",
+"Isi nama penerima.": "Enter the receiver’s name.",
+"Jadikan invois": "Make invoice",
+"Jadual krew": "Crew schedule",
+"Job Operasi": "Operation Jobs",
+"Job baharu daripada jualan akan muncul di sini.": "New jobs from sales will appear here.",
+"Jualan & invois": "Sales & invoices",
+"Jualan baharu": "New sale",
+"Kembali ke OS": "Back to OS",
+"Kerja bagus. Balik dan rehat.": "Good work. Head home and rest.",
+"Kurier": "Courier",
+"Laluan job hari ini": "Today’s job route",
+"Leret untuk bertolak": "Slide to set off",
+"Leret bila sampai": "Slide when you arrive",
+"Leret untuk siapkan": "Slide to complete",
+"Sampai di lokasi": "Arrived on site",
+"Job siap": "Job done",
+"Lihat bukti": "View proof",
+"Lihat butiran": "View details",
+"Masuk daripada invois": "Came from an invoice",
+"Masuk daripada sebut harga": "Came from a quotation",
+"Menu operasi": "Operations menu",
+"Mesin pemotong mi": "Noodle cutter",
+"Mesin pengisi cecair": "Liquid filling machine",
+"Mula semula contoh": "Reset sample data",
+"Data contoh dimulakan semula.": "Sample data has been reset.",
+"Nama syarikat atau pelanggan": "Company or customer name",
+"Padam tandatangan": "Clear signature",
+"Pasang": "Install",
+"Pasukan kita": "Our team",
+"Pelanggan, kawasan atau invois": "Customer, area or invoice",
+"Perjalanan job": "Job history",
+"Pesanan untuk krew": "Note for the crew",
+"Pilih “Pasukan kita” dan job terus masuk ke Operasi. Tak perlu taip dua kali.": "Choose “Our team” and the job goes straight to Operations. No typing twice.",
+"Ruang tandatangan": "Signature area",
+"Sahkan customer": "Confirm customer",
+"Sebut harga": "Quotation",
+"Sebut harga sahaja": "Quotation only",
+"Selamat pagi": "Good morning",
+"Selamat petang": "Good evening",
+"Selamat malam": "Good night",
+"Semak tab Belum jadual untuk job yang menunggu.": "Check the Unscheduled tab for waiting jobs.",
+"Semua siap": "All done",
+"Siapa pergi": "Who is going",
+"Siapkan job": "Complete job",
+"Simpan jadual": "Save schedule",
+"Syarikat Contoh OS": "Sample Company OS",
+"Tambah barang": "Add item",
+"Tambah gambar": "Add photo",
+"Tanda urgent": "Mark urgent",
+"Tetapkan tarikh": "Set date",
+"Tiada job hari ini": "No jobs today",
+"Tiada padanan": "No matches",
+"Tukar tema cerah atau gelap": "Switch light or dark theme",
+"Tunggu": "Waiting",
+"Urgent, dahulukan job ini": "Urgent, do this job first",
+"job belum disahkan dengan customer": "jobs not yet confirmed with the customer",
+"job sedia keluar, belum ada tarikh": "jobs ready to go, no date yet",
+"job terlepas tarikh": "jobs past their date",
+"Belum ada krew": "No crew yet",
+"Lapang": "Free",
+"Bebas": "Any time",
+"Alamat belum diisi": "No address yet",
+"Mesin lama rosak. Customer minta secepat mungkin.": "Old machine is broken. Customer wants it as soon as possible.",
+"Tiga orang staf akan belajar.": "Three staff will be trained.",
+"Pilih siapa yang pergi dahulu.": "Choose who is going first.",
+"Tanda semua barang dahulu, supaya tiada yang tertinggal.": "Tick every item first so nothing is left behind.",
+"Minta penerima tandatangan.": "Ask the receiver to sign.",
+"Pilih tarikh dahulu.": "Choose a date first.",
+"Isi sekurang-kurangnya satu barang.": "Add at least one item.",
+"Krew perlukan alamat.": "The crew needs an address.",
+"Masa berubah. Sahkan semula dengan customer.": "The time changed. Confirm again with the customer.",
+"Belum disimpan. Semak internet dan cuba lagi.": "Not saved. Check your internet and try again.",
+"Belum disimpan. Semak internet.": "Not saved. Check your internet.",
+"Barang baharu": "New item",
+"Bukan untuk job": "Not for a job",
+"Cari barang": "Search items",
+"Cetak label": "Print labels",
+"Dakwat pencetak tarikh": "Date printer ink",
+"Halakan kamera pada label.": "Point the camera at a label.",
+"Imbas barang dahulu": "Scan an item first",
+"Jenis pergerakan": "Movement type",
+"Kamera tidak dijumpai. Taip kod di bawah.": "No camera found. Type the code below.",
+"Kamera perlukan alamat https. Taip kod di bawah.": "The camera needs an https address. Type the code below.",
+"Kamera disekat. Benarkan dalam tetapan pelayar, atau taip kod.": "Camera is blocked. Allow it in browser settings, or type the code.",
+"Kira": "Count",
+"Kira stok": "Stock count",
+"Kiraan": "Counts",
+"Kod barang": "Item code",
+"Kosongkan": "Clear",
+"Lampu telefon": "Phone light",
+"Luar rak": "Off the rack",
+"Menu inventori": "Inventory menu",
+"Mesin pembungkus kerepek": "Chip packing machine",
+"Mesin pengedap band": "Band sealer",
+"Nama, kod atau lokasi": "Name, code or location",
+"Penuh": "Full",
+"Pilih label dahulu": "Choose labels first",
+"Pilih rak": "Choose a rack",
+"Pilih semua": "Select all",
+"Pita pengedap teflon": "Teflon sealing tape",
+"Rak A": "Rack A",
+"Rak B": "Rack B",
+"Rak C": "Rack C",
+"Sarung tangan haba": "Heat gloves",
+"Semua rekod": "All history",
+"Simpan dan jana QR": "Save and make QR",
+"Stok sekarang": "Stock now",
+"Stor Contoh": "Sample Store",
+"Tali sawat penghantar": "Conveyor belt",
+"Tempat di rak": "Place on the rack",
+"Tiada label lagi? Ketik satu untuk mencuba.": "No labels yet? Tap one to try.",
+"Tutup kamera": "Close camera",
+"Ubah barang": "Edit item",
+"Untuk job": "For job",
+"unit di rak": "units on the rack",
+"Belum ada.": "None yet.",
+"Belum ada pergerakan.": "No movements yet.",
+"Tiada rekod.": "No history.",
+"Tiada barang yang sepadan.": "No matching items.",
+"Kiraan disimpan.": "Count saved."
+},
+"ops-inventori-qr": {
+"Akan datang": "Coming up",
+"Disahkan": "Confirmed",
+"Bertolak": "Set off",
+"Nama penerima": "Receiver’s name",
+"Orang dihubungi": "Contact person",
+"Pergerakan": "Movements",
+"Rekod": "History",
+"Masuk": "In",
+"Keluar": "Out",
+"Barang": "Items",
+"Tambah": "Add",
+"Cetak": "Print",
+"Kiraan": "Counts",
+"Kira": "Count",
+"Rak": "Rack",
+"Job hari ini sedang berjalan.": "Today’s jobs are under way.",
+"Tiada job lagi untuk hari ini.": "No more jobs for today.",
+"Mesin pelabel botol": "Bottle labelling machine",
+"Aha": "Sun",
+"Ajar guna": "Training",
+"Alamat penghantaran": "Delivery address",
+"Ambil sendiri": "Self pickup",
+"Ambil balik": "Collect back",
+"Atur": "To plan",
+"Barang sedia": "Stock ready",
+"Belum disahkan": "Not confirmed",
+"Belum jadual": "Unscheduled",
+"Belum sahkan": "Not yet confirmed",
+"Sudah sahkan": "Confirmed",
+"Bila keluar": "When to go",
+"Bila-bila": "Any time",
+"Buang barang": "Remove item",
+"Buka job": "Open job",
+"Bukti serahan": "Proof of delivery",
+"Cara penghantaran": "Delivery method",
+"Cari job": "Search jobs",
+"Cuba nama pelanggan, kawasan atau nombor invois.": "Try a customer name, area or invoice number.",
+"Customer mahu": "Customer wants",
+"Dah sampai?": "Arrived?",
+"Dokumen terkini": "Latest documents",
+"Elemen pemanas": "Heating element",
+"Hantar": "Deliver",
+"Hantar mesej pengesahan": "Send confirmation message",
+"Ini baru sebut harga. Job boleh dijadualkan selepas ia menjadi invois.": "This is only a quotation. The job can be scheduled once it becomes an invoice.",
+"Inventori QR": "QR Inventory",
+"Isi nama penerima.": "Enter the receiver’s name.",
+"Jadikan invois": "Make invoice",
+"Jadual krew": "Crew schedule",
+"Job Operasi": "Operation Jobs",
+"Job baharu daripada jualan akan muncul di sini.": "New jobs from sales will appear here.",
+"Jualan & invois": "Sales & invoices",
+"Jualan baharu": "New sale",
+"Kembali ke OS": "Back to OS",
+"Kerja bagus. Balik dan rehat.": "Good work. Head home and rest.",
+"Kurier": "Courier",
+"Laluan job hari ini": "Today’s job route",
+"Leret untuk bertolak": "Slide to set off",
+"Leret bila sampai": "Slide when you arrive",
+"Leret untuk siapkan": "Slide to complete",
+"Sampai di lokasi": "Arrived on site",
+"Job siap": "Job done",
+"Lihat bukti": "View proof",
+"Lihat butiran": "View details",
+"Masuk daripada invois": "Came from an invoice",
+"Masuk daripada sebut harga": "Came from a quotation",
+"Menu operasi": "Operations menu",
+"Mesin pemotong mi": "Noodle cutter",
+"Mesin pengisi cecair": "Liquid filling machine",
+"Mula semula contoh": "Reset sample data",
+"Data contoh dimulakan semula.": "Sample data has been reset.",
+"Nama syarikat atau pelanggan": "Company or customer name",
+"Padam tandatangan": "Clear signature",
+"Pasang": "Install",
+"Pasukan kita": "Our team",
+"Pelanggan, kawasan atau invois": "Customer, area or invoice",
+"Perjalanan job": "Job history",
+"Pesanan untuk krew": "Note for the crew",
+"Pilih “Pasukan kita” dan job terus masuk ke Operasi. Tak perlu taip dua kali.": "Choose “Our team” and the job goes straight to Operations. No typing twice.",
+"Ruang tandatangan": "Signature area",
+"Sahkan customer": "Confirm customer",
+"Sebut harga": "Quotation",
+"Sebut harga sahaja": "Quotation only",
+"Selamat pagi": "Good morning",
+"Selamat petang": "Good evening",
+"Selamat malam": "Good night",
+"Semak tab Belum jadual untuk job yang menunggu.": "Check the Unscheduled tab for waiting jobs.",
+"Semua siap": "All done",
+"Siapa pergi": "Who is going",
+"Siapkan job": "Complete job",
+"Simpan jadual": "Save schedule",
+"Syarikat Contoh OS": "Sample Company OS",
+"Tambah barang": "Add item",
+"Tambah gambar": "Add photo",
+"Tanda urgent": "Mark urgent",
+"Tetapkan tarikh": "Set date",
+"Tiada job hari ini": "No jobs today",
+"Tiada padanan": "No matches",
+"Tukar tema cerah atau gelap": "Switch light or dark theme",
+"Tunggu": "Waiting",
+"Urgent, dahulukan job ini": "Urgent, do this job first",
+"job belum disahkan dengan customer": "jobs not yet confirmed with the customer",
+"job sedia keluar, belum ada tarikh": "jobs ready to go, no date yet",
+"job terlepas tarikh": "jobs past their date",
+"Belum ada krew": "No crew yet",
+"Lapang": "Free",
+"Bebas": "Any time",
+"Alamat belum diisi": "No address yet",
+"Mesin lama rosak. Customer minta secepat mungkin.": "Old machine is broken. Customer wants it as soon as possible.",
+"Tiga orang staf akan belajar.": "Three staff will be trained.",
+"Pilih siapa yang pergi dahulu.": "Choose who is going first.",
+"Tanda semua barang dahulu, supaya tiada yang tertinggal.": "Tick every item first so nothing is left behind.",
+"Minta penerima tandatangan.": "Ask the receiver to sign.",
+"Pilih tarikh dahulu.": "Choose a date first.",
+"Isi sekurang-kurangnya satu barang.": "Add at least one item.",
+"Krew perlukan alamat.": "The crew needs an address.",
+"Masa berubah. Sahkan semula dengan customer.": "The time changed. Confirm again with the customer.",
+"Belum disimpan. Semak internet dan cuba lagi.": "Not saved. Check your internet and try again.",
+"Belum disimpan. Semak internet.": "Not saved. Check your internet.",
+"Barang baharu": "New item",
+"Bukan untuk job": "Not for a job",
+"Cari barang": "Search items",
+"Cetak label": "Print labels",
+"Dakwat pencetak tarikh": "Date printer ink",
+"Halakan kamera pada label.": "Point the camera at a label.",
+"Imbas barang dahulu": "Scan an item first",
+"Jenis pergerakan": "Movement type",
+"Kamera tidak dijumpai. Taip kod di bawah.": "No camera found. Type the code below.",
+"Kamera perlukan alamat https. Taip kod di bawah.": "The camera needs an https address. Type the code below.",
+"Kamera disekat. Benarkan dalam tetapan pelayar, atau taip kod.": "Camera is blocked. Allow it in browser settings, or type the code.",
+"Kira stok": "Stock count",
+"Kod barang": "Item code",
+"Kosongkan": "Clear",
+"Lampu telefon": "Phone light",
+"Luar rak": "Off the rack",
+"Menu inventori": "Inventory menu",
+"Mesin pembungkus kerepek": "Chip packing machine",
+"Mesin pengedap band": "Band sealer",
+"Nama, kod atau lokasi": "Name, code or location",
+"Penuh": "Full",
+"Pilih label dahulu": "Choose labels first",
+"Pilih rak": "Choose a rack",
+"Pilih semua": "Select all",
+"Pita pengedap teflon": "Teflon sealing tape",
+"Rak A": "Rack A",
+"Rak B": "Rack B",
+"Rak C": "Rack C",
+"Sarung tangan haba": "Heat gloves",
+"Semua rekod": "All history",
+"Simpan dan jana QR": "Save and make QR",
+"Stok sekarang": "Stock now",
+"Stor Contoh": "Sample Store",
+"Tali sawat penghantar": "Conveyor belt",
+"Tempat di rak": "Place on the rack",
+"Tiada label lagi? Ketik satu untuk mencuba.": "No labels yet? Tap one to try.",
+"Tutup kamera": "Close camera",
+"Ubah barang": "Edit item",
+"Untuk job": "For job",
+"unit di rak": "units on the rack",
+"Belum ada.": "None yet.",
+"Belum ada pergerakan.": "No movements yet.",
+"Tiada rekod.": "No history.",
+"Tiada barang yang sepadan.": "No matching items.",
+"Kiraan disimpan.": "Count saved."
 }
 },
 "kit": {

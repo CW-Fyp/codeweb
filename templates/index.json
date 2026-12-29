@@ -1,6 +1,6 @@
 {
  "arahan": "Bila pengguna beri pautan mana-mana templat: hasil akhir sebiji macam asal, tukar maklumat sahaja. Lihat GUNA-TEMPLAT.md.",
- "jumlah": 214,
+ "jumlah": 216,
  "templat": [
   {
    "fail": "penuh-pelancongan",
@@ -3702,6 +3702,50 @@
    "pautan": "https://cw-fyp.github.io/codeweb/templates/sis-hotel.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/sis-hotel.html",
    "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/sis-hotel.jpg"
+  },
+  {
+   "fail": "ops-job-operasi",
+   "nama": "Job Operasi — Penghantaran & kerja lapangan",
+   "kategori": "Sistem & Aplikasi Web",
+   "gaya": "Merah, putih, hitam + sedikit kuning",
+   "penerangan": "Papan kerja pasukan operasi untuk telefon. Invois yang ditanda “Pasukan kita” terus menjadi job: urgent, bila boleh keluar, tarikh disahkan customer, krew, telefon, WhatsApp dan Waze. Van bergerak di peta jalan ikut job siap, leret untuk bertolak, tandatangan dan gambar sebagai bukti. Ada kad kecil untuk skrin OS dan kit PHP + SQL.",
+   "ciri": [
+    "Job automatik daripada invois",
+    "Leret untuk bertolak",
+    "Tandatangan + gambar bukti",
+    "Kad untuk OS"
+   ],
+   "warna": [
+    "#df1220",
+    "#ffffff",
+    "#17100f",
+    "#ffc71f"
+   ],
+   "pautan": "https://cw-fyp.github.io/codeweb/templates/ops-job-operasi.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/ops-job-operasi.html",
+   "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/ops-job-operasi.jpg"
+  },
+  {
+   "fail": "ops-inventori-qr",
+   "nama": "Inventori QR — Imbas stok masuk & keluar",
+   "kategori": "Sistem & Aplikasi Web",
+   "gaya": "Merah dan putih, rak 3D kotak",
+   "penerangan": "Stok untuk telefon: rak isometrik yang menunjukkan kotak sebenar, imbas banyak barang berturut-turut dengan kamera (Android dan iPhone) atau pembaca USB, masuk, keluar dan kira stok, cetak label A4 atau termal 50×30 mm, rekod dan CSV. Bersambung dengan templat Job Operasi. Ada kit PHP + SQL.",
+   "ciri": [
+    "Rak 3D ikut stok",
+    "Imbas berturut-turut",
+    "Cetak label QR",
+    "Sambung ke Job Operasi"
+   ],
+   "warna": [
+    "#df1220",
+    "#ffffff",
+    "#17100f",
+    "#ffc71f"
+   ],
+   "pautan": "https://cw-fyp.github.io/codeweb/templates/ops-inventori-qr.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/ops-inventori-qr.html",
+   "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/ops-inventori-qr.jpg"
   },
   {
    "fail": "sis-qr-aset",

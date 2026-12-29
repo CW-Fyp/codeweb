@@ -399,6 +399,13 @@ Pengguna menghantar 5 video; semuanya dibina semula dengan rekaan dan kod sendir
 - Jangan tulis domain sebenar dalam repo awam ini.
 - Keselamatan: blok `# BEGIN katalog` dalam `.htaccess` laman ditulis oleh skrip (baris cPanel dikekalkan): tiada senarai folder, PHP/ini/fail tersembunyi disekat, HTTPS dipaksa, pengepala keselamatan. Tukar peraturan dalam `cpanel_deploy.sh`, bukan di cPanel.
 
+## v9.59 (29 Dis 2026): dua templat operasi untuk telefon (216 templat)
+- **`templates/ops-job-operasi.html`** (nama katalog: Job Operasi): skrin OS dengan kad kecil `.kad-ops` → papan job. Muka `#os #hari #jadual #jual`. `jobDaripadaDokumen(dok)` = jambatan Jualan → Operasi (satu dokumen = satu job; sebut harga = `tentatif`, tidak boleh dijadualkan sehingga menjadi invois). Status: tentatif, baru, jadual, jalan, sampai, siap. Leret (`geser()`) menolak jika krew, barang, nama penerima atau tandatangan belum lengkap.
+- **`templates/ops-inventori-qr.html`** (Inventori QR): rak isometrik SVG (`iso()`), QR versi 2-M dijana sendiri (kod ≤ 26 aksara), imbas = BarcodeDetector, sandaran `templates/pustaka/jsqr.min.js` (Apache-2.0) untuk iPhone. Semua stok berubah melalui `catat()`. Membaca `ops-job-v1` untuk menanda barang job.
+- Warna kedua-duanya: merah `#df1220`, putih, hitam, kuning `#ffc71f` (pilihan pengguna). Tukar di `:root` sahaja.
+- `const API = ''` = localStorage; isi URL untuk kit `php-kit/ops/` (api.php + skema.sql; PDO, CSRF, transaksi, `staf` daripada sesi OS). ZIP: `cd php-kit && zip -qrX ops-php-kit.zip ops`.
+- English: frasa pendek mesti masuk `khas` setiap templat, BUKAN `kamus` (kamus terpakai pada semua templat: "Hantar" bertukar daripada Send kepada Deliver di tempat lain). Ujian: `tools/tests/ops.py`.
+
 ## v9.58 (29 Dis 2026): nama CodeWeb, SEO, kod penuh, direktori MCP
 - **Nama laman kini CodeWeb** (dahulu Katalog Web), repo `CW-Fyp/codeweb`. Alamat laman KEKAL `kataloghtml.unisoc.cc` (pilihan pengguna). Klon cPanel masih guna folder dan alamat repo lama; GitHub menghalakannya. JANGAN cipta repo baharu bernama `katalog-efek-html`, nanti halaan itu putus.
 - **SEO:** tajuk dan huraian 21 halaman ikut istilah yang orang taip ("template website", "kod HTML", "kod warna HTML", "projek FYP", "source code"). Semua 214 templat kini ada dalam sitemap dan sebagai senarai HTML biasa dalam `templat.html` (`<!--statik-->`, dijana `build_seo.py`, diganti oleh JS). JANGAN letak canonical dalam fail templat: orang menyalinnya ke laman sendiri.
