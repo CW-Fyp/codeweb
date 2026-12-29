@@ -7,6 +7,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 R = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(R / 'tools')); import pameran
 KELUAR = [R / 'js/mcp-data.json', R / 'js/mcp-rujukan.json']
 DIR = {'api': 'API', 'aset': 'aset', 'ui': 'komponen UI', 'js': 'pustaka JavaScript', 'ai': 'alat AI'}
 KOMP = [('komponen-data', 'komponen-salin'), ('corak-data', 'corak-susun-atur'), ('layout-unik-data', 'layout-unik'),
@@ -54,6 +55,8 @@ def jana():
         g.goto(asal + 'robots.txt'); g.add_script_tag(path=str(R / 'js/banding-data.js'))
         tambah('komponen.banding', 'banding', [{'nama': i['nama'] + ' (CSS, Tailwind, Bootstrap)', 'info': i['nota'], 'kategori': 'Satu komponen, 3 cara', 'beban': '', 'anchor': '',
             'kod': {f'{c}_{k}': v for c in ('css', 'tw', 'bs') for k, v in i[c].items()}} for i in g.evaluate('() => window.BANDING')])
+        item.extend({'nama': k['nama'], 'info': f"{k['baris']} {k['cara']} Sesuai untuk: {k['guna']}. three.js webgl blender 3d hero", 'kategori': 'Pameran 3D', 'beban': k['b'], 'id': 'karya-' + k['id'],
+                     'jenis': 'karya', 'laman': f"pameran/{k['id']}.html", 'kod': {'html': pameran.salinan(k['id']), 'prompt': k['prompt']}} for k in pameran.KARYA)
         sumber = []
         for f, jenis in DIR.items():
             g.goto(asal + 'robots.txt'); g.add_script_tag(path=str(R / f'js/dir-{f}.js'))

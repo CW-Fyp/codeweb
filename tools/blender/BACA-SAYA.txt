@@ -1,0 +1,14 @@
+Skrip Blender untuk Pameran CodeWeb
+===================================
+Kamera, pulau dan bilik dimodel sepenuhnya oleh skrip ini. Tiada fail .blend atau aset luar.
+
+Pasang (tanpa membuka Blender):   pip install bpy numpy opencv-python-headless
+
+kamera.py    72 imej kamera terurai   D=imej W=960 H=600 SP=14 python3 kamera.py
+pulau.py     GLB + cahaya siang/malam SZ=2048 SP=48 python3 pulau.py
+bilik.py     GLB + cahaya siang/malam SZ=2048 SP=48 python3 bilik.py
+tekstur.py   tukar hasil .npy kepada tekstur .webp yang siap untuk web
+sama.py      fungsi kongsi: bahan, bentuk, lampu, kamera, bakar cahaya
+
+SP = sampel. Kecilkan (4) untuk cubaan pantas. Tanpa kad grafik, satu cahaya 2048 px mengambil kira-kira 12 minit.
+Bebas digunakan dan diubah, termasuk untuk projek komersial.

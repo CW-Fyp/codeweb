@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zarah berubah bentuk — CodeWeb Pameran</title>
+<meta name="description" content="60 ribu zarah yang bertukar daripada model Blender kepada bentuk lain. Skrol untuk menukar, sentuh untuk menolaknya.">
+<meta name="robots" content="index,follow">
+<!--cw--><link rel="canonical" href="https://kataloghtml.unisoc.cc/pameran/zarah.html"><meta property="og:type" content="article"><meta property="og:title" content="Zarah berubah bentuk"><meta property="og:description" content="60 ribu zarah yang bertukar daripada model Blender kepada bentuk lain. Skrol untuk menukar, sentuh untuk menolaknya."><meta property="og:image" content="https://kataloghtml.unisoc.cc/pameran/klip/zarah.jpg"><meta name="twitter:card" content="summary_large_image"><!--/cw-->
+<style>
+*{box-sizing:border-box;margin:0}html,body{background:#06070d;color:#fff;font:400 17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-tap-highlight-color:transparent}
+canvas#k{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.h{position:fixed;z-index:5;left:max(20px,env(safe-area-inset-left));top:max(18px,env(safe-area-inset-top));display:flex;gap:10px;align-items:center}
+.h a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:rgb(0 0 0/.38);color:#fff;text-decoration:none;font-size:22px}.h a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.t{position:fixed;z-index:4;left:max(24px,env(safe-area-inset-left));bottom:max(26px,env(safe-area-inset-bottom));max-width:min(30rem,calc(100% - 48px));pointer-events:none}
+.t h1{font-size:clamp(34px,6vw,76px);line-height:.98;letter-spacing:-.035em;font-weight:750;text-wrap:balance}.t p{margin-top:12px;opacity:.85;max-width:26rem}
+.tiada{position:fixed;inset:0;display:grid;place-items:center;text-align:center;padding:30px;background:#111 center/cover;color:#fff;z-index:3}
+main section{height:120vh}main{pointer-events:none}#nm{transition:opacity .35s}.t h1,.t p{text-shadow:0 2px 26px rgb(0 0 0/.75),0 0 4px rgb(0 0 0/.45)}
+</style>
+</head>
+<body>
+<!--cw--><nav class="h"><a href="../pameran.html" aria-label="Kembali ke Pameran">←</a></nav><!--/cw-->
+<canvas id="k"></canvas><main aria-hidden="true"><section></section><section></section><section></section><section></section></main><header class="t"><h1 id="nm">Zarah</h1><p>Skrol untuk menukar bentuk. Sentuh untuk menolak zarah.</p></header>
+<!--cw--><script>
+/* English bila bahasa CodeWeb ialah EN */
+try{if(localStorage.getItem('lang')==='en'){const D={"Kembali ke Pameran":"Back to the Showcase","Pulau":"Island","Zarah":"Particles","Galaksi":"Galaxy","DNA":"DNA","CodeWeb":"CodeWeb","Skrol untuk menukar bentuk. Sentuh untuk menolak zarah.":"Scroll to change the shape. Touch to push the particles away.","Pelayar ini tidak menyokong WebGL 2. Cuba Chrome, Edge atau Safari terkini.":"This browser does not support WebGL 2. Try the latest Chrome, Edge or Safari."},g=()=>{document.documentElement.lang='en';const w=document.createTreeWalker(document.body,4);let n;while(n=w.nextNode()){const s=n.data.trim();if(D[s])n.data=D[s]}document.querySelectorAll('[aria-label]').forEach(e=>{const s=D[e.getAttribute('aria-label')];s&&e.setAttribute('aria-label',s)})};g();new MutationObserver(g).observe(document.body,{childList:true,subtree:true,characterData:true})}}catch{}
+</script><!--/cw-->
+<script src="aset/three.js"></script>
+<script>
+/* Pembantu: jam, saiz, henti bila tab disorok, hormat "kurang gerakan" */
+const kurang = matchMedia('(prefers-reduced-motion: reduce)').matches, dpr = Math.min(devicePixelRatio || 1, innerWidth < 700 ? 1.5 : 1.75);
+let masa = 0;
+function gelung(lukis) {
+  let lalu = 0, minta = true; const bangun = () => { minta = true; };
+  ['pointermove', 'pointerdown', 'scroll', 'resize', 'click'].forEach(e => addEventListener(e, bangun, { passive: true }));
+  const langkah = kini => { const dt = Math.min(.05, (kini - lalu) / 1000 || .016); lalu = kini;
+    if (!document.hidden && !window.rakam && (!kurang || minta)) { minta = false; if (!kurang) masa += dt; lukis(masa, dt); } requestAnimationFrame(langkah); };
+  requestAnimationFrame(langkah); window.bingkai = (t, dt = 1 / 30) => { masa = t; lukis(t, dt); };   // untuk rakaman pratonton
+}
+function gagal(gambar) { const d = document.createElement('div'); d.className = 'tiada'; d.style.backgroundImage = `linear-gradient(#0008,#0008),url(klip/${gambar.replace('.webp', '.jpg')})`; d.textContent = 'Pelayar ini tidak menyokong WebGL 2. Cuba Chrome, Edge atau Safari terkini.'; document.body.append(d); }
+
+window.muat = 1;
+(async () => {
+  let R; const c = document.getElementById('k'); try { R = new THREE.WebGLRenderer({ canvas: c }); } catch { return gagal('zarah.webp'); }
+  R.setPixelRatio(dpr); const S = new THREE.Scene(), K = new THREE.PerspectiveCamera(38, 1, .1, 100), N = innerWidth < 700 ? 34000 : 62000; K.position.z = 11;
+  let b = 5; const r = () => (b = (b * 16807) % 2147483647) / 2147483647, B = [], W = [], isi = f => { const p = new Float32Array(N * 3), w = new Float32Array(N * 3); for (let i = 0; i < N; i++) { const q = f(i / N, i); p.set(q[0], i * 3); w.set(q[1], i * 3); } B.push(p); W.push(w); };
+  const cam = (a, b, t) => a.map((x, i) => x + (b[i] - x) * t);
+  /* 1: galaksi */
+  isi(() => { const l = Math.floor(r() * 4), d = Math.pow(r(), .62) * 4.3, a = l * 1.5708 + d * 1.05 + (r() - .5) * .9 / (d * .5 + .5), q = Math.exp(-d) * 1.1; return [[Math.cos(a) * d, (r() - .5) * (q + .1), Math.sin(a) * d], cam([1, .72, .42], [.36, .45, 1], Math.min(1, d / 3.4))]; });
+  /* 2: sampel permukaan model Blender, warna diambil dari tekstur */
+  const gb = u => new Promise((y, n) => { const g = new Image(); g.onload = () => y(g); g.onerror = n; g.src = 'aset/' + u; });
+  for (const [f, t, s, y] of [['pulau', 'pulau-siang', .98, .6]]) { const [g, im] = await Promise.all([new THREE.GLTFLoader().loadAsync(`aset/${f}.glb`), gb(t + '.webp')]), m = g.scene.getObjectByProperty('type', 'Mesh'), z = document.createElement('canvas'); z.width = z.height = 1024; const x = z.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0, 1024, 1024); const D = x.getImageData(0, 0, 1024, 1024).data;
+    m.updateMatrixWorld(); const sm = new THREE.MeshSurfaceSampler(m).setRandomGenerator(r).build(), p = new THREE.Vector3(), nn = new THREE.Vector3(), cc = new THREE.Color(), uv = new THREE.Vector2(); isi(() => { sm.sample(p, nn, cc, uv); const i = (Math.min(1023, Math.max(0, Math.floor(uv.y * 1024))) * 1024 + Math.min(1023, Math.max(0, Math.floor(uv.x * 1024)))) * 4; return [[p.x * s, p.y * s + y, p.z * s], [D[i] / 255, D[i + 1] / 255, D[i + 2] / 255].map(v => .12 + Math.pow(v, 1.5) * 2.1)]; }); }
+  /* 3: DNA */
+  isi(() => { const h = (r() - .5) * 8.4, s = r() < .5 ? 0 : Math.PI, a = h * 1.25 + s; if (r() < .26) { const n = Math.round(h * 2.6) / 2.6, q = r() * 2 - 1, k = n * 1.25; return [[Math.cos(k) * q * 1.5, n, Math.sin(k) * q * 1.5], cam([1, .35, .5], [.3, .9, .95], (q + 1) / 2)]; } const j = r() * 6.28, d = .17 * Math.sqrt(r()); return [[Math.cos(a) * 1.5 + Math.cos(j) * d, h + Math.sin(j) * d, Math.sin(a) * 1.5 + Math.cos(j * 2) * d], s ? [1, .3, .48] : [.24, .85, .95]]; });
+  /* 4: tulisan */
+  { const z = document.createElement('canvas'); z.width = 1200; z.height = 300; const x = z.getContext('2d'); x.font = '800 230px system-ui,sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('CodeWeb', 600, 158, 1140); const D = x.getImageData(0, 0, 1200, 300).data, T = []; for (let y = 0; y < 300; y += 2) for (let q = 0; q < 1200; q += 2) if (D[(y * 1200 + q) * 4 + 3] > 120) T.push([q, y]); isi(() => { const q = T[Math.floor(r() * T.length)]; return [[(q[0] + r() * 2 - 600) / 128, (158 - q[1] + r() * 2) / 128, (r() - .5) * .5], cam([.45, 1, .55], [1, .85, .3], q[0] / 1200)]; }); }
+  const g = new THREE.BufferGeometry(), at = n => g.setAttribute(n, new THREE.BufferAttribute(new Float32Array(N * 3), 3)); at('position'); at('p2'); at('c1'); at('c2'); g.setAttribute('s', new THREE.BufferAttribute(new Float32Array(N).map(r), 1));
+  const u = { t: { value: 0 }, k: { value: 0 }, m: { value: new THREE.Vector3(99, 99, 0) }, d: { value: dpr }, h: { value: 1 } };
+  const P = new THREE.Points(g, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: u, vertexShader: `attribute vec3 p2,c1,c2;attribute float s;uniform float t,k,d,h;uniform vec3 m;varying vec3 c;
+    vec3 ar(vec3 p){return vec3(sin(p.y*1.7+t*.6)+cos(p.z*1.3),sin(p.z*1.5+t*.5)+cos(p.x*1.9),sin(p.x*1.6+t*.7)+cos(p.y*1.4));}
+    void main(){float q=clamp(k*1.7-s*.7,0.,1.);q=q*q*(3.-2.*q);vec3 p=mix(position,p2,q);float z=sin(q*3.1416);p+=ar(p*1.1+s*2.)*z*1.15;p+=ar(p*2.3)*.018;c=mix(c1,c2,q)*(1.+z*.9);
+      vec4 e=modelViewMatrix*vec4(p,1.);vec2 v=e.xy-m.xy;float l=length(v);e.xy+=v/(l+.001)*exp(-l*l*1.6)*1.15;e.z+=exp(-l*l*1.6)*1.4;gl_PointSize=(1.25+2.5*s*s)*d*h*8.6/-e.z;gl_Position=projectionMatrix*e;}`, fragmentShader: 'varying vec3 c;void main(){float l=length(gl_PointCoord-.5);if(l>.5)discard;gl_FragColor=vec4(c*smoothstep(.5,.0,l)*1.05,1.);}' })); P.frustumCulled = false; S.add(P);
+  let kini = -1; const pasang = i => { if (i === kini) return; kini = i; const s = (n, a) => { g.attributes[n].array.set(a); g.attributes[n].needsUpdate = true; }; s('position', B[i]); s('p2', B[i + 1]); s('c1', W[i]); s('c2', W[i + 1]); };
+  const NAMA = ['Galaksi', 'Pulau', 'DNA', 'CodeWeb'], nm = document.getElementById('nm'); let nl = -1; const C = new THREE.EffectComposer(R); C.addPass(new THREE.RenderPass(S, K)); C.addPass(new THREE.UnrealBloomPass(new THREE.Vector2(256, 256), .3, .45, .3)); C.addPass(new THREE.OutputPass());
+  const saiz = () => { R.setSize(innerWidth, innerHeight, false); C.setPixelRatio(dpr); C.setSize(innerWidth, innerHeight); K.aspect = innerWidth / innerHeight; K.position.z = K.aspect < 1 ? 19 : 11.5; u.h.value = innerHeight / 800; K.updateProjectionMatrix(); }; saiz(); addEventListener('resize', saiz);
+  let f = 0, m = [99, 99], ada = 0; addEventListener('pointermove', e => { const h = Math.tan(K.fov * Math.PI / 360) * K.position.z; m = [(e.clientX / innerWidth * 2 - 1) * h * K.aspect, (1 - e.clientY / innerHeight * 2) * h]; }); addEventListener('pointerleave', () => m = [99, 99]); window.muat = 0;
+  gelung((t, dt) => { const p = window.rakam ? Math.min(.999, t / 8) : Math.min(.9999, scrollY / (document.documentElement.scrollHeight - innerHeight)), x = p * 3, i = Math.min(2, Math.floor(x)); let q = x - i; q = Math.max(0, Math.min(1, (q - .18) / .64)); const sa = i + q; f += (sa - f) * (kurang || window.rakam ? 1 : 1 - Math.exp(-dt * 7)); const j = Math.min(2, Math.floor(f)); pasang(j); u.k.value = f - j; u.t.value = t; u.m.value.x += (m[0] - u.m.value.x) * .2; u.m.value.y += (m[1] - u.m.value.y) * .2;
+    const n = Math.round(f); if (n !== nl) { nl = n; nm.textContent = NAMA[n]; } const tl = Math.max(0, f - 2); P.rotation.y = (t * .16 + .7) * (1 - tl) + (tl ? Math.sin(t * .5) * .22 * tl : 0) + (1 - tl) * 0; P.rotation.x = .42 * Math.max(0, 1 - f) + .22 * Math.min(1, f) * (1 - tl); C.render(); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pulau terapung — CodeWeb Pameran</title>
+<meta name="description" content="Kampung terapung dimodel dalam Blender dengan cahaya yang dibakar. Pusing, zum dan tukar siang ke malam.">
+<meta name="robots" content="index,follow">
+<!--cw--><link rel="canonical" href="https://kataloghtml.unisoc.cc/pameran/pulau.html"><meta property="og:type" content="article"><meta property="og:title" content="Pulau terapung"><meta property="og:description" content="Kampung terapung dimodel dalam Blender dengan cahaya yang dibakar. Pusing, zum dan tukar siang ke malam."><meta property="og:image" content="https://kataloghtml.unisoc.cc/pameran/klip/pulau.jpg"><meta name="twitter:card" content="summary_large_image"><!--/cw-->
+<style>
+*{box-sizing:border-box;margin:0}html,body{background:#bfe3ff;color:#fff;font:400 17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-tap-highlight-color:transparent}
+canvas#k{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.h{position:fixed;z-index:5;left:max(20px,env(safe-area-inset-left));top:max(18px,env(safe-area-inset-top));display:flex;gap:10px;align-items:center}
+.h a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:rgb(0 0 0/.38);color:#fff;text-decoration:none;font-size:22px}.h a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.t{position:fixed;z-index:4;left:max(24px,env(safe-area-inset-left));bottom:max(26px,env(safe-area-inset-bottom));max-width:min(30rem,calc(100% - 48px));pointer-events:none}
+.t h1{font-size:clamp(34px,6vw,76px);line-height:.98;letter-spacing:-.035em;font-weight:750;text-wrap:balance}.t p{margin-top:12px;opacity:.85;max-width:26rem}
+.tiada{position:fixed;inset:0;display:grid;place-items:center;text-align:center;padding:30px;background:#111 center/cover;color:#fff;z-index:3}
+body{overflow:hidden;transition:background 1s}.t{color:#12324a;transition:color .8s}.m .t{color:#fff}
+#s{position:fixed;z-index:5;right:max(20px,env(safe-area-inset-right));bottom:max(26px,env(safe-area-inset-bottom));width:112px;height:56px;border:0;border-radius:28px;background:#fff;box-shadow:0 8px 30px rgb(10 40 80/.2);cursor:pointer;padding:0}
+#s i{position:absolute;left:6px;top:6px;width:44px;height:44px;border-radius:50%;background:#ffb733;transition:transform .5s cubic-bezier(.3,1.4,.5,1),background .5s,box-shadow .5s}.m #s{background:#1d2a5c}.m #s i{transform:translateX(56px);background:#1d2a5c;box-shadow:inset -13px -5px 0 0 #ffe9b0}
+@media(max-width:700px){.t{bottom:auto;top:84px}}
+</style>
+</head>
+<body>
+<!--cw--><nav class="h"><a href="../pameran.html" aria-label="Kembali ke Pameran">←</a></nav><!--/cw-->
+<canvas id="k"></canvas><header class="t"><h1>Pulau terapung</h1><p>Dimodel dalam Blender. Seret untuk pusing, cubit untuk zum.</p></header><button id="s" aria-pressed="false" aria-label="Mod malam"><i></i></button>
+<!--cw--><script>
+/* English bila bahasa CodeWeb ialah EN */
+try{if(localStorage.getItem('lang')==='en'){const D={"Kembali ke Pameran":"Back to the Showcase","Pulau":"Island","Pulau terapung":"Floating island","Dimodel dalam Blender. Seret untuk pusing, cubit untuk zum.":"Modelled in Blender. Drag to turn, pinch to zoom.","Mod malam":"Night mode","Pelayar ini tidak menyokong WebGL 2. Cuba Chrome, Edge atau Safari terkini.":"This browser does not support WebGL 2. Try the latest Chrome, Edge or Safari."},g=()=>{document.documentElement.lang='en';const w=document.createTreeWalker(document.body,4);let n;while(n=w.nextNode()){const s=n.data.trim();if(D[s])n.data=D[s]}document.querySelectorAll('[aria-label]').forEach(e=>{const s=D[e.getAttribute('aria-label')];s&&e.setAttribute('aria-label',s)})};g();new MutationObserver(g).observe(document.body,{childList:true,subtree:true,characterData:true})}}catch{}
+</script><!--/cw-->
+<script src="aset/three.js"></script>
+<script>
+/* Pembantu: jam, saiz, henti bila tab disorok, hormat "kurang gerakan" */
+const kurang = matchMedia('(prefers-reduced-motion: reduce)').matches, dpr = Math.min(devicePixelRatio || 1, innerWidth < 700 ? 1.5 : 1.75);
+let masa = 0;
+function gelung(lukis) {
+  let lalu = 0, minta = true; const bangun = () => { minta = true; };
+  ['pointermove', 'pointerdown', 'scroll', 'resize', 'click'].forEach(e => addEventListener(e, bangun, { passive: true }));
+  const langkah = kini => { const dt = Math.min(.05, (kini - lalu) / 1000 || .016); lalu = kini;
+    if (!document.hidden && !window.rakam && (!kurang || minta)) { minta = false; if (!kurang) masa += dt; lukis(masa, dt); } requestAnimationFrame(langkah); };
+  requestAnimationFrame(langkah); window.bingkai = (t, dt = 1 / 30) => { masa = t; lukis(t, dt); };   // untuk rakaman pratonton
+}
+function gagal(gambar) { const d = document.createElement('div'); d.className = 'tiada'; d.style.backgroundImage = `linear-gradient(#0008,#0008),url(klip/${gambar.replace('.webp', '.jpg')})`; d.textContent = 'Pelayar ini tidak menyokong WebGL 2. Cuba Chrome, Edge atau Safari terkini.'; document.body.append(d); }
+
+window.muat = 1;
+(async () => {
+  let R; const c = document.getElementById('k'); try { R = new THREE.WebGLRenderer({ canvas: c, antialias: true, alpha: false }); } catch { return gagal('pulau.webp'); }
+  R.setPixelRatio(dpr); R.outputColorSpace = THREE.LinearSRGBColorSpace;   // tekstur sudah sRGB dan sudah ada cahaya
+  const S = new THREE.Scene(), K = new THREE.PerspectiveCamera(32, 1, .1, 200), O = new THREE.OrbitControls(K, c); K.position.set(8.6, 5.2, 11.8);
+  Object.assign(O, { enableDamping: true, enablePan: false, minDistance: 8, maxDistance: 26, minPolarAngle: .5, maxPolarAngle: 1.75, autoRotate: !kurang, autoRotateSpeed: .7 }); O.target.set(0, -.35, 0);
+  const T = new THREE.TextureLoader(), tx = async u => { const t = await T.loadAsync('aset/' + u); t.flipY = false; t.anisotropy = 8; return t; };
+  const [g, a, b] = await Promise.all([new THREE.GLTFLoader().loadAsync('aset/pulau.glb'), tx('pulau-siang.webp'), tx('pulau-malam.webp')]);
+  const u = { a: { value: a }, b: { value: b }, m: { value: 0 }, t: { value: 0 } }, m = g.scene.getObjectByProperty('type', 'Mesh');
+  m.material = new THREE.ShaderMaterial({ uniforms: u, side: THREE.DoubleSide, vertexShader: 'varying vec2 v;varying vec3 w;uniform float t;void main(){v=uv;w=position;vec3 p=position;float k=smoothstep(1.4,3.,p.y);p.x+=k*.05*sin(t*1.6+p.z*1.3);p.z+=k*.04*cos(t*1.3+p.x);gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}',
+    fragmentShader: 'varying vec2 v;varying vec3 w;uniform sampler2D a,b;uniform float m;void main(){float k=smoothstep(0.,1.,clamp(m*1.6-.3+w.x*-.05,0.,1.));gl_FragColor=vec4(mix(texture2D(a,v).rgb,texture2D(b,v).rgb,k),1.);}' });
+  const P = new THREE.Group(); P.add(g.scene); S.add(P);
+  /* langit, awan, bintang, kunang-kunang */
+  const L = new THREE.Mesh(new THREE.SphereGeometry(80, 32, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, uniforms: u, vertexShader: 'varying vec3 d;void main(){d=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+    fragmentShader: 'varying vec3 d;uniform float m;float h(vec3 p){return fract(sin(dot(p,vec3(12.99,78.23,37.7)))*43758.5);}void main(){float y=d.y*.5+.5;vec3 a=mix(vec3(1.,.93,.82),vec3(.42,.74,.98),smoothstep(.25,.85,y)),b=mix(vec3(.17,.13,.36),vec3(.02,.03,.13),smoothstep(.25,.8,y));vec3 q=floor(d*70.);float s=step(.994,h(q))*smoothstep(.5,.1,length(fract(d*70.)-.5));gl_FragColor=vec4(mix(a,b,m)+s*m,1.);}' })); S.add(L);
+  const aw = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 2), new THREE.ShaderMaterial({ uniforms: u, vertexShader: 'varying float y;void main(){y=normal.y*.5+.5;gl_Position=projectionMatrix*viewMatrix*modelMatrix*instanceMatrix*vec4(position,1.);}', fragmentShader: 'varying float y;uniform float m;void main(){gl_FragColor=vec4(mix(mix(vec3(.74,.84,.95),vec3(1.),y),mix(vec3(.1,.1,.27),vec3(.24,.25,.5),y),m),1.);}' }), 42);
+  const o = new THREE.Object3D(); let n = 0; for (let i = 0; i < 6; i++) { const q = i / 6 * 6.28 + .4, r = 6.4 + (i % 3) * 1.1, y = -1.9 + (i * 1.7) % 4.6; for (let j = 0; j < 7; j++) { o.position.set(Math.cos(q) * r + (j - 3) * .42, y + Math.sin(j * 2.1) * .13, Math.sin(q) * r + Math.cos(j * 1.7) * .3); o.scale.setScalar(.28 + .34 * Math.sin((j + 1) / 8 * 3.14)); o.updateMatrix(); aw.setMatrixAt(n++, o.matrix); } } S.add(aw);
+  const kp = new Float32Array(180).map((_, i) => i % 3 === 1 ? Math.random() * 2.2 : (Math.random() - .5) * 6.4), kg = new THREE.BufferGeometry(); kg.setAttribute('position', new THREE.BufferAttribute(kp, 3));
+  P.add(new THREE.Points(kg, new THREE.ShaderMaterial({ uniforms: u, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, vertexShader: 'uniform float t;varying float f;void main(){vec3 p=position;p.x+=.3*sin(t*.7+p.z*5.);p.y+=.25*sin(t*.9+p.x*4.);p.z+=.3*cos(t*.6+p.y*6.);f=.5+.5*sin(t*2.3+position.x*30.);vec4 e=modelViewMatrix*vec4(p,1.);gl_PointSize=90./-e.z;gl_Position=projectionMatrix*e;}', fragmentShader: 'uniform float m;varying float f;void main(){float d=length(gl_PointCoord-.5);gl_FragColor=vec4(vec3(1.,.85,.35)*pow(max(0.,1.-d*2.),2.6)*f*m*1.5,1.);}' })));
+  const s = document.getElementById('s'); let sasar = 0; s.onclick = () => { sasar = 1 - sasar; s.setAttribute('aria-pressed', !!sasar); document.body.classList.toggle('m', !!sasar); };
+  const saiz = () => { R.setSize(innerWidth, innerHeight, false); K.aspect = innerWidth / innerHeight; K.fov = K.aspect < 1 ? 50 : 32; if (K.aspect > 1.25) K.setViewOffset(innerWidth, innerHeight, -innerWidth * .11, 0, innerWidth, innerHeight); else K.clearViewOffset(); K.updateProjectionMatrix(); }; saiz(); addEventListener('resize', saiz);
+  O.addEventListener('start', () => O.autoRotate = false); window.muat = 0;
+  gelung((t, dt) => { if (window.rakam) { sasar = t > 2.6 && t < 6 ? 1 : 0; const q = .63 + t / 8 * 6.283; K.position.set(Math.sin(q) * 14.6, 5.2, Math.cos(q) * 14.6); } u.t.value = t; u.m.value += (sasar - u.m.value) * (kurang ? 1 : 1 - Math.exp(-dt * 3)); P.position.y = .12 * Math.sin(t * .8); P.rotation.z = .012 * Math.sin(t * .6); aw.rotation.y = t * .02; O.update(dt); R.render(S, K); });
+})();
+</script>
+</body>
+</html>

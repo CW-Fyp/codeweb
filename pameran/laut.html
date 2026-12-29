@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Laut senja — CodeWeb Pameran</title>
+<meta name="description" content="Laut dan langit yang dijana sepenuhnya oleh kod. Skrol untuk bergerak dari senja ke malam berbulan.">
+<meta name="robots" content="index,follow">
+<!--cw--><link rel="canonical" href="https://kataloghtml.unisoc.cc/pameran/laut.html"><meta property="og:type" content="article"><meta property="og:title" content="Laut senja"><meta property="og:description" content="Laut dan langit yang dijana sepenuhnya oleh kod. Skrol untuk bergerak dari senja ke malam berbulan."><meta property="og:image" content="https://kataloghtml.unisoc.cc/pameran/klip/laut.jpg"><meta name="twitter:card" content="summary_large_image"><!--/cw-->
+<style>
+*{box-sizing:border-box;margin:0}html,body{background:#000;color:#fff;font:400 17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-tap-highlight-color:transparent}
+canvas#k{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.h{position:fixed;z-index:5;left:max(20px,env(safe-area-inset-left));top:max(18px,env(safe-area-inset-top));display:flex;gap:10px;align-items:center}
+.h a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:rgb(0 0 0/.38);color:#fff;text-decoration:none;font-size:22px}.h a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.t{position:fixed;z-index:4;left:max(24px,env(safe-area-inset-left));bottom:max(26px,env(safe-area-inset-bottom));max-width:min(30rem,calc(100% - 48px));pointer-events:none}
+.t h1{font-size:clamp(34px,6vw,76px);line-height:.98;letter-spacing:-.035em;font-weight:750;text-wrap:balance}.t p{margin-top:12px;opacity:.85;max-width:26rem}
+.tiada{position:fixed;inset:0;display:grid;place-items:center;text-align:center;padding:30px;background:#111 center/cover;color:#fff;z-index:3}
+main{position:relative;z-index:2;pointer-events:none}main section{height:130vh}
+</style>
+</head>
+<body>
+<!--cw--><nav class="h"><a href="../pameran.html" aria-label="Kembali ke Pameran">←</a></nav><!--/cw-->
+<canvas id="k"></canvas><main aria-hidden="true"><section></section><section></section><section></section></main><header class="t"><h1>Laut senja</h1><p>Tiada gambar, tiada video. Skrol untuk memutar masa ke malam.</p></header>
+<!--cw--><script>
+/* English bila bahasa CodeWeb ialah EN */
+try{if(localStorage.getItem('lang')==='en'){const D={"Kembali ke Pameran":"Back to the Showcase","Laut senja":"Dusk sea","Tiada gambar, tiada video. Skrol untuk memutar masa ke malam.":"No images, no video. Scroll to turn dusk into night.","Pelayar ini tidak menyokong WebGL 2. Cuba Chrome, Edge atau Safari terkini.":"This browser does not support WebGL 2. Try the latest Chrome, Edge or Safari."},g=()=>{document.documentElement.lang='en';const w=document.createTreeWalker(document.body,4);let n;while(n=w.nextNode()){const s=n.data.trim();if(D[s])n.data=D[s]}document.querySelectorAll('[aria-label]').forEach(e=>{const s=D[e.getAttribute('aria-label')];s&&e.setAttribute('aria-label',s)})};g();new MutationObserver(g).observe(document.body,{childList:true,subtree:true,characterData:true})}}catch{}
+</script><!--/cw-->
+<script>
+/* Pembantu: jam, saiz, henti bila tab disorok, hormat "kurang gerakan" */
+const kurang = matchMedia('(prefers-reduced-motion: reduce)').matches, dpr = Math.min(devicePixelRatio || 1, innerWidth < 700 ? 1.5 : 1.75);
+let masa = 0;
+function gelung(lukis) {
+  let lalu = 0, minta = true; const bangun = () => { minta = true; };
+  ['pointermove', 'pointerdown', 'scroll', 'resize', 'click'].forEach(e => addEventListener(e, bangun, { passive: true }));
+  const langkah = kini => { const dt = Math.min(.05, (kini - lalu) / 1000 || .016); lalu = kini;
+    if (!document.hidden && !window.rakam && (!kurang || minta)) { minta = false; if (!kurang) masa += dt; lukis(masa, dt); } requestAnimationFrame(langkah); };
+  requestAnimationFrame(langkah); window.bingkai = (t, dt = 1 / 30) => { masa = t; lukis(t, dt); };   // untuk rakaman pratonton
+}
+function gagal(gambar) { const d = document.createElement('div'); d.className = 'tiada'; d.style.backgroundImage = `linear-gradient(#0008,#0008),url(klip/${gambar.replace('.webp', '.jpg')})`; d.textContent = 'Pelayar ini tidak menyokong WebGL 2. Cuba Chrome, Edge atau Safari terkini.'; document.body.append(d); }
+
+/* Shader skrin penuh tanpa pustaka */
+function layar(frag, uniform = {}) {
+  const c = document.getElementById('k'), g = c.getContext('webgl2', { antialias: false, powerPreference: 'high-performance' }); if (!g) return null;
+  const buat = (j, s) => { const o = g.createShader(j); g.shaderSource(o, s); g.compileShader(o); if (!g.getShaderParameter(o, g.COMPILE_STATUS)) throw Error(g.getShaderInfoLog(o)); return o; };
+  const p = g.createProgram(); g.attachShader(p, buat(g.VERTEX_SHADER, '#version 300 es\nin vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));
+  g.attachShader(p, buat(g.FRAGMENT_SHADER, '#version 300 es\nprecision highp float;out vec4 O;uniform vec2 R,M;uniform float T;' + frag)); g.linkProgram(p); g.useProgram(p);
+  g.bindBuffer(g.ARRAY_BUFFER, g.createBuffer()); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), g.STATIC_DRAW); g.enableVertexAttribArray(0); g.bindAttribLocation(p, 0, 'a'); g.vertexAttribPointer(g.getAttribLocation(p, 'a'), 2, g.FLOAT, false, 0, 0);
+  const U = n => g.getUniformLocation(p, n); let skala = .7;
+  /* turunkan resolusi sendiri jika peranti lambat */
+  let n = 0, jum = 0; const ukur = () => { const w = Math.round(innerWidth * dpr * skala), h = Math.round(innerHeight * dpr * skala); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; g.viewport(0, 0, w, h); } };
+  return { g, U, lukis(t, dt, m, lain) { jum += dt; if (++n === 40) { if (jum / 40 > .026 && skala > .34 && !window.rakam) skala *= .8; n = jum = 0; } ukur(); g.uniform2f(U('R'), c.width, c.height); g.uniform1f(U('T'), t); g.uniform2f(U('M'), m[0], m[1]); lain && lain(g, U); g.drawArrays(g.TRIANGLES, 0, 3); } };
+}
+
+const L = layar(`uniform float S;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}
+float fb(vec2 p){float a=.5,s=0.;for(int i=0;i<5;i++){s+=a*n(p);p=mat2(1.6,1.2,-1.2,1.6)*p;a*=.5;}return s;}
+vec2 wv(vec2 p,vec2 d,float f,float t){float x=dot(d,p)*f+t,w=exp(sin(x)-1.);return vec2(w,-w*cos(x));}
+float ombak(vec2 p,int it){float a=0.,f=.9,sp=1.5,w=1.,sw=0.,s=0.;for(int i=0;i<it;i++){vec2 d=vec2(sin(a),cos(a));vec2 r=wv(p,d,f,T*sp);p+=d*r.y*w*.34;s+=r.x*w;sw+=w;w*=.81;f*=1.19;sp*=1.07;a+=1232.399;}return s/sw;}
+vec3 langit(vec3 d,vec3 m,vec3 bl,bool aw){float y=max(d.y,0.);
+ vec3 a=mix(mix(vec3(1.,.46,.17),vec3(.95,.3,.32),S*1.5),vec3(.02,.045,.11),smoothstep(.45,1.,S)),b=mix(mix(vec3(.2,.32,.62),vec3(.16,.12,.38),S*1.5),vec3(.004,.008,.03),smoothstep(.4,1.,S));
+ vec3 c=mix(a,b,pow(clamp(y*1.7,0.,1.),.52));float md=max(dot(d,m),0.);float sh=1.-smoothstep(.45,.62,S);
+ c+=sh*(vec3(1.,.6,.25)*pow(md,9.)*.55+vec3(1.,.75,.45)*pow(md,90.)*.7+vec3(1.,.9,.7)*smoothstep(.9994,.99965,md)*9.);
+ float bm=max(dot(d,bl),0.),ml=smoothstep(.55,.95,S);c+=ml*(vec3(.5,.6,.85)*pow(bm,60.)*.22+vec3(.95,.97,1.)*smoothstep(.99945,.9996,bm)*(1.6-.7*n(d.xy*60.)));
+ vec2 st=d.xz/(d.y+.35)*42.;c+=ml*step(.985,h(floor(st)))*smoothstep(.2,0.,length(fract(st)-.5))*max(0.,.5+.5*sin(T*2.+h(floor(st)+3.)*60.))*smoothstep(.03,.25,d.y);
+ if(aw&&d.y>.005){vec2 q=d.xz/(d.y+.09)*.62+T*.006;float f=smoothstep(.46,.86,fb(q)+.12*fb(q*4.));vec3 w=mix(mix(vec3(1.,.62,.38),vec3(.72,.3,.42),S*1.4),vec3(.05,.07,.13),smoothstep(.45,.9,S));w+=sh*vec3(1.,.55,.25)*pow(md,5.)*.9;c=mix(c,w,f*.75*smoothstep(.0,.16,d.y));}
+ return c;}
+void main(){vec2 u=(gl_FragCoord.xy*2.-R)/R.y;float el=mix(.12,-.09,min(S*1.55,1.));vec3 m=normalize(vec3(.12,el,1.)),bl=normalize(vec3(-.28,mix(-.1,.36,smoothstep(.5,1.,S)),1.));
+ vec3 o=vec3(T*.12,1.5+.06*sin(T*.7),T*.55),d=normalize(vec3(u.x+(M.x-.5)*.25,u.y+.10+(M.y-.5)*.12+.02*sin(T*.5),1.75));float g=.018*sin(T*.4);d.xy*=mat2(cos(g),-sin(g),sin(g),cos(g));vec3 c;
+ if(d.y<-.002){float H=1.15,t=(o.y-0.)/-d.y*.35;vec3 p=o+d*((o.y-H*.9)/-d.y);float te=(o.y+.2)/-d.y,tt=(o.y-H*.9)/-d.y;for(int i=0;i<34;i++){p=o+d*tt;float y=ombak(p.xz*.55,9)*H-.2;if(p.y-y<.004*tt)break;tt+=max((p.y-y)*.7,.004*tt);if(tt>te*1.5||tt>240.)break;}
+  float e=.012+.0015*tt;vec2 q=p.xz*.55;int it=tt<30.?26:14;float y0=ombak(q,it)*H;vec3 N=normalize(vec3(y0-ombak(q+vec2(e,0),it)*H,e/.55,y0-ombak(q+vec2(0,e),it)*H));N=normalize(mix(N,vec3(0,1,0),.82*min(1.,sqrt(tt*.0085)*1.05)));
+  float F=.03+.97*pow(1.-max(dot(-d,N),0.),5.);vec3 r=reflect(d,N);r.y=abs(r.y);c=langit(r,m,bl,false)*F;
+  vec3 dl=mix(mix(vec3(.02,.13,.17),vec3(.05,.04,.12),S*1.4),vec3(.002,.012,.03),smoothstep(.4,1.,S));float sss=smoothstep(.25,.95,y0/H);c+=dl*(.35+1.1*sss)+(1.-smoothstep(.4,.6,S))*vec3(.9,.42,.16)*pow(sss,4.)*.16;
+  c=mix(min(langit(normalize(vec3(d.x,.004,d.z)),m,bl,false),vec3(1.15)),c,exp(-tt*.0085));}
+ else c=langit(d,m,bl,true);
+ c=max(mix(vec3(dot(c,vec3(.3,.59,.11))),c,1.28),0.)*.66;c=(c*(2.51*c+.03))/(c*(2.43*c+.59)+.14);c=pow(c,vec3(.4545));O=vec4(c+(h(gl_FragCoord.xy+T)-.5)/120.,1);}`);
+if (!L) gagal('laut.webp'); else {
+  let s = 0, m = [.5, .5], q = [.5, .5]; addEventListener('pointermove', e => { q = [e.clientX / innerWidth, 1 - e.clientY / innerHeight]; });
+  gelung((t, dt) => { const mx = document.documentElement.scrollHeight - innerHeight, p = window.rakam ? Math.min(1, t / 7) : scrollY / mx; s += (p - s) * (kurang || window.rakam ? 1 : .07); for (const i of [0, 1]) m[i] += (q[i] - m[i]) * .04; L.lukis(t, dt, m, (g, U) => g.uniform1f(U('S'), s)); });
+}
+</script>
+</body>
+</html>

@@ -67,4 +67,7 @@
   mnu.addEventListener('click', () => menu(true));
   document.addEventListener('click', e => { if (!e.target.closest('.cr')) hs.hidden = true; if (!e.target.closest('.bnav,.bsheet,#mnu')) menu(false); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') { tutup(true); hs.hidden = true; menu(false); } });
+  /* Pameran: video dimuat bila hampir kelihatan */
+  const pv = document.querySelector('.pmr video');
+  if (pv && !matchMedia('(prefers-reduced-motion: reduce)').matches && !(navigator.connection || {}).saveData) new IntersectionObserver(e => { if (e[0].isIntersecting) { if (!pv.src) pv.src = pv.dataset.src; pv.play().catch(() => {}); } else pv.pause(); }, { rootMargin: '100px' }).observe(pv);
 })();

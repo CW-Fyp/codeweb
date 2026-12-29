@@ -399,6 +399,15 @@ Pengguna menghantar 5 video; semuanya dibina semula dengan rekaan dan kod sendir
 - Jangan tulis domain sebenar dalam repo awam ini.
 - Keselamatan: blok `# BEGIN katalog` dalam `.htaccess` laman ditulis oleh skrip (baris cPanel dikekalkan): tiada senarai folder, PHP/ini/fail tersembunyi disekat, HTTPS dipaksa, pengepala keselamatan. Tukar peraturan dalam `cpanel_deploy.sh`, bukan di cPanel.
 
+## v9.60 (30 Dis 2026): Pameran 3D (13 karya) dan Belajar Blender
+- **`pameran.html`** (`css/pameran.css`, `js/pameran.js`): galeri gelap, dua warna (hitam hutan + mangga), sama dalam kedua-dua tema. Kad dijana oleh `tools/pameran.py` di antara `<!--KARYA-->`. Jalur "Masuk bilik gelap" di laman utama.
+- **`pameran/<id>.html`** DIJANA. Sumber: `tools/pameran/<id>.karya` (meta, gaya, badan, js), senarai + prompt `senarai.py`, English `en.json`. Tambah karya: satu `.karya`, satu entri, kemudian `python3 tools/pameran.py`, `python3 tools/pameran/rakam.py klip <id>`, dan `pameran.py` sekali lagi. Bahagian `<!--cw-->` dibuang daripada kod yang disalin dan ZIP.
+- Aset `pameran/aset/`: `three.js` (r188, IIFE, `window.THREE`), GLB + tekstur cahaya bakar, 72 bingkai kamera, `latar-*.webp` (untuk kaca dan pecah; rakam semula dengan `rakam.py latar`). Service worker TIDAK menyimpan `pameran/(aset|klip|zip)/` (besar, video perlu Range).
+- `window.rakam` + `window.bingkai(t, dt)` = lukis bingkai demi bingkai untuk rakaman dan ujian; `window.muat` = masih memuat.
+- Blender: `tools/blender/*.py` (bpy 5.3 melalui pip, Cycles CPU, tanpa .blend). Permukaan yang normalnya ke dalam dibakar HITAM: terbalikkan susunan bucu. GLB dan tekstur mesti dari larian yang sama (UV berubah).
+- **`belajar-blender.html`** (`js/belajar-blender.js`): banding cahaya, penulis skrip Blender (`skripBlender()`, semua gabungan diuji dalam bpy 5.3), penyambung rasmi Claude-Blender, kuiz.
+- MCP: jenis baharu `karya` (html penuh + prompt). Ujian: `tools/tests/pameran.py`.
+
 ## v9.59 (29 Dis 2026): dua templat operasi untuk telefon (216 templat)
 - **`templates/ops-job-operasi.html`** (nama katalog: Job Operasi): skrin OS dengan kad kecil `.kad-ops` → papan job. Muka `#os #hari #jadual #jual`. `jobDaripadaDokumen(dok)` = jambatan Jualan → Operasi (satu dokumen = satu job; sebut harga = `tentatif`, tidak boleh dijadualkan sehingga menjadi invois). Status: tentatif, baru, jadual, jalan, sampai, siap. Leret (`geser()`) menolak jika krew, barang, nama penerima atau tandatangan belum lengkap.
 - **`templates/ops-inventori-qr.html`** (Inventori QR): rak isometrik SVG (`iso()`), QR versi 2-M dijana sendiri (kod ≤ 26 aksara), imbas = BarcodeDetector, sandaran `templates/pustaka/jsqr.min.js` (Apache-2.0) untuk iPhone. Semua stok berubah melalui `catat()`. Membaca `ops-job-v1` untuk menanda barang job.

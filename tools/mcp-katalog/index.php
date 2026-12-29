@@ -69,13 +69,13 @@ function item(): array
 function alat(): array
 {
     $teks = fn($d) => ['type' => 'string', 'maxLength' => 200, 'description' => $d];
-    $jenis = ['type' => 'string', 'enum' => ['efek', 'animasi', 'komponen', 'templat'], 'description' => 'efek = efek CSS/JS dengan penerangan; animasi = keyframe, latar, loader, teks; komponen = UI siap guna; templat = laman penuh'];
+    $jenis = ['type' => 'string', 'enum' => ['karya', 'efek', 'animasi', 'komponen', 'templat'], 'description' => 'karya = karya 3D skrin penuh (Blender, Three.js, shader) untuk hero yang hebat; efek = efek CSS/JS dengan penerangan; animasi = keyframe, latar, loader, teks; komponen = UI siap guna; templat = laman penuh'];
     $a = fn($nama, $tajuk, $huraian, $medan, $wajib = []) => ['name' => $nama, 'title' => $tajuk, 'description' => $huraian,
         'inputSchema' => ['type' => 'object', 'properties' => $medan ?: new stdClass, 'required' => $wajib, 'additionalProperties' => false],
         'annotations' => ['title' => $tajuk, 'readOnlyHint' => true, 'openWorldHint' => false]];
     return [
         $a('senarai_kategori', 'Senarai kategori', 'Semua jenis dan kategori dalam katalog, dengan bilangan item.', []),
-        $a('cari', 'Cari dalam katalog', 'Cari kod siap untuk laman web: efek, animasi, komponen UI (butang, menu, kad, borang) atau template website penuh. Guna bila pengguna mahu kod atau reka bentuk laman. Guna kata kunci pendek dalam Bahasa Melayu atau istilah CSS, contoh "hover kad", "kedai makan", "loader". Pulangkan ID untuk ambil_kod.',
+        $a('cari', 'Cari dalam katalog', 'Cari kod siap untuk laman web: efek, animasi, komponen UI (butang, menu, kad, borang), karya 3D WebGL/Blender skrin penuh, atau template website penuh. Guna bila pengguna mahu kod atau reka bentuk laman. Guna kata kunci pendek dalam Bahasa Melayu atau istilah CSS, contoh "hover kad", "kedai makan", "loader". Pulangkan ID untuk ambil_kod.',
             ['kata' => $teks('Kata kunci'), 'jenis' => $jenis, 'kategori' => $teks('Sebahagian nama kategori'),
              'beban' => ['type' => 'string', 'enum' => array_values(BEBAN), 'description' => 'Kos kepada browser. Hanya untuk efek dan animasi.']], ['kata']),
         $a('ambil_kod', 'Ambil kod', 'Kod penuh satu item. Templat panjang dipulangkan sebahagian; sambung dengan dari_baris.',
@@ -148,6 +148,7 @@ function ambil_kod(string $id, int $dari): string
         $kepala = "{$x['nama']}\nDemo: " . LAMAN . $x['laman'] . "\n";
         if ($x['jenis'] !== 'templat') {
             if ($x['jenis'] === 'efek') $kepala .= "Kod penuh: css dalam <style>, html dalam <body>, js (jika ada) sebelum </body>. Tukar nama kelas .demo jika bertembung dengan laman.\n";
+            if ($x['jenis'] === 'karya') $kepala .= "HTML ini satu halaman penuh. Aset (model, tekstur, imej), jika dirujuk melalui aset/, ada dalam ZIP: " . LAMAN . 'pameran/zip/' . substr($x['id'], 6) . ".zip\n";
             foreach ($x['kod'] as $nama => $kod) $kepala .= "\n=== $nama ===\n$kod\n";
             return $kepala;
         }

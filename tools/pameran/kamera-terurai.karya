@@ -1,0 +1,36 @@
+tajuk: Kamera terurai
+huraian: Produk 3D daripada Blender yang terurai ikut skrol. Teknik jujukan imej pada canvas, tanpa pustaka.
+latar: #010101
+---
+<gaya>
+body{background:#010101}#k{position:fixed}main{position:relative;z-index:2}section{height:150vh;padding:0 max(24px,6vw)}section:last-child{height:100vh}
+.s{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:max(9vh,40px);max-width:34rem;opacity:var(--o,0);transform:translateY(calc((1 - var(--o,0))*26px))}
+section:nth-child(even) .s{margin-left:auto}h1,h2{font-size:clamp(40px,7.4vw,104px);line-height:.94;letter-spacing:-.045em;font-weight:750;text-wrap:balance}h2{font-size:clamp(34px,5vw,68px)}.s p{margin-top:16px;color:#c9c9cf;max-width:27rem;font-size:18px}
+.b{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;margin-top:22px;border-radius:28px;background:#ff5a26;color:#140400;font-weight:700;text-decoration:none;align-self:flex-start}
+#m{position:fixed;left:0;bottom:0;height:3px;width:100%;background:#ff5a26;transform-origin:0 0;transform:scaleX(0);z-index:4}
+@media(max-width:700px){.s{justify-content:flex-start;padding-top:96px}}
+</gaya>
+<badan><canvas id="k" role="img" aria-label="Kamera kulit yang terurai kepada kanta, sensor dan papan litar"></canvas><i id="m"></i>
+<main>
+<section><div class="s"><h1>Rana 35</h1><p>Kamera rekaan, dimodel dan dirender dalam Blender. Skrol untuk membukanya.</p></div></section>
+<section><div class="s"><h2>Tujuh cincin, empat kanta</h2><p>Setiap bahagian bergerak pada kelajuan sendiri, jadi susunannya mudah difahami.</p></div></section>
+<section><div class="s"><h2>Sensor di tengah segalanya</h2><p>Papan litar dan sensor muncul dari belakang badan kulit.</p></div></section>
+<section><div class="s"><h2>Kembali sebagai satu</h2><p>72 imej, dilukis satu demi satu mengikut skrol anda.</p><a class="b" href="#" onclick="scrollTo({top:0,behavior:'smooth'});return false">Ulang dari mula</a></div></section>
+</main></badan>
+<js>
+%BANTU%
+const N = 72, c = document.getElementById('k'), x = c.getContext('2d'), G = [], S = [...document.querySelectorAll('section')]; let siap = 0, f = 0, akhir = -1;
+/* muat kasar dahulu (setiap 8 bingkai), kemudian isi selebihnya: skrol boleh digunakan serta-merta */
+const susun = [...new Set([...Array(N).keys()].filter(i => i % 8 === 0).concat([...Array(N).keys()]))]; window.muat = 1;
+const ambil = async () => { while (susun.length) { const i = susun.shift(), g = new Image(); g.src = `aset/kamera/${String(i).padStart(2, '0')}.webp`; try { await g.decode(); G[i] = g; } catch { } if (++siap >= 9) window.muat = 0; akhir = -1; } };
+for (let i = 0; i < 6; i++) ambil();
+const dekat = i => { for (let d = 0; d < N; d++) { if (G[i - d]) return G[i - d]; if (G[i + d]) return G[i + d]; } };
+gelung((t, dt) => {
+  const p = window.rakam ? Math.min(1, t / 7) : scrollY / (document.documentElement.scrollHeight - innerHeight), w = innerWidth, h = innerHeight;
+  f += (p * (N - 1) - f) * (kurang || window.rakam ? 1 : 1 - Math.exp(-dt * 9)); const i = Math.round(f);
+  if (c.width !== Math.round(w * dpr) || c.height !== Math.round(h * dpr)) { c.width = Math.round(w * dpr); c.height = Math.round(h * dpr); akhir = -1; }
+  if (i !== akhir) { const g = dekat(i); if (g) { akhir = i; const s = Math.max(c.width / g.width, c.height / g.height * (w < 700 ? .62 - .27 * Math.sin(Math.PI * Math.min(1, i / (N - 1) * 1.15)) : 1)), a = g.width * s, b = g.height * s; x.fillStyle = '#010101'; x.fillRect(0, 0, c.width, c.height); x.drawImage(g, (c.width - a) / 2, (c.height - b) / 2, a, b); } }
+  document.getElementById('m').style.transform = `scaleX(${p})`;
+  S.forEach((s, n) => { const q = p * (S.length - 1) - n, o = Math.max(0, Math.min(1, 1.9 - Math.abs(q) * 3.6)); s.firstElementChild.style.setProperty('--o', window.rakam && !window.rakamTeks ? 0 : o); });
+});
+</js>

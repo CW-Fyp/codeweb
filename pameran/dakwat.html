@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dakwat cecair — CodeWeb Pameran</title>
+<meta name="description" content="Simulasi cecair sebenar di GPU. Gerakkan tetikus atau jari untuk mengacau dakwat berwarna.">
+<meta name="robots" content="index,follow">
+<!--cw--><link rel="canonical" href="https://kataloghtml.unisoc.cc/pameran/dakwat.html"><meta property="og:type" content="article"><meta property="og:title" content="Dakwat cecair"><meta property="og:description" content="Simulasi cecair sebenar di GPU. Gerakkan tetikus atau jari untuk mengacau dakwat berwarna."><meta property="og:image" content="https://kataloghtml.unisoc.cc/pameran/klip/dakwat.jpg"><meta name="twitter:card" content="summary_large_image"><!--/cw-->
+<style>
+*{box-sizing:border-box;margin:0}html,body{background:#000;color:#fff;font:400 17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-tap-highlight-color:transparent}
+canvas#k{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.h{position:fixed;z-index:5;left:max(20px,env(safe-area-inset-left));top:max(18px,env(safe-area-inset-top));display:flex;gap:10px;align-items:center}
+.h a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:rgb(0 0 0/.38);color:#fff;text-decoration:none;font-size:22px}.h a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.t{position:fixed;z-index:4;left:max(24px,env(safe-area-inset-left));bottom:max(26px,env(safe-area-inset-bottom));max-width:min(30rem,calc(100% - 48px));pointer-events:none}
+.t h1{font-size:clamp(34px,6vw,76px);line-height:.98;letter-spacing:-.035em;font-weight:750;text-wrap:balance}.t p{margin-top:12px;opacity:.85;max-width:26rem}
+.tiada{position:fixed;inset:0;display:grid;place-items:center;text-align:center;padding:30px;background:#111 center/cover;color:#fff;z-index:3}
+body{overflow:hidden}.t h1,.t p{text-shadow:0 2px 26px rgb(0 0 0/.75),0 0 4px rgb(0 0 0/.45)}
+</style>
+</head>
+<body>
+<!--cw--><nav class="h"><a href="../pameran.html" aria-label="Kembali ke Pameran">←</a></nav><!--/cw-->
+<canvas id="k"></canvas><header class="t"><h1>Dakwat cecair</h1><p>Gerakkan jari untuk mengacau. Persamaan Navier-Stokes, dikira di GPU.</p></header>
+<!--cw--><script>
+/* English bila bahasa CodeWeb ialah EN */
+try{if(localStorage.getItem('lang')==='en'){const D={"Kembali ke Pameran":"Back to the Showcase","Dakwat cecair":"Liquid ink","Gerakkan jari untuk mengacau. Persamaan Navier-Stokes, dikira di GPU.":"Move your finger to stir. Navier-Stokes equations, solved on the GPU.","Pelayar ini tidak menyokong WebGL 2. Cuba Chrome, Edge atau Safari terkini.":"This browser does not support WebGL 2. Try the latest Chrome, Edge or Safari."},g=()=>{document.documentElement.lang='en';const w=document.createTreeWalker(document.body,4);let n;while(n=w.nextNode()){const s=n.data.trim();if(D[s])n.data=D[s]}document.querySelectorAll('[aria-label]').forEach(e=>{const s=D[e.getAttribute('aria-label')];s&&e.setAttribute('aria-label',s)})};g();new MutationObserver(g).observe(document.body,{childList:true,subtree:true,characterData:true})}}catch{}
+</script><!--/cw-->
+<script>
+/* Pembantu: jam, saiz, henti bila tab disorok, hormat "kurang gerakan" */
+const kurang = matchMedia('(prefers-reduced-motion: reduce)').matches, dpr = Math.min(devicePixelRatio || 1, innerWidth < 700 ? 1.5 : 1.75);
+let masa = 0;
+function gelung(lukis) {
+  let lalu = 0, minta = true; const bangun = () => { minta = true; };
+  ['pointermove', 'pointerdown', 'scroll', 'resize', 'click'].forEach(e => addEventListener(e, bangun, { passive: true }));
+  const langkah = kini => { const dt = Math.min(.05, (kini - lalu) / 1000 || .016); lalu = kini;
+    if (!document.hidden && !window.rakam && (!kurang || minta)) { minta = false; if (!kurang) masa += dt; lukis(masa, dt); } requestAnimationFrame(langkah); };
+  requestAnimationFrame(langkah); window.bingkai = (t, dt = 1 / 30) => { masa = t; lukis(t, dt); };   // untuk rakaman pratonton
+}
+function gagal(gambar) { const d = document.createElement('div'); d.className = 'tiada'; d.style.backgroundImage = `linear-gradient(#0008,#0008),url(klip/${gambar.replace('.webp', '.jpg')})`; d.textContent = 'Pelayar ini tidak menyokong WebGL 2. Cuba Chrome, Edge atau Safari terkini.'; document.body.append(d); }
+
+(() => {
+  const c = document.getElementById('k'), g = c.getContext('webgl2', { alpha: false, antialias: false }); if (!g || !g.getExtension('EXT_color_buffer_float') && !g.getExtension('EXT_color_buffer_half_float')) return gagal('dakwat.webp'); g.getExtension('OES_texture_float_linear');
+  const S = (j, s) => { const o = g.createShader(j); g.shaderSource(o, s); g.compileShader(o); if (!g.getShaderParameter(o, g.COMPILE_STATUS)) throw Error(g.getShaderInfoLog(o)); return o; }, vs = S(g.VERTEX_SHADER, '#version 300 es\nin vec2 a;out vec2 v;void main(){v=a*.5+.5;gl_Position=vec4(a,0.,1.);}');
+  const P = s => { const p = g.createProgram(); g.attachShader(p, vs); g.attachShader(p, S(g.FRAGMENT_SHADER, '#version 300 es\nprecision highp float;in vec2 v;out vec4 O;uniform sampler2D a,b;uniform vec2 e,q,r;uniform vec4 w;uniform float d,h,j;' + s)); g.bindAttribLocation(p, 0, 'a'); g.linkProgram(p); const u = {}; return { p, u: n => u[n] ??= g.getUniformLocation(p, n) }; };
+  const angkut = P('void main(){vec2 x=v-h*texture(b,v).xy*e;O=texture(a,x)*d;}'), titik = P('void main(){vec2 x=(v-q)*r;O=texture(a,v)+w*exp(-dot(x,x)/j);}'), pusar = P('void main(){float L=texture(a,v-vec2(e.x,0)).y,R=texture(a,v+vec2(e.x,0)).y,T=texture(a,v+vec2(0,e.y)).x,B=texture(a,v-vec2(0,e.y)).x;O=vec4(R-L-T+B)*.5;}'),
+    kurung = P('void main(){float L=abs(texture(b,v-vec2(e.x,0)).x),R=abs(texture(b,v+vec2(e.x,0)).x),T=abs(texture(b,v+vec2(0,e.y)).x),B=abs(texture(b,v-vec2(0,e.y)).x),C=texture(b,v).x;vec2 f=vec2(T-B,L-R);f/=length(f)+1e-4;O=vec4(clamp(texture(a,v).xy+f*C*h*j,-900.,900.),0,1);}'), capah = P('void main(){float L=texture(a,v-vec2(e.x,0)).x,R=texture(a,v+vec2(e.x,0)).x,T=texture(a,v+vec2(0,e.y)).y,B=texture(a,v-vec2(0,e.y)).y;O=vec4((R-L+T-B)*.5);}'),
+    tekan = P('void main(){float L=texture(a,v-vec2(e.x,0)).x,R=texture(a,v+vec2(e.x,0)).x,T=texture(a,v+vec2(0,e.y)).x,B=texture(a,v-vec2(0,e.y)).x;O=vec4((L+R+T+B-texture(b,v).x)*.25);}'), tolak = P('void main(){float L=texture(b,v-vec2(e.x,0)).x,R=texture(b,v+vec2(e.x,0)).x,T=texture(b,v+vec2(0,e.y)).x,B=texture(b,v-vec2(0,e.y)).x;O=vec4(texture(a,v).xy-vec2(R-L,T-B)*.5,0,1);}'),
+    papar = P('void main(){vec3 c=texture(a,v).rgb;vec2 s=e*3.4;float l=0.,R=0.,T=0.,B=0.;for(int i=0;i<3;i++){vec2 q=s*(.6+float(i)*.9);l+=length(texture(a,v-vec2(q.x,0)).rgb);R+=length(texture(a,v+vec2(q.x,0)).rgb);T+=length(texture(a,v+vec2(0,q.y)).rgb);B+=length(texture(a,v-vec2(0,q.y)).rgb);}vec3 n=normalize(vec3(l-R,B-T,6.5));float k=max(0.,dot(n,normalize(vec3(-.5,.7,.6)))),sp=pow(max(0.,reflect(vec3(0,0,-1),n).z*0.+dot(n,normalize(vec3(-.4,.6,1.)))),40.);c=1.-exp(-c*2.2);c=max(mix(vec3(dot(c,vec3(.33))),c,1.35),0.);c*=.62+.62*k;c+=sp*.1*smoothstep(.05,.6,length(c));vec3 bg=mix(vec3(.02,.02,.045),vec3(.055,.03,.09),v.y);O=vec4(pow(bg+c,vec3(.86)),1);}');
+  g.bindBuffer(g.ARRAY_BUFFER, g.createBuffer()); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), g.STATIC_DRAW); g.enableVertexAttribArray(0); g.vertexAttribPointer(0, 2, g.FLOAT, false, 0, 0);
+  const kain = (w, h) => { const t = g.createTexture(), f = g.createFramebuffer(); g.bindTexture(g.TEXTURE_2D, t); g.texImage2D(g.TEXTURE_2D, 0, g.RGBA16F, w, h, 0, g.RGBA, g.HALF_FLOAT, null); for (const [k, x] of [[g.TEXTURE_MIN_FILTER, g.LINEAR], [g.TEXTURE_MAG_FILTER, g.LINEAR], [g.TEXTURE_WRAP_S, g.CLAMP_TO_EDGE], [g.TEXTURE_WRAP_T, g.CLAMP_TO_EDGE]]) g.texParameteri(g.TEXTURE_2D, k, x); g.bindFramebuffer(g.FRAMEBUFFER, f); g.framebufferTexture2D(g.FRAMEBUFFER, g.COLOR_ATTACHMENT0, g.TEXTURE_2D, t, 0); g.clearColor(0, 0, 0, 1); g.clear(g.COLOR_BUFFER_BIT); return { t, f, w, h }; }, dua = (w, h) => ({ a: kain(w, h), b: kain(w, h), tukar() { [this.a, this.b] = [this.b, this.a]; } });
+  let V, D, T, X, C; const saiz = () => { c.width = innerWidth * dpr; c.height = innerHeight * dpr; const r = innerWidth / innerHeight, k = 160, l = innerWidth < 700 ? 512 : 800, s = n => r > 1 ? [Math.round(n * r), n] : [n, Math.round(n / r)]; if (!V || Math.abs(V.a.w / V.a.h - r) > .1) { V = dua(...s(k)); T = dua(...s(k)); X = kain(...s(k)); C = kain(...s(k)); D = dua(...s(l)); } }; saiz(); addEventListener('resize', saiz);
+  const lukis = (p, ke, a, b, o = {}) => { g.useProgram(p.p); g.bindFramebuffer(g.FRAMEBUFFER, ke ? ke.f : null); g.viewport(0, 0, ke ? ke.w : c.width, ke ? ke.h : c.height); g.activeTexture(g.TEXTURE0); g.bindTexture(g.TEXTURE_2D, a.t); g.uniform1i(p.u('a'), 0); if (b) { g.activeTexture(g.TEXTURE1); g.bindTexture(g.TEXTURE_2D, b.t); g.uniform1i(p.u('b'), 1); } const s = o.e || a; g.uniform2f(p.u('e'), 1 / s.w, 1 / s.h); for (const k in o) if (k !== 'e') { const x = o[k]; x.length === 4 ? g.uniform4f(p.u(k), ...x) : x.length === 2 ? g.uniform2f(p.u(k), ...x) : g.uniform1f(p.u(k), x); } g.drawArrays(g.TRIANGLES, 0, 3); };
+  const cucuh = (x, y, dx, dy, w, j = .0009) => { const r = [innerWidth / innerHeight, 1]; lukis(titik, V.b, V.a, null, { q: [x, y], r, w: [dx, dy, 0, 0], j }); V.tukar(); lukis(titik, D.b, D.a, null, { q: [x, y], r, w: [...w, 0], j: j * 1.3 }); D.tukar(); };
+  const PAL = [[1, .16, .32], [.08, .5, 1], [1, .55, .06], [.45, .14, 1], [.05, .85, .62]], warna = t => { const i = Math.floor(t) % 5, f = t % 1, a = PAL[i], b = PAL[(i + 1) % 5]; return a.map((x, k) => (x + (b[k] - x) * f) * .95); };
+  let tk = new Map(), diam = 9; addEventListener('pointermove', e => { const l = tk.get(e.pointerId), x = e.clientX / innerWidth, y = 1 - e.clientY / innerHeight; if (l) { l.dx += x - l.x; l.dy += y - l.y; } tk.set(e.pointerId, { x, y, dx: l ? l.dx : 0, dy: l ? l.dy : 0 }); diam = 0; }); ['pointerup', 'pointerleave'].forEach(n => addEventListener(n, e => e.pointerType !== 'mouse' && tk.delete(e.pointerId)));
+  gelung((t, dt) => { dt = Math.min(dt, .033) || .016; diam += dt;
+    for (const p of tk.values()) if (p.dx || p.dy) { cucuh(p.x, p.y, p.dx * 5200, p.dy * 5200, warna(t * .5).map(x => x * Math.min(1.6, 14 * Math.hypot(p.dx, p.dy) + .3))); p.dx = p.dy = 0; }
+    if (diam > 2.2) for (let i = 0; i < 3; i++) { const a = t * .85 + i * 2.1, x = .5 + .33 * Math.sin(a * 1.1 + i), y = .52 + .3 * Math.cos(a * .83 + i * 2); cucuh(x, y, 620 * Math.cos(a * 1.1 + i + 1.1), -620 * Math.sin(a * .83 + i * 2 + .8), warna(t * .45 + i * 2).map(v => v * .42), .00055); }
+    lukis(pusar, C, V.a); lukis(kurung, V.b, V.a, C, { h: dt, j: 11 }); V.tukar(); lukis(capah, X, V.a); for (let i = 0; i < 18; i++) { lukis(tekan, T.b, T.a, X); T.tukar(); } lukis(tolak, V.b, V.a, T.a); V.tukar();
+    lukis(angkut, V.b, V.a, V.a, { h: dt, d: 1 / (1 + .22 * dt), e: V.a }); V.tukar(); lukis(angkut, D.b, D.a, V.a, { h: dt, d: 1 / (1 + .3 * dt), e: V.a }); D.tukar(); lukis(papar, null, D.a); });
+})();
+</script>
+</body>
+</html>

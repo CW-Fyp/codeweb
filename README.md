@@ -7,6 +7,7 @@ Kod HTML dan CSS siap salin, template website percuma dan pelajaran bina website
 | `efek.html` | 235 efek & animasi dalam 21 kategori, demo hidup, tapis ikut beban / GPU / kategori |
 | `reka-bentuk.html` | 20 gaya reka bentuk, 16 palet warna, 11 pasangan font, 12 corak susun atur |
 | `teknologi.html` | 62 teknologi (HTML, CSS, Tailwind, Bootstrap, JS, React, PHP, Python, Java…) + perbandingan + stack disyorkan |
+| `pameran.html` | Pameran 3D: 13 karya skrin penuh (Blender, Three.js, shader) dengan kod, ZIP dan prompt AI; `belajar-blender.html` mengajar caranya |
 | `makmal-3d.html` | Makmal 3D & Shader: 83 demo (48 shader GLSL + 35 canvas JS), enjin satu kanvas WebGL (`js/makmal.js`, data `js/makmal-data.js`) |
 | `belajar.html` | Belajar Web mendalam: website, internet, DNS, hosting, HTTP/HTTPS, keselamatan, deploy, pilih hosting, kuiz (`js/belajar.js`) |
 | `mula.html` | Laluan belajar untuk pemula + lencana + panduan guru |

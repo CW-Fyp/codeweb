@@ -1,0 +1,36 @@
+tajuk: Kaca pecah
+huraian: Slaid gambar yang pecah berkecai di tempat anda mengetik, kemudian mendedahkan gambar seterusnya.
+three: 1
+latar: #07080c
+---
+<gaya>body{overflow:hidden;cursor:pointer}#g{position:fixed;inset:0;border:0;background:none;z-index:1;cursor:pointer;width:100%}.t h1,.t p{text-shadow:0 2px 26px rgb(0 0 0/.75),0 0 4px rgb(0 0 0/.45)}</gaya>
+<badan><canvas id="k"></canvas><button id="g" aria-label="Pecahkan kaca dan tunjuk gambar seterusnya"></button><header class="t"><h1>Kaca pecah</h1><p>Ketik di mana-mana. Retakan bermula dari jari anda.</p></header></badan>
+<js>
+%BANTU%
+window.muat = 1;
+(async () => {
+  let R; const c = document.getElementById('k'); try { R = new THREE.WebGLRenderer({ canvas: c, antialias: true }); } catch { return gagal('pecah.webp'); }
+  R.setPixelRatio(dpr); R.outputColorSpace = THREE.LinearSRGBColorSpace; const S = new THREE.Scene(), K = new THREE.PerspectiveCamera(45, 1, .1, 60), T = new THREE.TextureLoader();
+  const G = await Promise.all(['kota-malam', 'pulau', 'padang', 'bilik', 'laut', 'lohong-hitam'].map(async f => { const t = await T.loadAsync(`aset/latar-${f}.webp`); t.anisotropy = 8; return t; }));
+  const u = { a: { value: G[0] }, b: { value: G[1] }, k: { value: 0 }, r: { value: 1 }, ra: { value: 1.6 }, rb: { value: 1.6 }, z: { value: 1 } }, UV = 'uniform float r;vec2 isi(vec2 v,float q){v-=.5;v*=r>q?vec2(1.,q/r):vec2(r/q,1.);return v+.5;}';
+  const bl = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, uniforms: u, vertexShader: 'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,.999,1.);}', fragmentShader: UV + 'varying vec2 v;uniform sampler2D b;uniform float k,rb;void main(){float s=smoothstep(0.,.55,k);vec2 q=isi((v-.5)*(1.-.1*(1.-s))+.5,rb);gl_FragColor=vec4(texture2D(b,q).rgb*mix(.28,1.,s),1.);}' })); bl.frustumCulled = false; bl.renderOrder = -1; S.add(bl);
+  const bh = new THREE.ShaderMaterial({ transparent: true, side: THREE.DoubleSide, uniforms: u, vertexShader: `attribute vec3 p0,ax;attribute vec4 s;uniform float k;varying vec2 v;varying vec3 n,q;varying float sd,kk;
+    vec3 pt(vec3 p,vec3 a,float t){return p*cos(t)+cross(a,p)*sin(t)+a*dot(a,p)*(1.-cos(t));}
+    void main(){v=uv;sd=s.w;float t=max(0.,k*2.1-s.x*.5);kk=smoothstep(0.,.05,k*2.1-s.x*.32);float w=t*t;vec3 p=pt(position-p0,ax,t*s.y*3.6)+p0;p.xy+=p.xy*0.+s.z*normalize(p0.xy-vec2(0.)+.0001)*0.;p+=vec3(ax.yx*vec2(.7,.35)*t*1.1,w*s.z*3.4);p.y-=w*2.7;p+=normalize(vec3(p0.xy,.6))*kk*.006;n=pt(normal,ax,t*s.y*3.6);q=p;gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,
+    fragmentShader: UV + `varying vec2 v;varying vec3 n,q;varying float sd,kk;uniform sampler2D a,b;uniform float ra,k;void main(){vec3 N=normalize(gl_FrontFacing?n:-n),V=normalize(cameraPosition-q);float F=pow(1.-abs(dot(N,V)),3.);vec3 c=texture2D(a,isi(v+N.xy*.03*kk,ra)).rgb;vec3 r=reflect(-V,N);float kl=pow(max(0.,dot(r,normalize(vec3(-.35,.75,.6)))),26.)+pow(max(0.,dot(r,normalize(vec3(.7,.2,.7)))),50.);
+      c*=mix(1.,.55+.6*abs(N.z),kk);c+=kk*(kl*.55+F*vec3(.35,.5,.65));if(sd>.5)c=mix(c,vec3(.55,.85,.92)*(.35+.9*kl+.5*abs(N.y)),kk*.85);gl_FragColor=vec4(c,1.-smoothstep(.82,1.,k));}` });
+  let P = null, W = 2, H = 2;
+  /* pecahan jejari + gelang dari titik ketikan, dengan ketebalan kaca */
+  const pecah = (cx, cy) => { if (P) { S.remove(P); P.geometry.dispose(); } const J = 17, L = [0, .045, .11, .2, .33, .5, .74, 1.1, 1.7, 2.6].map(x => x * Math.max(W, H) * .62), sd = Array.from({ length: J }, (_, j) => (j + (Math.random() - .5) * .62) / J * 6.2832), pt = L.map((l, i) => sd.map((a, j) => { const q = a + (Math.random() - .5) * .16, r = l * (1 + (Math.random() - .5) * .34 * (i ? 1 : 0)); return [cx + Math.cos(q) * r, cy + Math.sin(q) * r]; }));
+    const A = { position: [], normal: [], uv: [], p0: [], ax: [], s: [] }, potong = p => { for (const [i, had, t] of [[0, -W / 2, 1], [0, W / 2, -1], [1, -H / 2, 1], [1, H / 2, -1]]) { const o = []; for (let j = 0; j < p.length; j++) { const a = p[j], b = p[(j + 1) % p.length], x = (a[i] - had) * t, y = (b[i] - had) * t; if (x >= 0) o.push(a); if (x * y < 0) { const f = x / (x - y); o.push([a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f]); } } p = o; if (p.length < 3) return null; } return p; };
+    const serpih = p => { p = potong(p); if (!p) return; const m = [0, 1].map(i => p.reduce((s, q) => s + q[i], 0) / p.length), d = Math.hypot(m[0] - cx, m[1] - cy), a = new THREE.Vector3(Math.random() - .5, Math.random() - .5, (Math.random() - .5) * .6).normalize(), s = [d / Math.max(W, H) + Math.random() * .06, .5 + Math.random() * 1.1, .15 + Math.random() * 1.1 / (1 + d)], z = .018, tb = (x, y, zz, n, t) => { A.position.push(x, y, zz); A.normal.push(...n); A.uv.push(x / W + .5, y / H + .5); A.p0.push(m[0], m[1], 0); A.ax.push(a.x, a.y, a.z); A.s.push(...s, t); };
+      for (let i = 1; i < p.length - 1; i++) for (const q of [p[0], p[i], p[i + 1]]) tb(q[0], q[1], z, [0, 0, 1], 0); for (let i = 1; i < p.length - 1; i++) for (const q of [p[0], p[i + 1], p[i]]) tb(q[0], q[1], -z, [0, 0, -1], 0);
+      for (let i = 0; i < p.length; i++) { const e = p[i], f = p[(i + 1) % p.length], l = Math.hypot(f[0] - e[0], f[1] - e[1]) || 1, n = [(f[1] - e[1]) / l, (e[0] - f[0]) / l, 0]; for (const [q, zz] of [[e, z], [e, -z], [f, z], [f, z], [e, -z], [f, -z]]) tb(q[0], q[1], zz, n, 1); } };
+    for (let i = 0; i < L.length - 1; i++) for (let j = 0; j < J; j++) { const k = (j + 1) % J, a = pt[i][j], b = pt[i + 1][j], d = pt[i + 1][k], e = pt[i][k]; if (i === 0) serpih([[cx, cy], b, d]); else if (Math.random() < .6) { serpih([a, b, d]); serpih([a, d, e]); } else serpih([a, b, d, e]); }
+    const g = new THREE.BufferGeometry(); for (const n in A) g.setAttribute(n, new THREE.Float32BufferAttribute(A[n], n === 'uv' ? 2 : n === 's' ? 4 : 3)); P = new THREE.Mesh(g, bh); P.frustumCulled = false; S.add(P); };
+  const saiz = () => { R.setSize(innerWidth, innerHeight, false); K.aspect = innerWidth / innerHeight; K.position.z = 6; K.updateProjectionMatrix(); H = 2 * 6 * Math.tan(K.fov * Math.PI / 360); W = H * K.aspect; u.r.value = K.aspect; u.ra.value = u.a.value.image.width / u.a.value.image.height; u.rb.value = u.b.value.image.width / u.b.value.image.height; pecah(0, 0); }; saiz(); addEventListener('resize', () => { jalan = 0; u.k.value = 0; saiz(); });
+  let i = 0, jalan = 0; const mula = (x, y) => { if (jalan) return; pecah((x / innerWidth - .5) * W, (.5 - y / innerHeight) * H); jalan = 1; u.k.value = 0; }, siap = () => { i = (i + 1) % G.length; jalan = 0; u.k.value = 0; u.a.value = G[i]; u.b.value = G[(i + 1) % G.length]; saiz(); };
+  document.getElementById('g').onclick = e => { const x = e.clientX || innerWidth / 2, y = e.clientY || innerHeight / 2; if (kurang) siap(); else mula(x, y); }; window.muat = 0;
+  gelung((t, dt) => { if (window.rakam && !jalan && t % 2.7 > .5 && t % 2.7 < .6) mula(innerWidth * (.35 + .3 * (Math.floor(t / 2.7) % 2)), innerHeight * .45); if (jalan) { u.k.value += dt * (u.k.value < .06 ? .22 : .62); if (u.k.value >= 1) siap(); } R.render(S, K); });
+})();
+</js>

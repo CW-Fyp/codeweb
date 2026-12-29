@@ -1,0 +1,37 @@
+tajuk: Padang angin
+huraian: Puluhan ribu helai rumput dalam satu panggilan lukisan. Angin bertiup sendiri dan rumput menepi bila disentuh.
+three: 1
+latar: #f3b27a
+---
+<gaya>body{overflow:hidden}</gaya>
+<badan><canvas id="k"></canvas><header class="t"><h1>Padang angin</h1><p>Gerakkan jari atau tetikus. Rumput akan memberi laluan.</p></header></badan>
+<js>
+%BANTU%
+(() => {
+  let R; const c = document.getElementById('k'); try { R = new THREE.WebGLRenderer({ canvas: c, antialias: dpr < 1.6 }); } catch { return gagal('padang.webp'); }
+  R.setPixelRatio(dpr); R.outputColorSpace = THREE.LinearSRGBColorSpace;
+  const S = new THREE.Scene(), K = new THREE.PerspectiveCamera(48, 1, .1, 400), N = innerWidth < 700 ? 42000 : 95000, u = { t: { value: 0 }, p: { value: new THREE.Vector3(0, 0, -99) }, ang: { value: 1 } };
+  const L = 'const vec3 M=normalize(vec3(.35,.13,-1.));vec3 langit(vec3 d){float y=max(d.y,0.),m=max(dot(d,M),0.);vec3 c=mix(vec3(1.,.67,.42),mix(vec3(.86,.5,.5),vec3(.26,.36,.62),smoothstep(.12,.7,y)),smoothstep(0.,.22,y));return c+vec3(1.,.6,.25)*(pow(m,6.)*.35+pow(m,60.)*.4)+vec3(1.,.95,.8)*smoothstep(.9985,.9992,m);}float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}float bukit(vec2 p){return n(p*.05+3.)*3.2+n(p*.16)*.7-1.8+smoothstep(14.,70.,-p.y)*(4.*n(p*.035+9.)-.5);}';
+  S.add(new THREE.Mesh(new THREE.SphereGeometry(300, 40, 24), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, uniforms: u, vertexShader: 'varying vec3 d;void main(){d=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: L + 'varying vec3 d;uniform float t;void main(){vec3 q=normalize(d),c=langit(q);if(q.y>.01){vec2 p=q.xz/(q.y+.12)*1.3+t*.012;float f=n(p)*.5+n(p*2.1)*.25+n(p*4.3)*.13+n(p*8.7)*.07;f=smoothstep(.45,.8,f);c=mix(c,mix(vec3(.93,.52,.45),vec3(1.,.85,.62),pow(max(dot(q,M),0.),3.)),f*.65*smoothstep(.01,.2,q.y));}gl_FragColor=vec4(c,1.);}' })));
+  const tn = new THREE.PlaneGeometry(130, 120, 110, 110); tn.rotateX(-Math.PI / 2); tn.translate(0, 0, -52);
+  S.add(new THREE.Mesh(tn, new THREE.ShaderMaterial({ uniforms: u, vertexShader: L + 'varying vec3 w;void main(){w=position;w.y=bukit(w.xz);gl_Position=projectionMatrix*viewMatrix*vec4(w,1.);}', fragmentShader: L + 'varying vec3 w;void main(){vec3 d=w-cameraPosition;float l=length(d);vec3 c=mix(vec3(.1,.17,.07),vec3(.38,.36,.13),n(w.xz*.3));gl_FragColor=vec4(mix(c,langit(normalize(vec3(d.x,.02*l,d.z))),1.-exp(-l*l*.00022)),1.);}' })));
+  /* sehelai rumput = 9 bucu, diulang N kali (instancing) */
+  const g = new THREE.InstancedBufferGeometry(), P = [], I = []; for (let i = 0; i < 4; i++) { const y = i / 4; P.push(-1, y, 0, 1, y, 0); if (i < 3) I.push(i * 2, i * 2 + 1, i * 2 + 2, i * 2 + 1, i * 2 + 3, i * 2 + 2); } P.push(0, 1, 0); I.push(6, 7, 8);
+  g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setIndex(I); const o = new Float32Array(N * 4); let b = 7; const r = () => (b = (b * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < N; i++) { const d = Math.pow(r(), 1.75) * 62 + 1.2, a = (r() - .5) * 1.75; o.set([Math.sin(a) * d, 7.5 - Math.cos(a) * d, r() * 6.283, .65 + r() * .75], i * 4); } g.setAttribute('o', new THREE.InstancedBufferAttribute(o, 4)); g.instanceCount = N;
+  const rm = new THREE.Mesh(g, new THREE.ShaderMaterial({ side: THREE.DoubleSide, uniforms: u, vertexShader: L + `attribute vec4 o;uniform float t;uniform vec3 p;varying float y,kl;varying vec3 w,no;varying float bg;
+    void main(){y=position.y;vec2 q=o.xy;float ds=distance(q,cameraPosition.xz);float hg=o.w*(.75+.7*n(q*.22))*(1.+ds*.006);bg=step(.986,h(o.xy));kl=h(o.xy*3.1);
+      float an=n(q*.11-vec2(t*.85,t*.25))*1.15+n(q*.45-vec2(t*1.7,t*.4))*.4-.35;vec2 ar=normalize(vec2(1.,.35));vec2 bk=ar*an*1.05+vec2(cos(o.z),sin(o.z))*.3;
+      vec2 s=q-p.xz;float sl=length(s);bk+=normalize(s+.001)*1.9*exp(-sl*sl*.42);float bl=length(bk);bk*=min(1.,1.35/bl);
+      vec2 f=vec2(cos(o.z),sin(o.z));float lb=(.024+.0011*ds)*(1.-y*y*.93);if(bg>.5)lb=y>.7&&y<.8?.034+ds*.0022:.009+ds*.0006;hg*=1.+bg*.1;w=vec3(q.x,bukit(q),q.y);float yy=y*hg;w.xz+=bk*y*y*hg*.72+f*position.x*lb;w.y+=yy*(1.-.34*min(1.,dot(bk,bk)*.55)*y);
+      no=normalize(vec3(-f.y,.6+y*.4,f.x));gl_Position=projectionMatrix*viewMatrix*vec4(w,1.);}`,
+    fragmentShader: L + `varying float y,kl,bg;varying vec3 w,no;void main(){vec3 d=w-cameraPosition;float l=length(d);d/=l;vec3 N=gl_FrontFacing?no:-no;float df=max(dot(N,M),0.),tr=pow(max(dot(d,M),0.),3.);vec3 a=mix(vec3(.05,.12,.04),vec3(.09,.16,.05),kl),b=mix(vec3(.44,.52,.12),vec3(.72,.58,.2),kl*.8);
+      vec3 c=mix(a,b,pow(y,1.35));if(bg>.5)c=mix(c,kl>.5?vec3(.98,.93,.85):vec3(.93,.24,.2),smoothstep(.62,.68,y));c*=.55+.5*df;c+=vec3(1.,.62,.2)*tr*y*y*.75;c+=vec3(1.,.8,.5)*pow(max(dot(reflect(d,N),M),0.),14.)*y*.35;gl_FragColor=vec4(mix(c,langit(normalize(vec3(d.x,.02,d.z))),1.-exp(-l*l*.00026)),1.);}` })); rm.frustumCulled = false; S.add(rm);
+  /* debunga terapung */
+  const dg = new THREE.BufferGeometry(), dp = new Float32Array(700 * 3).map((_, i) => i % 3 === 1 ? r() * 5 : (r() - .5) * 26); dg.setAttribute('position', new THREE.BufferAttribute(dp, 3)); const db = new THREE.Points(dg, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: u, vertexShader: 'uniform float t;varying float f;void main(){vec3 p=position;p.x=mod(p.x+t*.7+sin(t+p.z)*.3+13.,26.)-13.;p.y+=sin(t*.6+p.x*2.)*.3;p.z-=6.;f=.4+.6*sin(t*1.5+p.z*9.);vec4 e=viewMatrix*vec4(p,1.);gl_PointSize=34./-e.z;gl_Position=projectionMatrix*e;}', fragmentShader: 'varying float f;void main(){float d=length(gl_PointCoord-.5);gl_FragColor=vec4(vec3(1.,.8,.5)*pow(max(0.,1.-2.*d),2.)*f*.7,1.);}' })); db.frustumCulled = false; S.add(db);
+  const rc = new THREE.Raycaster(), rata = new THREE.Plane(new THREE.Vector3(0, 1, 0), .4), v = new THREE.Vector3(0, 0, -99), q = new THREE.Vector2(), m = [0, 0], s = [0, 0];
+  addEventListener('pointermove', e => { q.set(e.clientX / innerWidth * 2 - 1, 1 - e.clientY / innerHeight * 2); s[0] = q.x; s[1] = q.y; rc.setFromCamera(q, K); const h = rc.ray.intersectPlane(rata, new THREE.Vector3()); if (h && h.z > -30) v.copy(h); });
+  const saiz = () => { R.setSize(innerWidth, innerHeight, false); K.aspect = innerWidth / innerHeight; K.fov = K.aspect < 1 ? 62 : 46; K.updateProjectionMatrix(); }; saiz(); addEventListener('resize', saiz);
+  gelung((t, dt) => { if (window.rakam) v.set(Math.sin(t * .9) * 3.4, 0, .6 + Math.cos(t * 1.3) * 1.6); for (const i of [0, 1]) m[i] += (s[i] - m[i]) * .04; u.t.value = t; if (u.p.value.z < -50) u.p.value.copy(v); u.p.value.lerp(v, kurang ? 1 : .12); K.position.set(m[0] * 1.2 + Math.sin(t * .12) * .8, 3 + m[1] * .4, 8.6); K.lookAt(m[0] * 3 + 1.6, 1.7 + m[1] * .8, -10); R.render(S, K); });
+})();
+</js>

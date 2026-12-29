@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lohong hitam — CodeWeb Pameran</title>
+<meta name="description" content="Lohong hitam yang membengkokkan cahaya, dikira terus dalam shader GLSL. Seret untuk mengubah sudut pandang.">
+<meta name="robots" content="index,follow">
+<!--cw--><link rel="canonical" href="https://kataloghtml.unisoc.cc/pameran/lohong-hitam.html"><meta property="og:type" content="article"><meta property="og:title" content="Lohong hitam"><meta property="og:description" content="Lohong hitam yang membengkokkan cahaya, dikira terus dalam shader GLSL. Seret untuk mengubah sudut pandang."><meta property="og:image" content="https://kataloghtml.unisoc.cc/pameran/klip/lohong-hitam.jpg"><meta name="twitter:card" content="summary_large_image"><!--/cw-->
+<style>
+*{box-sizing:border-box;margin:0}html,body{background:#000;color:#fff;font:400 17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-tap-highlight-color:transparent}
+canvas#k{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.h{position:fixed;z-index:5;left:max(20px,env(safe-area-inset-left));top:max(18px,env(safe-area-inset-top));display:flex;gap:10px;align-items:center}
+.h a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:rgb(0 0 0/.38);color:#fff;text-decoration:none;font-size:22px}.h a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.t{position:fixed;z-index:4;left:max(24px,env(safe-area-inset-left));bottom:max(26px,env(safe-area-inset-bottom));max-width:min(30rem,calc(100% - 48px));pointer-events:none}
+.t h1{font-size:clamp(34px,6vw,76px);line-height:.98;letter-spacing:-.035em;font-weight:750;text-wrap:balance}.t p{margin-top:12px;opacity:.85;max-width:26rem}
+.tiada{position:fixed;inset:0;display:grid;place-items:center;text-align:center;padding:30px;background:#111 center/cover;color:#fff;z-index:3}
+
+</style>
+</head>
+<body>
+<!--cw--><nav class="h"><a href="../pameran.html" aria-label="Kembali ke Pameran">←</a></nav><!--/cw-->
+<canvas id="k"></canvas><header class="t"><h1>Lohong hitam</h1><p>Setiap piksel menembak satu sinar yang dibengkokkan graviti. Seret untuk ubah sudut.</p></header>
+<!--cw--><script>
+/* English bila bahasa CodeWeb ialah EN */
+try{if(localStorage.getItem('lang')==='en'){const D={"Kembali ke Pameran":"Back to the Showcase","Lohong hitam":"Black hole","Setiap piksel menembak satu sinar yang dibengkokkan graviti. Seret untuk ubah sudut.":"Every pixel fires one ray, bent by gravity. Drag to change the angle.","Pelayar ini tidak menyokong WebGL 2. Cuba Chrome, Edge atau Safari terkini.":"This browser does not support WebGL 2. Try the latest Chrome, Edge or Safari."},g=()=>{document.documentElement.lang='en';const w=document.createTreeWalker(document.body,4);let n;while(n=w.nextNode()){const s=n.data.trim();if(D[s])n.data=D[s]}document.querySelectorAll('[aria-label]').forEach(e=>{const s=D[e.getAttribute('aria-label')];s&&e.setAttribute('aria-label',s)})};g();new MutationObserver(g).observe(document.body,{childList:true,subtree:true,characterData:true})}}catch{}
+</script><!--/cw-->
+<script>
+/* Pembantu: jam, saiz, henti bila tab disorok, hormat "kurang gerakan" */
+const kurang = matchMedia('(prefers-reduced-motion: reduce)').matches, dpr = Math.min(devicePixelRatio || 1, innerWidth < 700 ? 1.5 : 1.75);
+let masa = 0;
+function gelung(lukis) {
+  let lalu = 0, minta = true; const bangun = () => { minta = true; };
+  ['pointermove', 'pointerdown', 'scroll', 'resize', 'click'].forEach(e => addEventListener(e, bangun, { passive: true }));
+  const langkah = kini => { const dt = Math.min(.05, (kini - lalu) / 1000 || .016); lalu = kini;
+    if (!document.hidden && !window.rakam && (!kurang || minta)) { minta = false; if (!kurang) masa += dt; lukis(masa, dt); } requestAnimationFrame(langkah); };
+  requestAnimationFrame(langkah); window.bingkai = (t, dt = 1 / 30) => { masa = t; lukis(t, dt); };   // untuk rakaman pratonton
+}
+function gagal(gambar) { const d = document.createElement('div'); d.className = 'tiada'; d.style.backgroundImage = `linear-gradient(#0008,#0008),url(klip/${gambar.replace('.webp', '.jpg')})`; d.textContent = 'Pelayar ini tidak menyokong WebGL 2. Cuba Chrome, Edge atau Safari terkini.'; document.body.append(d); }
+
+/* Shader skrin penuh tanpa pustaka */
+function layar(frag, uniform = {}) {
+  const c = document.getElementById('k'), g = c.getContext('webgl2', { antialias: false, powerPreference: 'high-performance' }); if (!g) return null;
+  const buat = (j, s) => { const o = g.createShader(j); g.shaderSource(o, s); g.compileShader(o); if (!g.getShaderParameter(o, g.COMPILE_STATUS)) throw Error(g.getShaderInfoLog(o)); return o; };
+  const p = g.createProgram(); g.attachShader(p, buat(g.VERTEX_SHADER, '#version 300 es\nin vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));
+  g.attachShader(p, buat(g.FRAGMENT_SHADER, '#version 300 es\nprecision highp float;out vec4 O;uniform vec2 R,M;uniform float T;' + frag)); g.linkProgram(p); g.useProgram(p);
+  g.bindBuffer(g.ARRAY_BUFFER, g.createBuffer()); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), g.STATIC_DRAW); g.enableVertexAttribArray(0); g.bindAttribLocation(p, 0, 'a'); g.vertexAttribPointer(g.getAttribLocation(p, 'a'), 2, g.FLOAT, false, 0, 0);
+  const U = n => g.getUniformLocation(p, n); let skala = .62;
+  /* turunkan resolusi sendiri jika peranti lambat */
+  let n = 0, jum = 0; const ukur = () => { const w = Math.round(innerWidth * dpr * skala), h = Math.round(innerHeight * dpr * skala); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; g.viewport(0, 0, w, h); } };
+  return { g, U, lukis(t, dt, m, lain) { jum += dt; if (++n === 40) { if (jum / 40 > .026 && skala > .34 && !window.rakam) skala *= .8; n = jum = 0; } ukur(); g.uniform2f(U('R'), c.width, c.height); g.uniform1f(U('T'), t); g.uniform2f(U('M'), m[0], m[1]); lain && lain(g, U); g.drawArrays(g.TRIANGLES, 0, 3); } };
+}
+
+const L = layar(`
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}
+float n1(vec2 p,float per){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);float a=mod(i.y,per),b=mod(i.y+1.,per);return mix(mix(h(vec2(i.x,a)),h(vec2(i.x+1.,a)),f.x),mix(h(vec2(i.x,b)),h(vec2(i.x+1.,b)),f.x),f.y);}
+vec3 bintang(vec3 d){vec3 c=vec3(0);vec2 u=vec2(atan(d.z,d.x),asin(clamp(d.y,-1.,1.)));for(int i=0;i<3;i++){float s=70.+float(i)*70.;vec2 q=u*s/3.1416,id=floor(q);float r=h(id+float(i)*17.);vec2 o=fract(q)-.5-(vec2(h(id+3.),h(id+9.))-.5)*.6;c+=smoothstep(.09,.0,length(o))*step(.93,r)*mix(vec3(1.,.75,.5),vec3(.6,.8,1.),h(id+5.))*(.5+r);}
+ float k=n(u*3.)*n(u*7.+4.);return c+vec3(.1,.04,.2)*pow(k,2.)*.9+vec3(.012,.03,.085)*n(u*2.+9.)*.5;}
+void main(){
+ vec2 u=(gl_FragCoord.xy*2.-R)/min(R.y,R.x*1.15);
+ float a=M.x*3.+T*.035,e=mix(.03,.75,M.y);float jr=15.5;vec3 o=jr*vec3(cos(a)*cos(e),sin(e),sin(a)*cos(e));
+ vec3 f=normalize(-o),r=normalize(cross(f,vec3(.16,1,0))),up=cross(r,f);vec3 d=normalize(f*2.05+r*u.x+up*(u.y-.12));
+ vec3 p=o,c=vec3(0);float al=1.;vec3 hh=cross(p,d);float h2=dot(hh,hh);
+ float dt=h(gl_FragCoord.xy+T);
+ for(int i=0;i<190;i++){
+  float rr=dot(p,p),l=sqrt(rr);
+  if(l<1.02){al=0.;break;} if(l>26.&&dot(p,d)>0.)break;
+  float s=clamp(l*.055,.035,.9)*(i==0?dt:1.);
+  d+=-1.5*h2*p/(rr*rr*l)*s; vec3 q=p+d*s;
+  if(p.y*q.y<0.){float t=p.y/(p.y-q.y);vec3 x=mix(p,q,t);float R0=length(x.xz);
+   if(R0>2.4&&R0<10.){float w=2.6/pow(R0,1.5),an=atan(x.z,x.x);float g=0.;
+     for(int k=0;k<2;k++){float ph=fract(T*.05+float(k)*.5);float aa=an+w*ph*26.;float wt=1.-abs(ph*2.-1.);float nn=n1(vec2(R0*3.2,(aa/6.28318+1.)*24.),24.)*.55+n1(vec2(R0*8.,(aa/6.28318+1.)*60.),60.)*.3+n1(vec2(R0*22.,(aa/6.28318+1.)*24.),24.)*.3;g+=nn*wt;}
+     float dn=smoothstep(2.4,3.1,R0)*smoothstep(10.,4.2,R0)*pow(g,1.7)*1.9;
+     vec3 v=normalize(vec3(-x.z,0,x.x))*sqrt(1./(R0-1.))*.95;float dp=1./(1.+dot(v,normalize(d)));dp=pow(clamp(dp,.45,1.75),2.1);
+     float tt=pow(3./R0,.8);vec3 col=mix(vec3(1.,.22,.04),vec3(1.,.78,.5),smoothstep(.35,1.,tt));col=mix(col,vec3(.8,.9,1.),smoothstep(1.2,2.4,dp)*.6);
+     c+=al*col*dn*dp*tt*1.7;al*=1.-clamp(dn*.85,0.,.92);}}
+  p=q;if(al<.02)break;}
+ c+=al*bintang(normalize(d));
+ float b=dot(hh,hh);c+=vec3(1.,.6,.3)*.012/(abs(sqrt(b)-2.6)+.06)*al;
+ c=(c*(2.51*c+.03))/(c*(2.43*c+.59)+.14);c=pow(c,vec3(.4545));c*=1.-.18*dot(u,u)*.35;O=vec4(c+(h(gl_FragCoord.xy+T)-.5)/140.,1);}`);
+if (!L) gagal('lohong-hitam.webp'); else {
+  const s = [.32, .17], m = [...s]; let x, y;
+  addEventListener('pointerdown', e => { x = e.clientX; y = e.clientY; }); addEventListener('pointerup', () => x = null);
+  addEventListener('pointermove', e => { if (x == null) return; s[0] += (e.clientX - x) / innerWidth * .9; s[1] = Math.max(-.2, Math.min(1.1, s[1] + (e.clientY - y) / innerHeight)); x = e.clientX; y = e.clientY; });
+  gelung((t, dt) => { for (const i of [0, 1]) m[i] += (s[i] - m[i]) * (kurang ? 1 : .06); L.lukis(t, dt, m); });
+}
+</script>
+</body>
+</html>
