@@ -1,7 +1,7 @@
 # dash-tekad (peraturan status, peranan, seret, simpanan, XSS) & dash-arus (jumlah, tempoh, gelongsor hari, eksport CSV, mod bentang), 1366 & 390.
 import sys, re
 from playwright.sync_api import sync_playwright
-B = 'http://localhost:8770/katalog-efek-html/templates/'; bad = []
+B = 'http://localhost:8770/codeweb/templates/'; bad = []
 def ok(c, m):
     if not c: bad.append(m)
 X = '<img src=x onerror=window.__x=1>'

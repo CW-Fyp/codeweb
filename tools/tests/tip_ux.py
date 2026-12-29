@@ -1,7 +1,7 @@
 # 10 tip UX (tip-ux.html), entri Katalog (efek.html), tips.html, menu baharu dan 8 gaya penomboran.
 import html, os, re, sys
 from playwright.sync_api import sync_playwright
-R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')); B = 'http://localhost:8770/katalog-efek-html/'; bad = []
+R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')); B = 'http://localhost:8770/codeweb/'; bad = []
 def ok(c, m):
     if not c: bad.append(m)
 rd = lambda f: open(os.path.join(R, f), encoding='utf8').read()

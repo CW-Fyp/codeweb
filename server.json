@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.CW-Fyp/codeweb",
+  "title": "CodeWeb",
+  "description": "Free HTML/CSS/JS code, UI components, website templates and web lessons in Malay. Read-only.",
+  "version": "1.2.0",
+  "websiteUrl": "https://kataloghtml.unisoc.cc/sambung-claude.html",
+  "repository": { "url": "https://github.com/CW-Fyp/codeweb", "source": "github" },
+  "remotes": [{ "type": "streamable-http", "url": "https://kataloghtml.unisoc.cc/mcp/api" }]
+}

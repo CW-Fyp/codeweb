@@ -9,7 +9,7 @@ with sync_playwright() as p:
         for pg in pages:
             P=c.new_page();errs=[]
             P.on('pageerror',lambda e:errs.append(str(e)))
-            P.goto(f'http://localhost:8770/katalog-efek-html/{pg}.html');P.wait_for_timeout(700)
+            P.goto(f'http://localhost:8770/codeweb/{pg}.html');P.wait_for_timeout(700)
             ov=P.evaluate("document.documentElement.scrollWidth>innerWidth+2")
             print(w,pg,'overflow' if ov else 'ok',errs[:2])
             if w==1366: P.screenshot(path=f'/tmp/shots/en-{pg}.png')

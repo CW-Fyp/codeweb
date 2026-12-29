@@ -156,7 +156,7 @@ window.VF = ((document.currentScript || {}).src || '').match(/\?v=.*|$/)[0]; /* 
     <div class="dd-in${m.g.length < 2 ? ' satu' : ''}"><div class="dd-k">${m.g.map((g, i) => `<button type="button" class="dk${i === mula(m) ? ' on' : ''}" data-i="${i}" aria-expanded="${i === mula(m)}"><i>${g[0]}</i><span><b>${g[1]}</b><small>${g[2]}</small></span></button>`).join('')}</div>
     <div class="dd-cols">${m.g.map((g, i) => `<div class="dg${i === mula(m) ? ' on' : ''}" data-i="${i}"><h6>${g[1]}</h6><div class="dl">${g[3].map(x => lk(x)).join('')}</div></div>`).join('')}</div></div><p class="dd-0">Tiada halaman yang padan. Cuba perkataan lain.</p></div>`;
   window.addEventListener('belajar-done', e => { document.querySelectorAll('a[href="' + e.detail + '"] > span > b').forEach(b => { if (!b.querySelector('.ck')) b.insertAdjacentHTML('beforeend', '<u class="ck" title="Kuiz selesai">✓</u>'); }); });
-  nav.innerHTML = `<div class="in"><a class="logo" href="index.html" title="Laman utama"><img src="icons/icon-192.png" alt=""><span>Katalog Web</span></a>
+  nav.innerHTML = `<div class="in"><a class="logo" href="index.html" title="Laman utama"><img src="icons/icon-192.png" alt=""><span>CodeWeb</span></a>
     <nav class="mn">${MENU.map(m => m.h
       ? `<a class="top${m.h === here ? ' on' : ''}" href="${m.h}"${m.h === here ? ' aria-current="page"' : ''}>${m.t}</a>`
       : `<div class="tdd${m === aktif ? ' on' : ''}"><button class="top" type="button" aria-expanded="false">${m.t} <em>▾</em></button>${panel(m)}</div>`).join('')}</nav>

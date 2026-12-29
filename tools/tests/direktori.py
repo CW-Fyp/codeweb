@@ -1,7 +1,7 @@
 # Halaman direktori, komponen salin, corak susun atur dan laman bagus: tiada ralat JS, tiada limpahan, carian/tapis/salin berfungsi.
 import os, re
 from playwright.sync_api import sync_playwright
-B = 'http://localhost:8770/katalog-efek-html/'
+B = 'http://localhost:8770/codeweb/'
 DIR = ['direktori-ui', 'direktori-ai', 'direktori-aset', 'direktori-js', 'direktori-api']
 bad = []
 os.makedirs('/tmp/shots', exist_ok=True)

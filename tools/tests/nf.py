@@ -1,6 +1,6 @@
 import asyncio
 from playwright.async_api import async_playwright
-B='http://localhost:8770/katalog-efek-html/'
+B='http://localhost:8770/codeweb/'
 SOL=['<h1>Aisyah</h1>','<style>button{padding:10px 20px;background:red}</style><button>Tekan</button>','<ul><li>a</li><li>b</li><li>c</li></ul>','<a href="https://example.com">Lawati</a>','<style>.kad{padding:20px;background:#fff;border-radius:16px;box-shadow:0 4px 10px #0003}</style><div class="kad">k</div>','<style>.baris{display:flex}.kotak{padding:20px}</style><div class="baris"><div class="kotak">A</div><div class="kotak">B</div></div>']
 async def main():
     async with async_playwright() as p:

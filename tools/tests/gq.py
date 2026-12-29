@@ -1,5 +1,5 @@
 from playwright.sync_api import sync_playwright
-B='http://127.0.0.1:8770/katalog-efek-html/'
+B='http://127.0.0.1:8770/codeweb/'
 with sync_playwright() as p:
     b=p.chromium.launch()
     for vw,vh in((1366,800),(390,844)):

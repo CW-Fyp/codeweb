@@ -8,7 +8,7 @@ with sync_playwright() as p:
     for n in names:
         P=c.new_page();errs=[];P.on('pageerror',lambda e:errs.append(str(e)));P.on('dialog',lambda d:d.dismiss())
         P.add_init_script("window.print=()=>{};window.open=()=>null")
-        P.goto(f'http://localhost:8770/katalog-efek-html/templates/{n}.html');P.wait_for_timeout(700)
+        P.goto(f'http://localhost:8770/codeweb/templates/{n}.html');P.wait_for_timeout(700)
         routes=['']+sorted(set(re.findall(r'href="#(/?[\w/-]+)"',P.content())))[:14]
         clicks=0
         for r in routes:
@@ -19,7 +19,7 @@ with sync_playwright() as p:
                 try:
                     btns[i].click(timeout=800,no_wait_after=True);clicks+=1;P.wait_for_timeout(60)
                     P.keyboard.press('Escape')
-                    if not P.url.split('/')[-1].startswith(n): P.goto(f'http://localhost:8770/katalog-efek-html/templates/{n}.html#{r}')
+                    if not P.url.split('/')[-1].startswith(n): P.goto(f'http://localhost:8770/codeweb/templates/{n}.html#{r}')
                 except Exception: pass
         print(n,'clicks',clicks,'errs',errs[:3]);P.close()
     b.close()

@@ -32,7 +32,7 @@ with sync_playwright() as p:
         for w in (1280, 390):
             c = b.new_context(viewport={'width': w, 'height': 900}, service_workers='block', reduced_motion='reduce'); c.add_init_script("try{localStorage.setItem('tema','%s')}catch(e){}" % tema)
             for f in H:
-                P = c.new_page(); P.goto(f'http://localhost:8770/katalog-efek-html/{f}.html', wait_until='load'); P.wait_for_timeout(350)
+                P = c.new_page(); P.goto(f'http://localhost:8770/codeweb/{f}.html', wait_until='load'); P.wait_for_timeout(350)
                 P.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true)"); P.wait_for_timeout(150)
                 if f == H[0]: P.evaluate("document.querySelectorAll('.sitenav .tdd').forEach(d=>d.classList.add('open'))")
                 O = P.evaluate(JS, LANGKAU)

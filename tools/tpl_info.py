@@ -218,7 +218,7 @@ def sistem_html(name):
     if not x: return ''
     kit = x['jenis'] == 'kit'; db = 'MySQL' if x['db'] == 'MySQL' else 'SQLite' if x['db'] == 'SQLite' else 'tanpa pangkalan data'
     return (f'<div class="ti-c" style="border-color:#16a34a"><b>{"🧰 Kit PHP" if kit else "🐘 Sistem PHP penuh"} (bukan demo)</b><p style="font-size:13.5px;color:#cbd5e1">Halaman ini demo HTML: data dalam pelayar sahaja. {"Kit" if kit else "Sistem"} <b>PHP 8.2 ({db})</b> yang sebenar ada di sini. {"Berfungsi, dan sedia untuk anda sambung." if kit else "Log masuk, data kekal dan peraturan disemak di pelayan."}</p>'
-            f'<div class="ti-a" style="margin-top:8px"><a href="../sistem-php.html#{x["k"]}">▶ Tonton versi PHP</a><a href="../{x["zip"]}" download>⬇ Muat turun ZIP</a><a class="o" href="https://github.com/CW-Fyp/katalog-efek-html/blob/main/{x["panduan"]}" target="_blank" rel="noopener">Panduan pasang ↗</a></div></div>')
+            f'<div class="ti-a" style="margin-top:8px"><a href="../sistem-php.html#{x["k"]}">▶ Tonton versi PHP</a><a href="../{x["zip"]}" download>⬇ Muat turun ZIP</a><a class="o" href="https://github.com/CW-Fyp/codeweb/blob/main/{x["panduan"]}" target="_blank" rel="noopener">Panduan pasang ↗</a></div></div>')
 
 def block(name, src):
     perf, fx, js, comps = M[name]
@@ -248,7 +248,7 @@ def block(name, src):
 <p style="font-size:12.5px;color:#94a3b8;margin-top:10px">Animasi @keyframes khas tiada dalam Bootstrap — tulis CSS sendiri. Dalam Tailwind, daftar di <code style="color:#a5f3fc">theme.extend.keyframes</code> atau guna <code style="color:#a5f3fc">animate-[nama_1s_ease]</code>.</p></div>
 <div class="ti-c ti-cp"><b>🧩 Salin seksyen untuk guna dalam projek sendiri</b><p style="font-size:13.5px;color:#94a3b8;margin-bottom:12px">Tekan "Mod salin": setiap seksyen ditanda dan dapat butang <b style="display:inline;color:#e2e8f0">📋 Salin HTML+CSS</b>: HTML seksyen itu bersama CSS yang <i>hanya</i> dipakai olehnya (termasuk @media &amp; @keyframes berkaitan). Butang <b style="display:inline;color:#e2e8f0">⚙️ JS</b> pula menyalin JS yang berkaitan seksyen itu sahaja (dipilih automatik, dengan amaran jika ia perlukan elemen lain).</p><div class="ti-a" style="margin-top:0"><a href="#salin" data-tcp="on">🧩 Hidupkan mod salin</a><a class="o" href="#" data-tcp="css">Salin semua CSS</a><a class="o" href="#" data-tcp="js">Salin semua JS</a></div></div>
 {sistem_html(name)}
-<div class="ti-a"><a href="../templat.html">← Semua templat</a><a class="o" href="../efek.html">Katalog efek</a><a class="o" href="../pustaka.html">Pustaka animasi</a><a class="o" href="https://github.com/CW-Fyp/katalog-efek-html/blob/main/templates/{esc(name)}.html" target="_blank" rel="noopener">Lihat kod sumber ↗</a></div>
+<div class="ti-a"><a href="../templat.html">← Semua templat</a><a class="o" href="../efek.html">Katalog efek</a><a class="o" href="../pustaka.html">Pustaka animasi</a><a class="o" href="https://github.com/CW-Fyp/codeweb/blob/main/templates/{esc(name)}.html" target="_blank" rel="noopener">Lihat kod sumber ↗</a></div>
 </div></div>
 {COPY.replace('/*SECJS*/', SECJS).replace('<script id="tcp-js">', '<script id="tcp-js" data-t="'+esc(name)+'">')}
 <!--/TPL-INFO-->'''
@@ -267,10 +267,10 @@ def main():
         s = re.sub(r'\n?<!--TPL-INFO-->.*?<!--/TPL-INFO-->', '', s, flags=re.S)
         s = re.sub(r'<!--AI-GUNA.*?-->\n?', '', s, flags=re.S)
         kit = KIT.get(name)
-        ai = (f'<!--AI-GUNA templat "{name}" (Katalog Web). Bila pengguna beri pautan templat ini: hasil akhir MESTI sebiji macam asal '
+        ai = (f'<!--AI-GUNA templat "{name}" (CodeWeb). Bila pengguna beri pautan templat ini: hasil akhir MESTI sebiji macam asal '
               f'(struktur, CSS, animasi, JS, susun atur, mobile); tukar MAKLUMAT sahaja (jenama, teks, harga, gambar, data). '
-              f'Ambil fail asli: https://raw.githubusercontent.com/CW-Fyp/katalog-efek-html/main/templates/{name}.html '
-              f'Buang blok TPL-INFO + #tcp-css/#tcp-js. Panduan penuh: https://github.com/CW-Fyp/katalog-efek-html/blob/main/GUNA-TEMPLAT.md'
+              f'Ambil fail asli: https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/{name}.html '
+              f'Buang blok TPL-INFO + #tcp-css/#tcp-js. Panduan penuh: https://github.com/CW-Fyp/codeweb/blob/main/GUNA-TEMPLAT.md'
               + (f' Versi PHP+MySQL: {kit}/' if kit else '') + (f' Sistem PHP 8.2+SQLite sebenar: php-sistem/{PHP_V[name]["k"]}/ (ZIP: {PHP_V[name]["zip"]}).' if PHP_V.get(name, {}).get('db') == 'SQLite' else '') + ' -->')
         s = s.replace('<!DOCTYPE html>\n', '<!DOCTYPE html>\n' + ai + '\n', 1)
         src = s

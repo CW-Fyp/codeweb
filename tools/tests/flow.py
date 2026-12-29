@@ -1,5 +1,5 @@
 from playwright.sync_api import sync_playwright
-B='http://localhost:8770/katalog-efek-html/templates/penuh-'
+B='http://localhost:8770/codeweb/templates/penuh-'
 def run(n,fn):
     with sync_playwright() as p:
         b=p.chromium.launch();c=b.new_context(viewport={'width':1280,'height':900},service_workers='block');P=c.new_page();errs=[]

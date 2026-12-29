@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Demo Kit PHP Restoran (tanpa pelayan) — Katalog Web</title>
+<title>Demo Kit PHP Restoran (tanpa pelayan) — CodeWeb</title>
 <meta name="robots" content="noindex">
 <style>
 :root{--br:#2a1d14;--cr:#f3ede3;--or:#b5502b;--gd:#f3c27a;--mut:#7a6a58;--line:#e6dccd}
@@ -61,7 +61,7 @@ footer{color:var(--mut);font-size:13px;text-align:center;padding:30px 0}
 <body>
 <div class="top"><div class="w"><b class="serif">Dapur Serai · demo</b><div class="tabs" role="tablist"><button class="on" data-p="cust">🍽️ Pelanggan</button><button data-p="adm">🔒 Admin</button></div></div></div>
 <div class="w">
-<p class="note">ℹ️ <b>Demo tanpa pelayan.</b> GitHub Pages hanya boleh hos HTML, jadi demo ini meniru aliran kit PHP restoran (tempahan → had kapasiti → admin tukar status) menggunakan <b>localStorage pelayar anda</b> sebagai ganti MySQL. Logik dan peraturan sama dengan <code>tempah.php</code> dan <code>admin/index.php</code>. Untuk versi sebenar dengan MySQL, muat turun <a href="restoran-php-kit.zip">restoran-php-kit.zip</a> dan pasang di cPanel. Fail SQL rujukan: <a href="https://github.com/CW-Fyp/katalog-efek-html/tree/main/php-kit/sql" target="_blank" rel="noopener">folder sql/</a> (<a href="sql/restoran-1-jadual.sql">jadual</a> · <a href="sql/restoran-3-pertanyaan.sql">pertanyaan</a>).</p>
+<p class="note">ℹ️ <b>Demo tanpa pelayan.</b> GitHub Pages hanya boleh hos HTML, jadi demo ini meniru aliran kit PHP restoran (tempahan → had kapasiti → admin tukar status) menggunakan <b>localStorage pelayar anda</b> sebagai ganti MySQL. Logik dan peraturan sama dengan <code>tempah.php</code> dan <code>admin/index.php</code>. Untuk versi sebenar dengan MySQL, muat turun <a href="restoran-php-kit.zip">restoran-php-kit.zip</a> dan pasang di cPanel. Fail SQL rujukan: <a href="https://github.com/CW-Fyp/codeweb/tree/main/php-kit/sql" target="_blank" rel="noopener">folder sql/</a> (<a href="sql/restoran-1-jadual.sql">jadual</a> · <a href="sql/restoran-3-pertanyaan.sql">pertanyaan</a>).</p>
 
 <section class="pane on" id="cust"><div class="res"><div><span style="letter-spacing:.3em;font-size:12px;color:var(--gd)">TEMPAHAN</span><h2 class="serif">Tempah meja anda</h2><p>Slot: 12:00, 13:00, 19:30, 20:30. Maksimum 40 tetamu setiap slot, 12 orang setiap tempahan.</p></div>
 <form class="bk" id="bk" novalidate><div id="out" style="display:contents"></div><input id="nama" placeholder="Nama" aria-label="Nama" autocomplete="name"><input id="tel" type="tel" placeholder="No. telefon" aria-label="Telefon" autocomplete="tel"><input id="tarikh" type="date" aria-label="Tarikh"><select id="masa" aria-label="Masa"></select><select id="pax" class="f" aria-label="Bilangan"></select><input id="nota" class="f" placeholder="Nota (kerusi bayi, alahan…)" aria-label="Nota"><div class="slots" id="slots"></div><button>Hantar tempahan</button></form></div></section>

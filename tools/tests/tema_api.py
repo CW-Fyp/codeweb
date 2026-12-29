@@ -1,7 +1,7 @@
 """Tema (cerah/gelap), interaktif halaman dalaman, halaman 8 Peraturan API dan snippet PHP dalam Katalog."""
 import json, re, sys
 from playwright.sync_api import sync_playwright
-B = 'http://localhost:8770/katalog-efek-html/'; bad = []; n = 0
+B = 'http://localhost:8770/codeweb/'; bad = []; n = 0
 def ok(c, m):
     global n; n += 1
     if not c: bad.append(m)

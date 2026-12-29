@@ -1,6 +1,6 @@
 # Halaman Belajar React/Tailwind/Framer Motion: demo, kuiz, tiada limpahan.
 from playwright.sync_api import sync_playwright
-B='http://localhost:8770/katalog-efek-html/'
+B='http://localhost:8770/codeweb/'
 bad=[]
 with sync_playwright() as p:
     b=p.chromium.launch()

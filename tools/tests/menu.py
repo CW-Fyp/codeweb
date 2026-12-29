@@ -3,7 +3,7 @@
 import os, re, glob
 from playwright.sync_api import sync_playwright
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-B = 'http://localhost:8770/katalog-efek-html/'
+B = 'http://localhost:8770/codeweb/'
 bad = []
 with sync_playwright() as p:
     b = p.chromium.launch()

@@ -1,7 +1,7 @@
 # 10 suis + 6 menu bawah (Komponen UI, belajar-suis, belajar-bar) dan jubin meluncur dalam bar bawah laman ini.
 import sys
 from playwright.sync_api import sync_playwright
-B = 'http://localhost:8770/katalog-efek-html/'; bad = []
+B = 'http://localhost:8770/codeweb/'; bad = []
 def ok(c, m):
     if not c: bad.append(m)
 def ai(f, i, w):

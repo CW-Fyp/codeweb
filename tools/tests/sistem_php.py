@@ -1,7 +1,7 @@
 # sistem-php.html, lencana PHP dalam templat.html, 404.html, dan fail pratonton/ (pautan, token, kebocoran alamat).
 import glob, json, os, re, sys, html
 from playwright.sync_api import sync_playwright
-R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')); B = 'http://localhost:8770/katalog-efek-html/'; bad = []
+R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')); B = 'http://localhost:8770/codeweb/'; bad = []
 def ok(c, m):
     if not c: bad.append(m)
 S = json.loads(open(R + '/js/sistem-php-data.js', encoding='utf-8').read().split('=', 1)[1].rstrip().rstrip(';'))
@@ -30,7 +30,7 @@ with sync_playwright() as p:
         P.goto(B + 'pratonton/ruai/invois-borang-invois.html'); P.fill('dialog [name=butiran]', 'x'); P.fill('dialog [name=jumlah]', '5'); P.click('dialog .dlg-b button[form]'); ok('Ini pratonton' in P.inner_text('dialog') and 'pratonton/ruai/invois' in P.url, 'simpan dalam pratonton'); P.click('dialog .sekunder'); ok(P.url.endswith('invois.html'), 'batal: ' + P.url)
         P.goto(B + 'templat.html'); lim('templat'); n = int(P.inner_text('#phN')); ok(n == len([s for s in S if s['templat']]), f'phN {n}'); P.click('#phOnly'); ok(P.locator('.tp:not(.hidden)').count() == n and P.locator('.tp:not(.hidden) .phb').count() == n, 'tapis PHP'); ok(P.locator('.phl > div').count() == len(S), 'senarai PHP')
         P.goto(B + 'templates/dash-ruai.html'); ok(P.locator('#tpl-info a[href="../sistem-php.html#ruai"]').count() == 1, 'pautan tonton dalam templat')
-        P.goto(B + '404.html'); lim('404'); P.click('.e4 nav a >> nth=1'); ok(P.url.endswith('/katalog-efek-html/templat.html'), '404 pautan')
+        P.goto(B + '404.html'); lim('404'); P.click('.e4 nav a >> nth=1'); ok(P.url.endswith('/codeweb/templat.html'), '404 pautan')
         ok(not errs, f'{w} {errs[:4]}'); ctx.close()
     # zoom: sandaran bila animation-timeline tidak disokong
     P = b.new_page(viewport={'width': 1000, 'height': 700}); P.route('**/zoom.html', lambda r: r.fulfill(body=open(R + '/corak-skrol/zoom.html', encoding='utf-8').read().replace('animation-timeline: view()', 'ciri-tiada: view()'), content_type='text/html'))

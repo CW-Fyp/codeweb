@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Gambar kecil English: templates-en/X.html -> templates-en/thumbs/X.webp (640x400). Guna: python3 tools/thumb_en.py [nama ...]
-Perlu pelayan: http://localhost:8770/katalog-efek-html/ . --banding: cetak beza gambar BM hari ini dengan templates/thumbs (besar = gambar asal diambil dalam keadaan lain)."""
+Perlu pelayan: http://localhost:8770/codeweb/ . --banding: cetak beza gambar BM hari ini dengan templates/thumbs (besar = gambar asal diambil dalam keadaan lain)."""
 import glob, os, sys
 from multiprocessing import Pool
 import cv2, numpy as np
@@ -16,7 +16,7 @@ def g(L):
             c = b.new_context(viewport={'width': 1280, 'height': 800}, service_workers='block'); P = c.new_page()
             c.route('**/*', lambda r: r.continue_() if 'localhost' in r.request.url else r.abort())
             def ambil(d):
-                P.goto(f'http://localhost:8770/katalog-efek-html/{d}/{n}.html', wait_until='domcontentloaded'); P.wait_for_timeout(1600)
+                P.goto(f'http://localhost:8770/codeweb/{d}/{n}.html', wait_until='domcontentloaded'); P.wait_for_timeout(1600)
                 if n in PINTU: P.click(PINTU[n]); P.wait_for_timeout(3500)
                 return cv2.resize(cv2.imdecode(np.frombuffer(P.screenshot(), np.uint8), 1), (640, 400), interpolation=cv2.INTER_AREA)
             cv2.imwrite(f'templates-en/thumbs/{n}.webp', ambil('templates-en'), [cv2.IMWRITE_WEBP_QUALITY, 72])

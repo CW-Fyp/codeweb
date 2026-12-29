@@ -4,7 +4,7 @@
 Perlu pelayan di port 8770 (lihat tools/jalan-ujian.sh)."""
 import glob, json, os, sys
 from multiprocessing import Pool
-R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..')); B = 'http://localhost:8770/katalog-efek-html/'
+R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..')); B = 'http://localhost:8770/codeweb/'
 PAKSA = '--paksa' in sys.argv   # kemas kini tools/i18n_paksa.json: teks yang dibina semasa jalan dan tiada dalam js/en/<halaman>.js
 INIT = """localStorage.setItem('lang','en');window.__k=new Set();window.I18N_LOG=new Set(); /* juga ayat penuh yang gagal semasa terjemahan (sebelum dipotong butang ?) */
 window.__pungut=()=>{const D=I18N.D,T=I18N.tr||(s=>D[s]),n=s=>s.replace(/\\s+/g,' ').trim(),ada=s=>!s||!/[a-z]{2}/i.test(s)||T(s)!==undefined||I18N.nilai.has(s)||__k.add(s);

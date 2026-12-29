@@ -17,6 +17,8 @@ for f in sorted(glob.glob('*.html')):
     if f.startswith('direktori-'): ok(s.split('<!--statik-->')[1].split('<!--/statik-->')[0].count('<li>') >= 30, f + ' senarai statik')
     for j in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S): json.loads(j)
     ok(f == 'index.html' or f in utama, f + ' tiada pautan dari laman utama')
+st = open('templat.html', encoding='utf8').read().split('<!--statik-->')[1].split('<!--/statik-->')[0]; TP = [t['fail'] for t in json.load(open('templates/index.json'))['templat']]
+for t in TP: ok(f'href="templates/{t}.html"' in st and f'<loc>{B}templates/{t}.html</loc>' in peta, 'templat tidak boleh ditemui: ' + t)
 ok('google-site-verification' in open('index.html').read(), 'tag pengesahan Google hilang'); ok(B + 'sitemap.xml' in open('robots.txt').read(), 'robots')
 K = re.search(r"KUNCI = '(\w+)'", open('tools/indexnow.py').read())[1]; ok(open(K + '.txt').read() == K, 'kunci IndexNow')
 sys.path.insert(0, 'tools'); import indexnow as N; x = '<loc>a</loc><lastmod>1</lastmod><loc>b</loc><lastmod>1</lastmod>'

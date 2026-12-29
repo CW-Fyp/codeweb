@@ -8,7 +8,7 @@ async def main():
             for n in pgs:
                 pg=await b.new_page(viewport={'width':vw,'height':800});errs=[]
                 pg.on('pageerror',lambda e:errs.append(str(e)));pg.on('console',lambda m:m.type=='error' and errs.append(m.text))
-                await pg.goto(f'http://localhost:8770/katalog-efek-html/{n}.html');await pg.wait_for_timeout(700)
+                await pg.goto(f'http://localhost:8770/codeweb/{n}.html');await pg.wait_for_timeout(700)
                 ov=await pg.evaluate('document.documentElement.scrollWidth-innerWidth')
                 nv=await pg.evaluate("(()=>{const x=document.querySelector('.sitenav nav');return x?x.scrollWidth-x.clientWidth:0})()")
                 bad=errs or ov>0 or (tag=='d' and nv>0)

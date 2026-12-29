@@ -17,7 +17,7 @@ def g(a):
               for t in ('cerah','gelap'):
                 c=b.new_context(viewport={'width':w,'height':850},service_workers='block',reduced_motion='reduce');c.add_init_script(f"localStorage.setItem('tema','{t}')")
                 c.route('**/*',lambda r:r.continue_() if 'localhost' in r.request.url else r.abort());P=c.new_page()
-                P.goto(f'http://localhost:8770/katalog-efek-html/{n}',wait_until='domcontentloaded');P.wait_for_timeout(300);P.add_style_tag(content='*{transition:none!important}')
+                P.goto(f'http://localhost:8770/codeweb/{n}',wait_until='domcontentloaded');P.wait_for_timeout(300);P.add_style_tag(content='*{transition:none!important}')
                 R=set();buka=0
                 P.evaluate("document.querySelector('.utama')&&document.documentElement.classList.add('menu-on')")
                 for s in P.query_selector_all('.sitenav .tdd>.top' if w>900 else '.bnav .bi[data-t]'):

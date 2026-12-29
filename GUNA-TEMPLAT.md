@@ -4,15 +4,15 @@
 
 Fail ini untuk **AI (Claude atau lain-lain)** dan pembangun yang menerima pautan templat daripada pemilik katalog ini.
 
-> **Peraturan utama:** bila pengguna beri pautan templat (contoh `https://cw-fyp.github.io/katalog-efek-html/templates/homestay.html`),
+> **Peraturan utama:** bila pengguna beri pautan templat (contoh `https://cw-fyp.github.io/codeweb/templates/homestay.html`),
 > hasil akhir mesti **sebiji macam asal**: struktur HTML, CSS, warna, font, animasi, JS, susun atur desktop & mobile, dan fungsi.
 > **Yang berubah hanya MAKLUMAT**: nama jenama, logo/teks, alamat, telefon, harga, gambar, senarai produk/bilik/menu dan data contoh.
 > Jangan "tambah baik" reka bentuk, tukar susun atur, buang seksyen atau tambah ciri melainkan pengguna minta.
 
 ## 1. Ambil fail asli (bukan ringkasan)
 
-- Raw: `https://raw.githubusercontent.com/CW-Fyp/katalog-efek-html/main/templates/<nama>.html`
-- Atau: `git clone https://github.com/CW-Fyp/katalog-efek-html` → `templates/<nama>.html`
+- Raw: `https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/<nama>.html`
+- Atau: `git clone https://github.com/CW-Fyp/codeweb` → `templates/<nama>.html`
 - Senarai semua templat + pautan raw + kit PHP: [`templates/index.json`](templates/index.json)
 - Jangan bina semula dari tangkapan skrin atau ringkasan WebFetch — salin kod asal.
 
@@ -58,6 +58,6 @@ Rupa laman PHP mesti sama dengan templat HTML.
 
 ## 6. Contoh arahan pengguna
 
-> "Guna templat ni https://cw-fyp.github.io/katalog-efek-html/templates/homestay.html untuk Homestay Pak Long, Kuala Kangsar, 3 rumah, harga RM180–RM250, WhatsApp 012-xxxxxxx."
+> "Guna templat ni https://cw-fyp.github.io/codeweb/templates/homestay.html untuk Homestay Pak Long, Kuala Kangsar, 3 rumah, harga RM180–RM250, WhatsApp 012-xxxxxxx."
 
 Maksudnya: salin `homestay.html` sebiji, tukar jenama "Teratak.my" → "Homestay Pak Long", ganti data JSON 32 homestay dengan 3 rumah Pak Long, tukar telefon/WhatsApp/e-mel, buang blok katalog, uji, serah ZIP.

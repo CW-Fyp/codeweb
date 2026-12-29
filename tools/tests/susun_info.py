@@ -10,7 +10,7 @@ with sync_playwright() as p:
     for w in (1440, 390):
         P = b.new_context(viewport={'width': w, 'height': 900}, service_workers='block').new_page()
         for f in F:
-            n = os.path.basename(f); P.goto('http://localhost:8770/katalog-efek-html/templates/' + n, wait_until='domcontentloaded'); P.wait_for_timeout(100); r = P.evaluate(JS)
+            n = os.path.basename(f); P.goto('http://localhost:8770/codeweb/templates/' + n, wait_until='domcontentloaded'); P.wait_for_timeout(100); r = P.evaluate(JS)
             if r: bad.append(f'{n}@{w}: {r}')
     b.close()
 print('GAGAL ' + str(bad) if bad else f'susun info OK ({len(F)} templat)'); sys.exit(bool(bad))

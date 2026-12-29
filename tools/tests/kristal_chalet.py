@@ -1,7 +1,7 @@
 """port-kristal (baju 3D, pondok foto + kamera, perbandingan, jalur hover) dan biz-chalet-laut (sehari, lawatan, lampu, tempahan). 1366/390, tanpa WebGL, gerakan dikurangkan, English."""
 import sys
 from playwright.sync_api import sync_playwright
-B = 'http://127.0.0.1:8770/katalog-efek-html/'; n = 0; gagal = []
+B = 'http://127.0.0.1:8770/codeweb/'; n = 0; gagal = []
 def ok(nama, x):
     global n; n += 1
     if not x: gagal.append(nama); print(' GAGAL ', nama)

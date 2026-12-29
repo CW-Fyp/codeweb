@@ -23,12 +23,13 @@ def alat(nama, **a):
     r = rpc('tools/call', {'name': nama, 'arguments': a})['result']; return r['content'][0]['text'], r.get('isError', False)
 try:
     # protokol
-    r = rpc('initialize', {'protocolVersion': '2025-06-18'})['result']; ok(r['protocolVersion'] == '2025-06-18' and r['serverInfo']['name'] == 'katalog-web', 'initialize')
+    r = rpc('initialize', {'protocolVersion': '2025-06-18'})['result']; ok(r['protocolVersion'] == '2025-06-18' and r['serverInfo']['name'] == 'codeweb', 'initialize')
     L = rpc('tools/list')['result']['tools']; ok(len(L) == 7 and all(a['annotations']['readOnlyHint'] for a in L), 'senarai alat')
     ok(minta(b'{"jsonrpc":"2.0","method":"notifications/initialized"}')[0] == 202, 'pemberitahuan'); ok(minta(kaedah='GET')[0] == 405, 'GET')
     ok('error' in rpc('resources/list'), 'kaedah tidak disokong'); ok(minta(b'bukan json')[0] == 400, 'json rosak'); ok(minta(b'[1]')[0] == 400, 'senarai')
     h = minta(kaedah='GET', laluan='/mcp/'); ok(h[0] == 302 and h[1]['Location'].endswith('/sambung-claude.html'), 'browser ke panduan')
     ok(not h[1].get('Set-Cookie') and not minta(b'{}')[1].get('Set-Cookie'), 'ada kuki'); ok(minta(kaedah='GET', laluan='/mcp/lain')[0] == 404, '404')
+    S = json.load(open(R + '/server.json')); ok(S['version'] == r['serverInfo']['version'] and len(S['description']) <= 100 and S['remotes'][0]['url'].endswith('/mcp/api'), 'server.json (direktori MCP) tidak sepadan') if (r := rpc('initialize')['result']) else 0
     # carian
     for kata, a, jangka in [('loader', {'jenis': 'animasi'}, '| animasi, Loader'), ('kedai makan', {'jenis': 'templat'}, 'templat-'), ('suis', {'jenis': 'komponen'}, 'Suis'),
                             ('hover kad', {'beban': 'ringan'}, 'ringan'), ('restoran', {'jenis': 'templat'}, 'estoran'), ('fadeInUp', {}, 'fadeInUp'), ('dashboard', {'jenis': 'templat'}, 'ashboard')]:

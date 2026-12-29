@@ -1,7 +1,7 @@
 # dash-gudang-3d (simulasi, stok, tempahan, pemilihan, simpanan) & dash-pejabat-3d (seret, Aira, kenalan, tugasan, malam). 1366 & 390, tanpa WebGL, English, XSS.
 import sys
 from playwright.sync_api import sync_playwright
-B = 'http://localhost:8770/katalog-efek-html/'; bad = []; X = '<img src=x onerror=window.__x=1>'
+B = 'http://localhost:8770/codeweb/'; bad = []; X = '<img src=x onerror=window.__x=1>'
 GL = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader']
 def ok(c, m):
     if not c: bad.append(m)

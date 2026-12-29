@@ -9,7 +9,7 @@ with sync_playwright() as p:
         for n in names:
             P=c.new_page();errs=[]
             P.on('pageerror',lambda e:errs.append(str(e)));P.on('console',lambda m:errs.append(m.text) if m.type=='error' else None)
-            P.goto(f'http://localhost:8770/katalog-efek-html/templates/{n}.html');P.wait_for_timeout(900)
+            P.goto(f'http://localhost:8770/codeweb/templates/{n}.html');P.wait_for_timeout(900)
             routes=sorted(set(re.findall(r'href="#(/?[\w/-]+)"',P.content())))[:40]
             bad=[]
             for r in routes:

@@ -1,4 +1,4 @@
-# CLAUDE.md — Katalog Web (Efek, Reka Bentuk, Teknologi & Templat)
+# CLAUDE.md — CodeWeb (Efek, Reka Bentuk, Teknologi & Templat)
 
 ## Ringkasan
 Laman statik berbilang page (GitHub Pages + PWA) sebagai katalog peribadi untuk bina website:
@@ -12,8 +12,8 @@ Laman statik berbilang page (GitHub Pages + PWA) sebagai katalog peribadi untuk 
 - **Templat** — 103 templat satu-fail dalam 19 kategori, dengan thumbnail, tapisan kategori + tapisan beban (Ringan/Sederhana/Berat) dan lencana beban pada kad. Setiap templat ada blok **"Apa yang digunakan dalam templat ini"** di bawah sekali.
 Tiada library, tiada build step. Bahasa Melayu.
 
-- Repo: `CW-Fyp/katalog-efek-html` (branch `main`)
-- Live: `https://cw-fyp.github.io/katalog-efek-html/`
+- Repo: `CW-Fyp/codeweb` (branch `main`)
+- Live: `https://cw-fyp.github.io/codeweb/`
 
 ## Struktur fail
 - `index.html` — hub (pautan ke 4 page).
@@ -244,7 +244,7 @@ Tiada library, tiada build step. Bahasa Melayu.
 - Keputusan pengguna: EN dihentikan setakat v9.22; tiada ZIP dihantar (push terus); ujian PENUH setiap kali.
 
 ## v9.25 (16 Dis 2026) — semakan ZIP v924 (AI lain) digabung 3 hala
-- ZIP `katalog-efek-html-v924` berasas v9.23 (1ae6dff), bukan v9.24: JANGAN tindih terus (akan buang CSRF, sw.js tanpa i18n, kamus.js). Digabung dengan `diff` asas→ZIP + `patch` ke HEAD (fail ZIP berhujung CRLF; dinormalkan ke LF).
+- ZIP `codeweb-v924` berasas v9.23 (1ae6dff), bukan v9.24: JANGAN tindih terus (akan buang CSRF, sw.js tanpa i18n, kamus.js). Digabung dengan `diff` asas→ZIP + `patch` ke HEAD (fail ZIP berhujung CRLF; dinormalkan ke LF).
 - Diterima: 5 laman penuh baharu (`penuh-pelancongan` JelajahNusa, `penuh-kerja` KerjayaMY, `penuh-acara` TiketKita, `penuh-projek` KerjaRuang, `penuh-komuniti` ForumBina) → 159 templat, 15 laman penuh; bahagian sorotan + tapis (Semua/Katalog/Belajar) di `index.html`; `templat.html?cat=penuh&q=`; penukar warna pratonton `#pvCol` kini kemas kini semua pemboleh ubah warna utama; `sync_catalog.py` segerakkan kiraan dalam `js/site.js`.
 - Tidak diterima: `sw.js` ZIP (pra-cache i18n.js semula). sw dinaikkan ke `katalog-v40`.
 - Pepijat dijumpai & dibetulkan: `penuh-komuniti` melimpah mendatar di 390px pada halaman soalan (`.q-item` grid `64px 1fr` mengembang ikut `<pre>`) → `minmax(0,1fr)`.
@@ -387,7 +387,7 @@ Pengguna menghantar 5 video; semuanya dibina semula dengan rekaan dan kod sendir
 - **`sistem-php.html`**: 14 sistem PHP penuh + 5 kit. Butang Tonton membuka `pratonton/<k>/`; pautan terus `sistem-php.html#<k>`. Lencana dan tapisan "Ada PHP" dalam `templat.html`, dan blok TPL-INFO, membaca `js/sistem-php-data.js` yang sama.
 - **`pratonton/` dijana, jangan edit.** `python3 tools/php_pratonton.py [k]` memasang sistem sebenar pada `php -S`, log masuk, merangkak dan menyimpan HTML yang dijana PHP (token CSRF dibuang, borang dimatikan oleh `pratonton/pratonton.js`). Jalankan semula selepas ubah `php-sistem/` atau `php-kit/`; kit MySQL perlu `mysqld` tempatan (root tanpa kata laluan). Kemudian `sync_catalog.py`.
 - **`php-sistem/ruai`, `php-sistem/lengkung`**: rupa sendiri melalui `inc/header.php` (menimpa `_core`) + `assets/tema.css`. Semua POST ke `simpan.php`; borang ialah `dialog_borang()` yang dibuka dengan `?borang=…&rid=…`. `gagal()`/`lama()` mengekalkan input selepas ralat. Lengkung: setiap pertanyaan WAJIB ditapis `user_id`.
-- `404.html` guna `<base href="/katalog-efek-html/">`; dikecualikan daripada sitemap dan carian.
+- `404.html` guna `<base href="/codeweb/">`; dikecualikan daripada sitemap dan carian.
 - `corak-skrol/zoom.html` ada sandaran JS untuk pelayar tanpa `animation-timeline`.
 - **Pepijat dibaiki:** `dashboard-lanjutan` (body flex) menyebabkan blok TPL-INFO duduk di sebelah dan menutup templat. Kini `.dl-app`; ujian `susun_info` memeriksa semua templat pada 1440 & 390.
 - Ujian baharu: `sistem_php`, `susun_info`, aliran `ruai`/`lengkung` dalam `php_flows.py`.
@@ -399,13 +399,21 @@ Pengguna menghantar 5 video; semuanya dibina semula dengan rekaan dan kod sendir
 - Jangan tulis domain sebenar dalam repo awam ini.
 - Keselamatan: blok `# BEGIN katalog` dalam `.htaccess` laman ditulis oleh skrip (baris cPanel dikekalkan): tiada senarai folder, PHP/ini/fail tersembunyi disekat, HTTPS dipaksa, pengepala keselamatan. Tukar peraturan dalam `cpanel_deploy.sh`, bukan di cPanel.
 
+## v9.58 (29 Dis 2026): nama CodeWeb, SEO, kod penuh, direktori MCP
+- **Nama laman kini CodeWeb** (dahulu Katalog Web), repo `CW-Fyp/codeweb`. Alamat laman KEKAL `kataloghtml.unisoc.cc` (pilihan pengguna). Klon cPanel masih guna folder dan alamat repo lama; GitHub menghalakannya. JANGAN cipta repo baharu bernama `katalog-efek-html`, nanti halaan itu putus.
+- **SEO:** tajuk dan huraian 21 halaman ikut istilah yang orang taip ("template website", "kod HTML", "kod warna HTML", "projek FYP", "source code"). Semua 214 templat kini ada dalam sitemap dan sebagai senarai HTML biasa dalam `templat.html` (`<!--statik-->`, dijana `build_seo.py`, diganti oleh JS). JANGAN letak canonical dalam fail templat: orang menyalinnya ke laman sendiri.
+- **Kod penuh efek:** `tools/efek_penuh.js` (dijalankan oleh `mcp_data.py`) mengambil HTML, CSS yang dipakai dan JS setiap efek, dengan token warna ditukar kepada nilai sebenar. Dipakai oleh `ambil_kod` MCP dan butang **Salin kod penuh** di `efek.html`. Ujian `efek_penuh` menjalankan setiap satu sendirian dan membandingkan rupanya dengan demo asal.
+- **MCP 1.2.0:** penerangan alat ditulis supaya Claude mencarinya tanpa pengguna menyebut nama. `mcp/index.php` kini dikemas kini sendiri oleh `cpanel_deploy.sh` (hanya jika folder `mcp/` sudah ada; satu-satunya PHP yang disalin).
+- **Direktori MCP rasmi:** `server.json` + workflow manual "Daftar direktori MCP" (OIDC, tiada rahsia). Naikkan `version` dalam `server.json` DAN `index.php` sebelum siar semula.
+- Kad "Guna CodeWeb dalam Claude" di laman utama, pautan di Efek, Pustaka, Komponen dan Templat.
+
 ## v9.57 (28 Dis 2026): Pembina Laman, CSS baharu, Belajar MCP, 2 templat 3D, 3 alat MCP
 - **`bina-laman.html`** (`js/bina-laman.js`, `css/bina-laman.css`): 15 blok, 4 set (`?set=kedai|servis|portfolio|acara`), hasil = satu `index.html` tanpa JavaScript. Tambah blok = satu entri dalam `BLOK` (`data-e` teks, `data-g` gambar, `data-nama`, `data-wa`). Pratonton `sandbox="allow-same-origin"` tanpa skrip; teks pengguna sentiasa `textContent`. JANGAN tambah `allow-scripts`.
 - **`css-baharu.html`** (`js/css-baharu-data.js`, 12 item, enjin KOMP): medan `u` = ungkapan ujian sokongan pelayar yang dijalankan di halaman.
 - **`belajar-mcp.html`** + kit `php-kit/mcp-mula/` (+ ZIP dibuat dengan `zip -qrX`). Kod dalam halaman mesti sama dengan `index.php` kit; ujian `bina_baharu` menyemaknya.
 - **`templates/port-kristal.html`** dan **`templates/biz-chalet-laut.html`** (214 templat): struktur dan efek diilhamkan daripada dua video pengguna; warna, lukisan, model 3D, data dan kod sendiri. Tukar kandungan di blok `TETAPAN` / `CHALET` di atas skrip. Fon OFL dalam `templates/pustaka/` (Mona Sans, Young Serif) dengan sandaran jsDelivr. Kristal = WebGL tulen (`susun()` menggabung latar, nama, potret; kristal membiaskan hasilnya). Chalet = satu dunia Three.js untuk 3 bahagian, disalin ke kanvas 2D setiap bahagian; laluan kamera dalam `LALU`, langit dalam `WAKTU`; `mutu` turun sendiri pada peranti perlahan.
-- **MCP Katalog 1.1**: + `rancang_laman`, `cari_sumber`, `jelaskan_ralat` (7 alat). Data `js/mcp-rujukan.json` dijana `tools/mcp_data.py`. Selepas ubah `tools/mcp-katalog/index.php`, muat naik sendiri ke `mcp/`; kemas kini data dahulu (push), kemudian PHP.
-- Pengajaran: kelas `.bn-p` milik bar bawah (`site.css`); `.pk [hidden]` perlu `!important` jika elemen ada `display`; nilai negatif `** 1.25` = NaN dalam geometri; pelayan ujian 8770 menyajikan laman di `/katalog-efek-html/`.
+- **MCP Katalog 1.1**: + `rancang_laman`, `cari_sumber`, `jelaskan_ralat` (7 alat). Data `js/mcp-rujukan.json` dijana `tools/mcp_data.py`. Selepas ubah `tools/mcp-katalog/index.php`, push sahaja (sejak v9.58 cron menyalinnya).
+- Pengajaran: kelas `.bn-p` milik bar bawah (`site.css`); `.pk [hidden]` perlu `!important` jika elemen ada `display`; nilai negatif `** 1.25` = NaN dalam geometri; pelayan ujian 8770 menyajikan laman di `/codeweb/`.
 - Ujian baharu: `bina_baharu` (99), `kristal_chalet` (70), `mcp_katalog` (432). sw v74.
 
 ## v9.56 (28 Dis 2026): MCP Katalog (sambung ke Claude)

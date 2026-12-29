@@ -24,6 +24,8 @@ for f in F:
             if not os.path.exists(p) and os.path.exists(p.replace(web, R)): putus.add(f'{f} → {u}')
 ok(not putus, f'pautan putus kerana tidak disalin: {sorted(putus)[:8]}')
 ok(jalan().stdout == '', 'larian tanpa perubahan patut senyap')
+ok(not os.path.exists(web + '/mcp'), 'mcp/ dicipta tanpa dipasang'); os.makedirs(web + '/mcp'); open(web + '/mcp/index.php', 'w').write('lama'); r = jalan()
+ok('MCP' in r.stdout and open(web + '/mcp/index.php').read() == open(src + '/tools/mcp-katalog/index.php').read() and os.listdir(web + '/mcp') == ['index.php'], 'MCP tidak dikemas kini'); ok(jalan().stdout == '', 'MCP patut senyap')
 open(src + '/index.html', 'a').write('<!--v2-->'); os.remove(src + '/efek.html'); sh('git add -A && git commit -qm b', src); r = jalan()
 ok('<!--v2-->' in open(web + '/index.html').read(), 'kemas kini tidak masuk'); ok(not os.path.exists(web + '/efek.html'), 'fail dipadam masih ada'); ok(os.path.exists(web + '/.well-known/x'), 'fail pengguna terpadam')
 ok(open(web + '/.htaccess').read().count('ErrorDocument') == 1, '.htaccess bertambah'); sh('git commit -q --amend -m c', src); ok('siap' in jalan().stdout, 'selepas sejarah ditulis semula')

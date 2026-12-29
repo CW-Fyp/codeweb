@@ -1,7 +1,7 @@
 # slaid-kad-buka: maju/undur (clicker), hujung, ubah + gambar sendiri, simpanan, fail HTML mandiri, nota, PDF, XSS. 1366 & 390.
 import os, re, sys, tempfile
 from playwright.sync_api import sync_playwright
-U = 'http://localhost:8770/katalog-efek-html/templates/slaid-kad-buka.html'; bad = []
+U = 'http://localhost:8770/codeweb/templates/slaid-kad-buka.html'; bad = []
 def ok(c, m):
     if not c: bad.append(m)
 X = '<img src=x onerror=window.__x=1>'; T = tempfile.mkdtemp()

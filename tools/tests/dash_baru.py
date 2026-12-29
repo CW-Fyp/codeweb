@@ -1,7 +1,7 @@
 # dash-ruai & dash-lengkung: setiap paparan, tambah/ubah/padam, peraturan, simpanan, XSS, 1366 & 390.
 import sys, datetime
 from playwright.sync_api import sync_playwright
-B = 'http://localhost:8770/katalog-efek-html/templates/'; bad = []
+B = 'http://localhost:8770/codeweb/templates/'; bad = []
 def ok(c, m):
     if not c: bad.append(m)
 X = '<img src=x onerror=window.__x=1>'; H = datetime.date.today().isoformat()

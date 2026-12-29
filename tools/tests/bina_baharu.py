@@ -2,7 +2,7 @@
 import html, json, re, subprocess, sys, time, urllib.request, zipfile
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-R = Path(__file__).resolve().parents[2]; B = 'http://127.0.0.1:8770/katalog-efek-html/'
+R = Path(__file__).resolve().parents[2]; B = 'http://127.0.0.1:8770/codeweb/'
 n = 0; gagal = []
 def ok(nama, x):
     global n; n += 1

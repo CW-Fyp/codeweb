@@ -85,6 +85,21 @@ apply();
 /* 5. Ketik = toggle untuk demo hover (mesra telefon) */
 $$('.demo.tap').forEach(d => d.addEventListener('click', e => { if (!e.target.closest('button,input,a')) d.classList.toggle('on'); }));
 
+/* 5b. Salin kod penuh (HTML + CSS + JS) sebagai satu fail; data yang sama dengan MCP, diambil sekali bila ditekan */
+let dataKod;
+items.forEach((el, n) => el.querySelector('.info').insertAdjacentHTML('beforeend', `<button type="button" class="kp" data-n="${n + 1}">Salin kod penuh</button>`));
+document.addEventListener('click', async e => {
+  const b = e.target.closest('.kp'); if (!b) return;
+  const kata = (t, ms) => { b.textContent = t; if (ms) setTimeout(() => b.textContent = 'Salin kod penuh', ms); };
+  kata('Mengambil…');
+  try {
+    dataKod ??= fetch('js/mcp-data.json').then(r => { if (!r.ok) throw 0; return r.json(); });
+    const x = (await dataKod).find(i => i.id === 'efek-' + b.dataset.n), k = x.kod;
+    await navigator.clipboard.writeText(`<!DOCTYPE html>\n<html lang="ms">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>${x.nama}</title>\n<style>\n${k.css}\n</style>\n</head>\n<body>\n${k.html}\n${k.js ? `<script>\n${k.js}\n<\/script>\n` : ''}</body>\n</html>\n`);
+    b.classList.add('ok'); setTimeout(() => b.classList.remove('ok'), 1600); kata('Disalin ✓', 1600);
+  } catch { dataKod = null; kata('Tidak dapat menyalin', 2500); }
+});
+
 /* 6. Jeda animasi yang tak kelihatan */
 const visible = new WeakMap();
 const io = new IntersectionObserver(es => es.forEach(e => {

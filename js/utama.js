@@ -45,13 +45,14 @@
   hs.addEventListener('click', e => { if (e.target.closest('button')) { hs.hidden = true; window.openSearch(inp.value.trim()); } });
 
   /* Salin: ikon jadi ✓, denyut sekali */
-  const sl = $('.sl'); let tm;
-  sl.addEventListener('click', () => {
-    const t = $('span', sl), siap = ok => { t.textContent = ok ? 'Disalin' : 'Tak dapat salin. Cuba lagi.'; sl.classList.toggle('ok', ok); clearTimeout(tm); tm = setTimeout(() => { sl.classList.remove('ok'); t.textContent = 'Salin kod butang ini'; }, 1800); };
-    (navigator.clipboard ? navigator.clipboard.writeText(sl.dataset.salin) : Promise.reject()).then(() => siap(true), () => {
-      const a = document.createElement('textarea'); a.value = sl.dataset.salin; document.body.append(a); a.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e) { } a.remove(); siap(ok);
-    });
-  });
+  $$('[data-salin]').forEach(sl => { const t = $('span', sl); let tm, asal;
+    sl.addEventListener('click', () => {
+      if (!tm) asal = t.textContent;
+      const siap = ok => { t.textContent = ok ? 'Disalin' : 'Tak dapat salin. Cuba lagi.'; sl.classList.toggle('ok', ok); clearTimeout(tm); tm = setTimeout(() => { sl.classList.remove('ok'); t.textContent = asal; tm = 0; }, 1800); };
+      (navigator.clipboard ? navigator.clipboard.writeText(sl.dataset.salin) : Promise.reject()).then(() => siap(true), () => {
+        const a = document.createElement('textarea'); a.value = sl.dataset.salin; document.body.append(a); a.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e) { } a.remove(); siap(ok);
+      });
+    }); });
 
   /* Lagi: tapis kumpulan */
   $$('[data-ht]').forEach(b => b.addEventListener('click', () => {

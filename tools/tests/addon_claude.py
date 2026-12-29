@@ -1,7 +1,7 @@
 # addon-claude.html: 39 kad lengkap, penapis tujuan + harga, carian, pautan ke Direktori AI, English, telefon.
 import re, sys
 from playwright.sync_api import sync_playwright
-B = 'http://localhost:8770/katalog-efek-html/'; bad = []
+B = 'http://localhost:8770/codeweb/'; bad = []
 def ok(c, m):
     if not c: bad.append(m)
 JUM = {'bina': 8, 'reka': 4, 'video': 7, 'gambar': 2, 'kaji': 6, 'kerja': 7, 'asas': 5}

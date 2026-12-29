@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-tools/sync_catalog.py — Skrip automasi satu perintah untuk Katalog Web.
+tools/sync_catalog.py — Skrip automasi satu perintah untuk CodeWeb.
 Menjalankan:
   1. tpl_info.py (suntik TPL-INFO & AI-GUNA)
   2. tpl_perf.py (jana PF & SQ dalam templat.html)

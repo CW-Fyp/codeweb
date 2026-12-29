@@ -1,6 +1,6 @@
 import asyncio
 from playwright.async_api import async_playwright
-B='http://127.0.0.1:8770/katalog-efek-html/'
+B='http://127.0.0.1:8770/codeweb/'
 async def lit(pg): return await pg.evaluate("[...document.querySelectorAll('.bnav .bi')].filter(b=>getComputedStyle(b).backgroundColor!='rgba(0, 0, 0, 0)').map(b=>b.dataset.t)")
 async def main():
     async with async_playwright() as p:

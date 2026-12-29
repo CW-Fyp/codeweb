@@ -1,7 +1,7 @@
 # Mod English: carian (katalog, 🔍, templat), chatbot, pratonton PHP, gambar kecil, ayat glosari. Serta bar beban di Efek.
 import glob
 from playwright.sync_api import sync_playwright
-U='http://localhost:8770/katalog-efek-html/';bad=[]
+U='http://localhost:8770/codeweb/';bad=[]
 def ok(x,m):
     if not x: bad.append(m)
 with sync_playwright() as p:

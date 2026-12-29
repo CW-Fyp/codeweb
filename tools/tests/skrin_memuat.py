@@ -1,7 +1,7 @@
 # skrin-memuat.html + 10 fail: setiap skrin sampai ke keadaan siap, tiada ralat/limpahan, permainan bertindak balas.
 import sys
 from playwright.sync_api import sync_playwright
-B = 'http://localhost:8770/katalog-efek-html/'; bad = []
+B = 'http://localhost:8770/codeweb/'; bad = []
 def ok(c, m):
     if not c: bad.append(m)
 IDS = {'rangka': 'Aina', 'cincin': 'Laporan anda siap', 'air': 'Jom mula', 'titik': 'Roti Pagi', 'gumpal': 'Gambar anda siap', 'permainan': 'Buka sekarang', 'roket': 'Lepas landas', 'teks': 'KEMBALI, AINA.', 'orbit': 'selaras', 'tirai': 'RM 4,210'}

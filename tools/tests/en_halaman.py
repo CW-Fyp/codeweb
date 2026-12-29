@@ -2,7 +2,7 @@
 import glob, subprocess, sys
 from multiprocessing import Pool
 from playwright.sync_api import sync_playwright
-U = 'http://localhost:8770/katalog-efek-html/'
+U = 'http://localhost:8770/codeweb/'
 def satu(fs):
     O = []
     with sync_playwright() as pw:

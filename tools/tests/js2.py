@@ -1,6 +1,6 @@
 import asyncio
 from playwright.async_api import async_playwright
-B='http://localhost:8770/katalog-efek-html/'
+B='http://localhost:8770/codeweb/'
 E='</scr'+'ipt>'
 SOL={6:'<p id="teks">a</p><button id="btn">x</button><script>document.getElementById("btn").addEventListener("click",function(){document.getElementById("teks").textContent="Halo!"})'+E,
 7:'<h2 id="kira">0</h2><button id="tambah">+1</button><script>var n=0;document.getElementById("tambah").onclick=function(){n++;document.getElementById("kira").textContent=n}'+E,

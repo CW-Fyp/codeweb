@@ -42,7 +42,9 @@ def jana():
                 if not kod: raise SystemExit(f'Tiada kod: {jenis} {x["nama"]}')
                 a = x.pop('anchor')
                 item.append({**x, 'id': f'{jenis}-{n + 1}', 'jenis': jenis.split('.')[0], 'laman': halaman + '.html' + (f'#{a}' if a else ''), 'kod': kod})
-        g.goto(asal + 'efek.html', wait_until='load'); tambah('efek', 'efek', g.evaluate(EFEK))
+        g.goto(asal + 'efek.html', wait_until='load'); efek = g.evaluate(EFEK)
+        for x, penuh in zip(efek, g.evaluate((R / 'tools/efek_penuh.js').read_text().split('\n', 1)[1]), strict=True): x['kod'] = {'ringkas': x['kod']['kod'], **penuh}
+        tambah('efek', 'efek', efek)
         g.goto(asal + 'pustaka.html', wait_until='load'); tambah('animasi', 'pustaka', g.evaluate(PUSTAKA))
         for fail, halaman in KOMP:
             g.goto(asal + 'robots.txt'); g.add_script_tag(path=str(R / f'js/{fail}.js'))

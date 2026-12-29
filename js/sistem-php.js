@@ -1,6 +1,6 @@
 /* sistem-php.html: kad + penonton. Pautan terus: sistem-php.html#ruai membuka pratonton Ruai. */
 (function () {
-  var S = window.SISTEM_PHP, $ = function (i) { return document.getElementById(i); }, d = $('sp-d'), kini, GH = 'https://github.com/CW-Fyp/katalog-efek-html/blob/main/';
+  var S = window.SISTEM_PHP, $ = function (i) { return document.getElementById(i); }, d = $('sp-d'), kini, GH = 'https://github.com/CW-Fyp/codeweb/blob/main/';
   [].forEach.call(document.querySelectorAll('.sp-g'), function (g) {
     var j = g.getAttribute('data-j');
     g.innerHTML = S.filter(function (s) { return s.jenis === j; }).map(function (s) {

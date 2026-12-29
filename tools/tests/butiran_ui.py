@@ -1,7 +1,7 @@
 # butiran-ui.html (togol 9 butiran benar-benar mengubah gaya) dan sedia-lancar.html (tanda kekal, salin baki, kosongkan).
 import sys
 from playwright.sync_api import sync_playwright
-B = 'http://localhost:8770/katalog-efek-html/'; bad = []
+B = 'http://localhost:8770/codeweb/'; bad = []
 def ok(c, m):
     if not c: bad.append(m)
 with sync_playwright() as p:

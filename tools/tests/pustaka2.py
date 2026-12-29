@@ -1,6 +1,6 @@
 # Ujian bahagian 10 Pustaka (jubin iframe lazy daripada set data Katalog) + Belajar Framer Motion panel sebenar (gagal dengan baik).
 from playwright.sync_api import sync_playwright
-B='http://localhost:8770/katalog-efek-html/'
+B='http://localhost:8770/codeweb/'
 with sync_playwright() as p:
     b=p.chromium.launch();P=b.new_context(viewport={'width':1366,'height':900},service_workers='block').new_page();errs=[]
     P.on('pageerror',lambda e:errs.append(str(e)) if 'serviceWorker' not in str(e) else None)

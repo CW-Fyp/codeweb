@@ -1,7 +1,7 @@
 """Laman utama (dam petak): petak, carian, salin, Lagi, laman penuh, bar ibu jari, tanpa JS, gerakan dikurangkan."""
 import os, re, sys
 from playwright.sync_api import sync_playwright
-R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')); B = 'http://localhost:8770/katalog-efek-html/'; bad = []
+R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')); B = 'http://localhost:8770/codeweb/'; bad = []
 def ok(c, m): c or bad.append(m)
 with sync_playwright() as p:
     b = p.chromium.launch()

@@ -1,6 +1,6 @@
 from playwright.sync_api import sync_playwright
 T="sis-veterinar-haiwan dok-pdpa-terma biz-pindah-rumah biz-kereta-sewa komuniti-alumni biz-pelamin-dekor sis-undi-polling sis-kantin-preoder alat-dev-harian sis-armada-kenderaan sis-servis-baiki komuniti-persatuan dok-kontrak-freelance sis-dobi-tracker sis-projek-freelance alat-seo-preview shop-produk-digital alat-erd-builder alat-kalkulator-web sis-tempah-bilik ".split(); P="belajar-bayaran-my.html belajar-prestasi-cache.html belajar-upload-selamat.html belajar-ujian-uat.html pakej-industri.html belajar-erd.html belajar-php-laravel.html belajar-cron-backup.html belajar-auth-rbac.html alat-crud-php.html makmal-debug.html ".split()
-B="http://localhost:8770/katalog-efek-html/"
+B="http://localhost:8770/codeweb/"
 bad=0
 def chk(ctx,url,btn=True):
     global bad

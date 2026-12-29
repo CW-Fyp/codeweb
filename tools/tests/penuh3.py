@@ -1,7 +1,7 @@
 # Ujian generik 20 laman penuh kit: setiap laluan nav, borang alat (nilai lalai), admin semua tab, tiada ralat JS / limpahan.
 import sys, json
 from playwright.sync_api import sync_playwright
-B = 'http://localhost:8770/katalog-efek-html/templates/penuh-'
+B = 'http://localhost:8770/codeweb/templates/penuh-'
 NAMA = sys.argv[1:] or []
 bad = []
 def run(n):

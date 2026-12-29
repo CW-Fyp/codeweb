@@ -1,6 +1,6 @@
-# Katalog Web — Efek, Reka Bentuk, Teknologi & Templat
+# CodeWeb: kod HTML, template website dan pelajaran web percuma
 
-Katalog peribadi untuk bina website, dalam Bahasa Melayu. Live: https://kataloghtml.unisoc.cc/
+Kod HTML dan CSS siap salin, template website percuma dan pelajaran bina website dalam Bahasa Melayu. Boleh diguna terus dalam Claude melalui MCP: `https://kataloghtml.unisoc.cc/mcp/api` (tanpa token). Live: https://kataloghtml.unisoc.cc/
 
 | Page | Isi |
 |---|---|
@@ -51,7 +51,7 @@ python3 -m http.server 8000
 1. Pergi ke **Settings → Pages** dalam repo ini.
 2. Di bawah **Build and deployment**, pilih **Source: Deploy from a branch**.
 3. Pilih branch **main** dan folder **/ (root)**, kemudian **Save**.
-4. Selepas 1–2 minit, laman akan hidup di `https://cw-fyp.github.io/katalog-efek-html/`.
+4. Selepas 1–2 minit, laman akan hidup di `https://cw-fyp.github.io/codeweb/`.
 
 ## Struktur
 

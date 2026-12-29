@@ -1,0 +1,14 @@
+name: Daftar direktori MCP
+# Siarkan server.json ke direktori MCP rasmi (registry.modelcontextprotocol.io). Jalankan secara manual selepas naikkan "version".
+# Log masuk melalui OIDC GitHub: tiada kata laluan atau token disimpan.
+on: workflow_dispatch
+permissions: { contents: read, id-token: write }
+jobs:
+  daftar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+      - run: ./mcp-publisher login github-oidc
+      - run: ./mcp-publisher publish

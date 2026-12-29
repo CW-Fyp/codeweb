@@ -27,28 +27,36 @@ def statik(k):
         L = [i for i in D['items'] if i[0] == c]
         if L: o += f'<h3>{html.escape(n)}</h3><ul>' + ''.join('<li>' + (f'<a href="{q(i[2])}" rel="noopener">{html.escape(i[1])}</a>' if i[2] else html.escape(i[1])) + ': ' + html.escape(i[3]) + '</li>' for i in L) + '</ul>'
     return '<!--statik-->' + o + '<!--/statik-->'
+def statik_templat():
+    b = lambda x: html.escape(html.unescape(x), quote=False)
+    J = json.load(open('templates/index.json'))['templat']; o = ''
+    for c in dict.fromkeys(t['kategori'] for t in J):
+        o += f'<h2>Template {c}</h2><ul>' + ''.join(f'<li><a href="templates/{t["fail"]}.html">{b(t["nama"])}</a>: {b(t["penerangan"])}</li>' for t in J if t['kategori'] == c) + '</ul>'
+    return '<!--statik-->' + o + '<!--/statik-->'
 urls, isu, tajuk, huraian = [], [], {}, {}
 for p in sorted(glob.glob('*.html')):
     s = asal = open(p, encoding='utf-8').read(); k = p[:-5]
     if k.startswith('direktori-'): s = re.sub(r'<div id="dir">(?:<!--statik-->.*?<!--/statik-->)?</div>', lambda _: '<div id="dir">' + statik(k[10:]) + '</div>', s, flags=re.S)
+    if k == 'templat': s = re.sub(r'<div class="tg" id="grid">(?:<!--statik-->.*?<!--/statik-->)?</div>', lambda _: '<div class="tg" id="grid">' + statik_templat() + '</div>', s, flags=re.S)
     i = s.index('</head>'); h, sisa = s[:i], s[i:]
     h = re.sub(r'<!--seo-->.*?<!--/seo-->\n?', '', h, flags=re.S)
     h = re.sub(r'<meta (?:property="og:|name="(?:twitter:|google-site-verification))[^>]*>|<link rel="canonical"[^>]*>', '', h)
     h = re.sub(r'\n(?:[ \t]*\n)+', '\n', h)
-    t, d = g(r'<title>(.*?)</title>', h), g(r'<meta name="description" content="(.*?)"', h); pendek = re.sub(r' — Katalog Web$', '', t)
+    t, d = g(r'<title>(.*?)</title>', h), g(r'<meta name="description" content="(.*?)"', h); pendek = re.sub(r' — CodeWeb$', '', t)
     if k == '404': blok = ''
     else:
         u = BASE + ('' if k == 'index' else p); img = f'{BASE}img/og/{k}.png'
         if not os.path.isfile(f'img/og/{k}.png'): isu.append((p, 'tiada gambar kongsi: jalankan tools/build_og.py'))
-        m = [('og:type', 'website' if k == 'index' else 'article'), ('og:site_name', 'Katalog Web'), ('og:locale', 'ms_MY'), ('og:url', u), ('og:title', pendek), ('og:description', d),
+        m = [('og:type', 'website' if k == 'index' else 'article'), ('og:site_name', 'CodeWeb'), ('og:locale', 'ms_MY'), ('og:url', u), ('og:title', pendek), ('og:description', d),
              ('og:image', img), ('og:image:type', 'image/png'), ('og:image:width', '1200'), ('og:image:height', '630'), ('og:image:alt', pendek)]
-        ld = {'@context': 'https://schema.org', '@type': 'WebSite' if k == 'index' else 'LearningResource' if k.startswith(BELAJAR) else 'WebPage', 'name': 'Katalog Web' if k == 'index' else pendek, 'description': d, 'url': u,
-              'image': img, 'inLanguage': 'ms', 'dateModified': tarikh(p, s), 'isAccessibleForFree': True, 'publisher': {'@type': 'Organization', 'name': 'Katalog Web', 'url': BASE, 'logo': BASE + 'icons/icon-512.png'}}
+        ld = {'@context': 'https://schema.org', '@type': 'WebSite' if k == 'index' else 'LearningResource' if k.startswith(BELAJAR) else 'WebPage', 'name': 'CodeWeb' if k == 'index' else pendek, 'description': d, 'url': u,
+              'image': img, 'inLanguage': 'ms', 'dateModified': tarikh(p, s), 'isAccessibleForFree': True, 'publisher': {'@type': 'Organization', 'name': 'CodeWeb', 'url': BASE, 'logo': BASE + 'icons/icon-512.png'}}
         L = [ld]
+        if k == 'index': ld['alternateName'] = ['Code Web', 'Katalog Web', 'Katalog HTML']
         if k != 'index':
             if ld['@type'] == 'LearningResource': ld.update(learningResourceType='Tutorial', educationalLevel='Beginner')
-            ld['isPartOf'] = {'@type': 'WebSite', 'name': 'Katalog Web', 'url': BASE}
-            L.append({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Katalog Web', 'item': BASE}, {'@type': 'ListItem', 'position': 2, 'name': pendek, 'item': u}]})
+            ld['isPartOf'] = {'@type': 'WebSite', 'name': 'CodeWeb', 'url': BASE}
+            L.append({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'CodeWeb', 'item': BASE}, {'@type': 'ListItem', 'position': 2, 'name': pendek, 'item': u}]})
         blok = '<!--seo--><meta name="robots" content="index,follow,max-image-preview:large">' + f'<link rel="canonical" href="{u}">' + ''.join(f'<meta property="{a}" content="{q(b)}">' for a, b in m) \
             + f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{q(pendek)}"><meta name="twitter:description" content="{q(d)}"><meta name="twitter:image" content="{img}"><meta name="twitter:image:alt" content="{q(pendek)}">' \
             + (f'<meta name="google-site-verification" content="{SAH}">' if k == 'index' else '') \
@@ -63,7 +71,7 @@ for p in sorted(glob.glob('*.html')):
     s = h.rstrip('\n') + '\n' + blok + sisa
     if s != asal: open(p, 'w', encoding='utf-8').write(s)
 with open('sitemap.xml', 'w') as f:
-    f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASE}{"" if p == "index.html" else p}</loc><lastmod>{TARIKH[p][1]}</lastmod></url>\n' for p in urls) + '</urlset>\n')
+    f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASE}{"" if p == "index.html" else p}</loc><lastmod>{TARIKH[p][1]}</lastmod></url>\n' for p in urls) + ''.join(f'<url><loc>{BASE}templates/{t["fail"]}.html</loc></url>\n' for t in json.load(open('templates/index.json'))['templat']) + '</urlset>\n')
 open('robots.txt', 'w').write(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
 json.dump({p: TARIKH[p] for p in sorted(urls)}, open(REKOD, 'w'), indent=0)
 print(len(urls), 'halaman; isu:', isu)

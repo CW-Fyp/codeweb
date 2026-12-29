@@ -1,7 +1,7 @@
 #!/bin/sh
 # Jalankan SEMUA ujian katalog: semakan statik, CSRF PHP (jika ada php) dan semua suite Playwright.
 # Perlu: python3 + playwright (pip install playwright && playwright install chromium). Tangkapan skrin ke /tmp/shots.
-R=$(cd "$(dirname "$0")/.." && pwd); T=$(mktemp -d); mkdir -p /tmp/shots; ln -s "$R" "$T/katalog-efek-html"
+R=$(cd "$(dirname "$0")/.." && pwd); T=$(mktemp -d); mkdir -p /tmp/shots; ln -s "$R" "$T/codeweb"
 (cd "$T" && python3 -m http.server 8770 >/dev/null 2>&1 & echo $! > "$T/pid"); sleep 1
 GAGAL=0
 cd "$R"
@@ -63,6 +63,7 @@ dash_baru
 dash_tekad_arus
 slaid_kad
 dash_3d
+efek_penuh
 suis_bar
 sistem_php
 susun_info

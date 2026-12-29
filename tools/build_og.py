@@ -16,9 +16,9 @@ with sync_playwright() as p:
     b = p.chromium.launch(); P = b.new_page(viewport={'width': 1200, 'height': 630}); tmp = '_og.html'
     try:
         for n, k in enumerate(L):
-            t = re.sub(r' — Katalog Web$', '', html.unescape(re.search(r'<title>(.*?)</title>', open(k + '.html', encoding='utf-8').read(), re.S)[1]))
+            t = re.sub(r' — CodeWeb$', '', html.unescape(re.search(r'<title>(.*?)</title>', open(k + '.html', encoding='utf-8').read(), re.S)[1]))
             sel = ''.join(f'<li class="s">{bidak}</li>' if i == 4 else f'<li>{ik[(n * 5 + i) % len(ik)]}</li>' for i in range(6))
-            open(tmp, 'w', encoding='utf-8').write(f'<!DOCTYPE html><meta charset="utf-8"><style>{CSS}</style><div><h1>{html.escape(t)}</h1><p><b>Katalog Web</b>Percuma, dalam Bahasa Melayu</p></div><ol>{sel}</ol>')
+            open(tmp, 'w', encoding='utf-8').write(f'<!DOCTYPE html><meta charset="utf-8"><style>{CSS}</style><div><h1>{html.escape(t)}</h1><p><b>CodeWeb</b>Percuma, dalam Bahasa Melayu</p></div><ol>{sel}</ol>')
             P.goto('file://' + os.path.join(R, tmp)); P.evaluate('document.fonts.ready')
             P.evaluate("()=>{const h=document.querySelector('h1');let s=86;while(s>48&&(h.offsetHeight>s*4.1||h.scrollWidth>h.clientWidth))h.style.fontSize=(s-=4)+'px'}")
             Image.open(io.BytesIO(P.screenshot())).convert('RGB').quantize(24, dither=0).save(f'img/og/{k}.png')

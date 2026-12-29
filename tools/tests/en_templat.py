@@ -1,7 +1,7 @@
 """Salinan English templat: terkini, tiada ralat JS, tiada limpahan baharu, tiada perkataan BM biasa tertinggal, dan pautan mod English betul."""
 import glob, os, re, subprocess, sys
 from multiprocessing import Pool
-R = os.path.abspath(os.path.join(os.path.dirname(__file__), '../..')); B = 'http://localhost:8770/katalog-efek-html/'
+R = os.path.abspath(os.path.join(os.path.dirname(__file__), '../..')); B = 'http://localhost:8770/codeweb/'
 BM = r'\b(untuk|dengan|yang|tiada|anda|kami|dalam|daripada|boleh|sila|pilih|tambah|simpan|hantar|padam|tempah(an)?|pesanan|harga|jumlah|pelanggan|senarai|kembali|tarikh|semak|belum|sudah|muat turun|salin)\b'
 KIRA = """BM=>{const L=[],w=document.createTreeWalker(document.body,4,{acceptNode:x=>/^(SCRIPT|STYLE|TEXTAREA|CODE|PRE|NOSCRIPT)$/.test(x.parentNode.nodeName)?2:1});let x;const r=new RegExp(BM,'i');while(x=w.nextNode())if(r.test(x.nodeValue)&&!/[{}]|CREATE TABLE/.test(x.nodeValue))L.push(x.nodeValue.trim().slice(0,90));return L}"""
 def satu(n):

@@ -3,7 +3,7 @@
 # Hasil cetak "GAGAL ..." jika mana-mana semakan palsu (dikesan oleh jalan-ujian.sh).
 import json, datetime
 from playwright.sync_api import sync_playwright
-B = 'http://localhost:8770/katalog-efek-html/templates/penuh-'
+B = 'http://localhost:8770/codeweb/templates/penuh-'
 KEY = {'pelancongan': 'jelajahnusa', 'kerja': 'kerjayamy', 'acara': 'tiketkita', 'projek': 'kerjaruang', 'komuniti': 'forumbina'}
 FUT = (datetime.date.today() + datetime.timedelta(days=40)).isoformat()
 

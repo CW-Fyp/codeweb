@@ -1,6 +1,6 @@
 import asyncio
 from playwright.async_api import async_playwright
-B='http://127.0.0.1:8770/katalog-efek-html/'
+B='http://127.0.0.1:8770/codeweb/'
 N=['rujukan-css','rujukan-js','rujukan-python-php','rujukan-game','efek-ui','idea-projek','index']
 async def main():
     async with async_playwright() as p:

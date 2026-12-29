@@ -1,4 +1,4 @@
-/* Gaya diambil dari templates/korporat.html (Katalog Web) */
+/* Gaya diambil dari templates/korporat.html (CodeWeb) */
 :root{--brand:#0b4fd6;--brand2:#3aa0ff;--ink:#0f1b2d;--mut:#5b6b82;--bg:#f5f8fc;--line:#dfe6f0;--warn:#f2b705}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}

@@ -82,7 +82,7 @@
         '<div class="lp-box"><h4>✅ Wajib Kukuhkan &amp; Fokus</h4><ul>'+s.must.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>'+
         '<div class="lp-box"><h4>⚠️ Kesilapan Biasa yang Perlu Dielak</h4><ul>'+s.trap.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>'+
       '</div>'+
-      '<div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;align-items:center"><strong style="font-size:13px;color:var(--k0b5a54-t)">Mula di Katalog Web:</strong> '+
+      '<div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;align-items:center"><strong style="font-size:13px;color:var(--k0b5a54-t)">Mula di CodeWeb:</strong> '+
       s.links.map(function(l){return '<a class="pill" href="'+l[0]+'">'+esc(l[1])+' →</a>'}).join('')+'</div>';
 
     document.querySelectorAll('#stageTabs button').forEach(function(b){

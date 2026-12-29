@@ -1,7 +1,7 @@
 # corak-skrol.html + 9 fail corak: setiap corak benar-benar berkesan apabila diskrol, auto-skrol, salin, tiada limpahan.
 import sys
 from playwright.sync_api import sync_playwright
-B = 'http://localhost:8770/katalog-efek-html/'; bad = []
+B = 'http://localhost:8770/codeweb/'; bad = []
 def ok(c, m):
     if not c: bad.append(m)
 IDS = 'sticky snap triggered infinite driven zoom parallax horizontal scrollytelling'.split()
