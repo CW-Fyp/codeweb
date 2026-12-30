@@ -399,6 +399,15 @@ Pengguna menghantar 5 video; semuanya dibina semula dengan rekaan dan kod sendir
 - Jangan tulis domain sebenar dalam repo awam ini.
 - Keselamatan: blok `# BEGIN katalog` dalam `.htaccess` laman ditulis oleh skrip (baris cPanel dikekalkan): tiada senarai folder, PHP/ini/fail tersembunyi disekat, HTTPS dipaksa, pengepala keselamatan. Tukar peraturan dalam `cpanel_deploy.sh`, bukan di cPanel.
 
+## v9.62 (30 Dis 2026): lima templat lama dibina semula tanpa 3D
+Permintaan: "jangan asyik guna 3D saja, buat lagi 5 tapi cara lain". Setiap satu guna gaya lukisan sendiri, semuanya SVG/CSS/canvas dalam satu fail, tiada fail aset:
+- `masjid` potongan kertas: langit, bukit dan tingkap dikira daripada minit (`LANGIT`, `BUKIT` dalam skrip), matahari boleh diseret, waktu solat JAKIM kekal (API, proksi PHP, contoh). Tabung = surau daripada bata. Elak bentuk silang pada pintu, tingkap dan ikon.
+- `kurier` label cetak: kod bar Code 128 set B sebenar (`kod()`, disahkan dengan zxing), cop dakwat (feTurbulence), penimbang boleh diseret, jana label baharu.
+- `salon` lukisan garis: 190 helai rambut canvas (`helai()`), gaya/warna/panjang memadankan servis.
+- `sis-hr` grafik geometri: muka jam, luncur daftar masuk (Enter pada papan kekunci), jalur masa harian, leret lulus/tolak. KEY localStorage `pekerjaku-demo-v2` (English `-v2-en`); tarikh contoh kini relatif kepada hari ini. SQL-FAB kekal.
+- `gym` huruf bergerak: `wght`/`wdth` Mona ikut kg, tahan untuk angkat, ketebalan nama kelas = tahap latihan.
+Ujian: `tools/tests/lima.py`. English: `khas` + `js` (tiada `dinamik`).
+
 ## v9.61 (30 Dis 2026): enam templat lama dibina semula dengan gambar 3D
 Permintaan: pilih ~10 templat yang biasa sahaja dan jadikan cantik, kemas, berfungsi penuh dan hidup (ujian pertama; sedikit pun boleh). Enam siap; calon pusingan seterusnya: `kurier`, `salon`, `sis-hr`, `masjid`.
 - **Idea setiap satu** (id dan nama fail kekal, semua fungsi lama kekal): `biz-gerai-menu-qr` meja makan 3D berpusing + QR meja sebenar; `sis-pos` resit keluar dari mesin semasa mengira + ketik not RM (blok SQL-FAB kekal); `shop-kedai-bunga` susun jambangan (ketik, seret, buang); `bengkel` kereta tembus pandang (clip-path dua gambar) + nombor plat + kad kerja; `biz-futsal-sewa` arena senja ke malam ikut jam, ketik gelanggang; `kek` kek Three.js (`pustaka/three-3d.min.js`), potongan menunjukkan perisa, tiup lilin.

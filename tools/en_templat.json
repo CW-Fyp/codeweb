@@ -15511,7 +15511,45 @@
 "Kek 3D Three.js boleh dipusing": "3D Three.js cake you can spin",
 "Tingkat naik dan turun": "Tiers rise and fall",
 "Api lilin dan asap": "Candle flames and smoke",
-"Warna laman ikut perisa": "Page colour follows the flavour"
+"Warna laman ikut perisa": "Page colour follows the flavour",
+"Langit, bukit dan tingkap bertukar warna ikut minit": "Sky, hills and windows change colour by the minute",
+"Matahari dan bulan ikut lengkung": "Sun and moon follow an arc",
+"Awan bergerak": "Drifting clouds",
+"Bata tabung tersusun satu-satu": "Fund bricks stack one by one",
+"Waktu solat JAKIM sebenar ikut zon (API, proksi PHP, contoh jika luar talian)": "Real JAKIM prayer times by zone (API, PHP proxy, samples when offline)",
+"Pilih zon (disimpan) + cache sebulan": "Choose a zone (saved) + one month cache",
+"Kiraan detik ke waktu seterusnya": "Countdown to the next prayer",
+"Seret matahari untuk lihat waktu lain": "Drag the sun to see other times",
+"Tabung + salin butiran bank": "Fund + copy bank details",
+"Kuliah hari ini diserlah": "Today’s talk is highlighted",
+"Cop mengetuk satu-satu (tekstur dakwat SVG)": "Stamps land one by one (SVG ink texture)",
+"Garis perjalanan tumbuh": "Journey line grows",
+"Jarum penimbang membal": "Springy scale needle",
+"Label keluar dari pencetak": "Label slides out of the printer",
+"Kod bar Code 128 sebenar": "Real Code 128 barcode",
+"Penimbang boleh diseret": "Draggable scale",
+"Kalkulator kadar (berat × zon × kelajuan)": "Rate calculator (weight × zone × speed)",
+"Jana dan cetak label baharu": "Generate and print a new label",
+"190 helai rambut canvas berayun ikut jari": "190 canvas hair strands sway with your finger",
+"Rambut dipotong jatuh": "Cut hair falls",
+"Garisan galeri dilukis semasa skrol": "Gallery lines draw on scroll",
+"Pilih gaya, warna dan panjang rambut": "Choose hair style, colour and length",
+"Servis dipadankan dengan gaya": "Services matched to the style",
+"Pilih banyak servis + jumlah": "Choose several services + total",
+"Tempah juruterapi, hari dan masa": "Book a therapist, day and time",
+"Muka jam SVG berdetik": "Ticking SVG clock face",
+"Lengkung masa bekerja": "Working time arc",
+"Jalur masa tumbuh": "Time strips grow",
+"Kad diseret dan dilempar": "Cards dragged and thrown",
+"Luncur untuk daftar masuk/keluar": "Slide to clock in or out",
+"Jalur masa harian (masuk hingga keluar)": "Daily time strip (in to out)",
+"Mohon cuti + baki titik": "Leave request + dot balance",
+"Lulus atau tolak dengan leret": "Swipe to approve or reject",
+"Huruf boleh ubah: tebal dan lebar ikut berat": "Variable letters: weight and width follow the load",
+"Palang melentur dan menghentak lantai": "Bar bends and slams the floor",
+"Tambah plat, tahan untuk angkat, kira ulangan": "Add plates, hold to lift, count reps",
+"Jadual kelas ikut hari + tempah tempat": "Class timetable by day + book a place",
+"Pilih keahlian (WhatsApp)": "Choose a membership (WhatsApp)"
 },
 "dinamik": {
 "acara": [
@@ -24921,204 +24959,7 @@
 "✅ HTML + CSS footer disalin",
 "✅ Semua seksyen + CSS + JS disalin"
 ],
-"gym": [
-"Besi",
-"Kelas",
-"Kira BMI",
-"Jurulatih",
-"Keahlian",
-"Sertai",
-"Lebih kuat",
-"setiap",
-"hari.",
-"Gym 24 jam dengan 40+ kelas seminggu, jurulatih bertauliah dan ruang khas wanita.",
-"Cuba 7 hari percuma",
-"Jadual kelas",
-"⚡ Promo ahli baru tamat dalam",
-"Jadual",
-"kelas",
-"Isn",
-"Sel",
-"Rab",
-"Kha",
-"Jum",
-"Sab",
-"HIIT Pagi",
-"Coach Wen",
-"Tinggi",
-"8 slot",
-"Yoga Asas",
-"Coach Nisa",
-"Mudah",
-"3 slot",
-"Kekuatan 45",
-"Coach Zul",
-"Sederhana",
-"5 slot",
-"Tinju Kardio",
-"Coach Dev",
-"2 slot",
-"Pilates",
-"10 slot",
-"Kira",
-"BMI",
-"anda",
-"170 cm",
-"Berat",
-"72 kg",
-"Normal 💪",
-"Kurang · Normal · Lebih · Obes",
-"kami",
-"Kekuatan",
-"HIIT & Kardio",
-"Yoga & Pilates",
-"Tinju",
-"Pilih",
-"keahlian",
-"Harian",
-"RM15",
-"/ masuk",
-"Semua mesin",
-"Loker & mandi",
-"Beli pas",
-"Bulanan",
-"RM119",
-"/ bulan",
-"Akses 24 jam",
-"Semua kelas",
-"1 sesi PT percuma",
-"Sertai sekarang",
-"Tahunan",
-"RM1099",
-"/ tahun",
-"Jimat RM329",
-"Semua kelas + 4 sesi PT",
-"Bawa kawan 2x sebulan",
-"Pilih tahunan",
-"© 2026 Besi Fitness (jenama rekaan) · Templat Gym",
-"🔍 UNTUK BELAJAR",
-"Apa yang digunakan dalam templat ini",
-"Fail:",
-"gym.html",
-"· satu fail (HTML + CSS + JS) ·",
-"12 KB",
-"@keyframes · tiada library / CDN · jenama & data rekaan",
-"✨ Efek & animasi",
-"Tajuk muncul baris demi baris",
-"Countdown promo",
-"Jalur promo condong",
-"Butang potong (clip-path)",
-"Penanda BMI gelongsor",
-"⚙️ Fungsi JavaScript",
-"Countdown",
-"Jadual kelas ikut hari (tab)",
-"Kalkulator BMI",
-"Toggle pelan",
-"📊 Prestasi",
-"Ringan",
-"transform/opacity sahaja, sesuai untuk telefon lama.",
-"🧱 Teknologi",
-"HTML5",
-"CSS3",
-"JavaScript (vanilla)",
-"🎨 Teknik CSS dikesan dalam kod",
-"@keyframes",
-"transition",
-"transform",
-"linear-gradient",
-"clip-path",
-"CSS Grid",
-"Flexbox",
-"clamp()",
-"cubic-bezier",
-"CSS variables",
-"prefers-reduced-motion",
-"@media (responsif)",
-"🧩 API / teknik JS dikesan",
-"IntersectionObserver",
-"setInterval",
-"Date",
-"innerHTML (template string)",
-"classList.toggle",
-"🔁 Kalau nak buat guna Tailwind atau Bootstrap",
-"Komponen",
-"Tailwind CSS (kelas)",
-"Bootstrap 5 (kelas)",
-"navbar",
-"flex items-center justify-between h-16",
-".navbar .navbar-expand-lg",
-"tabs",
-"flex gap-2 + state JS sendiri",
-".nav.nav-tabs + data-bs-toggle=\"tab\"",
-"grid",
-"grid grid-cols-1 md:grid-cols-3 gap-4",
-".row > .col-md-4",
-"card",
-"rounded-2xl bg-white shadow p-6",
-".card > .card-body",
-"form",
-"border rounded-lg px-3 py-2 focus:ring",
-".form-control / .form-select",
-"progress",
-"h-2 rounded-full bg-gray-200 > div",
-".progress > .progress-bar",
-"Animasi @keyframes khas tiada dalam Bootstrap — tulis CSS sendiri. Dalam Tailwind, daftar di",
-"theme.extend.keyframes",
-"atau guna",
-"animate-[nama_1s_ease]",
-"🧩 Salin seksyen untuk guna dalam projek sendiri",
-"Tekan \"Mod salin\": setiap seksyen ditanda dan dapat butang",
-"📋 Salin HTML+CSS",
-": HTML seksyen itu bersama CSS yang",
-"hanya",
-"dipakai olehnya (termasuk @media & @keyframes berkaitan). Butang",
-"⚙️ JS",
-"pula menyalin JS yang berkaitan seksyen itu sahaja (dipilih automatik, dengan amaran jika ia perlukan elemen lain).",
-"🧩 Hidupkan mod salin",
-"Salin semua CSS",
-"Salin semua JS",
-"← Semua templat",
-"Katalog efek",
-"Pustaka animasi",
-"Lihat kod sumber ↗",
-"Besi Fitness — Gym & Kecergasan (Templat)",
-"11 slot",
-"6 slot",
-"1 slot",
-"9 slot",
-"4 slot",
-"PENUH",
-"7 slot",
-"nav",
-"header.hero",
-"div.pwrap",
-"section#kelas.w",
-"section#bmi.w",
-"section#jurulatih.w",
-"section#ahli.w",
-"footer",
-"🧩 Mod salin · 8 seksyen",
-"Salin CSS",
-"Salin JS",
-"Salin semua",
-"✕ Keluar",
-"Salin JS yang berkaitan seksyen ini",
-"✅ CSS templat disalin",
-"✅ JS templat disalin",
-"✅ HTML + CSS nav disalin",
-"ℹ️ Seksyen ini tiada JS khusus (CSS sahaja)",
-"✅ HTML + CSS header.hero disalin",
-"✅ HTML + CSS div.pwrap disalin",
-"✅ JS seksyen div.pwrap disalin (2 baris)",
-"✅ HTML + CSS section#kelas.w disalin",
-"✅ JS seksyen section#kelas.w disalin (4 baris)",
-"✅ HTML + CSS section#bmi.w disalin",
-"✅ JS seksyen section#bmi.w disalin (4 baris)",
-"✅ HTML + CSS section#jurulatih.w disalin",
-"✅ HTML + CSS section#ahli.w disalin",
-"✅ HTML + CSS footer disalin",
-"✅ Semua seksyen + CSS + JS disalin"
-],
+"gym": [],
 "harijadi": [
 "JOM DATANG PARTI!",
 "Jom raikan hari jadi Aisyah yang ke-6 bersama kami!",
@@ -29300,177 +29141,7 @@
 "✅ HTML + CSS footer disalin",
 "✅ Semua seksyen + CSS + JS disalin"
 ],
-"kurier": [
-"Laju",
-"Pos",
-"Jejak",
-"Kadar",
-"Kenapa kami",
-"Di mana bungkusan saya?",
-"Masukkan nombor penjejakan untuk status masa nyata.",
-"Cuba contoh:",
-"LP2026MY88123",
-"LP2026MY44001",
-"No. penjejakan",
-"Kalkulator kadar",
-"Berat (kg):",
-"Zon penghantaran",
-"Dalam negeri",
-"Semenanjung",
-"Sabah/Sarawak",
-"Jenis",
-"Standard (3–5 hari)",
-"Ekspres (1–2 hari)",
-"Hari sama",
-"Kadar asas",
-"RM 6.00",
-"Caj berat",
-"RM 0.00",
-"Jenis penghantaran",
-"Jumlah",
-"Hantar sekarang →",
-"Kenapa LajuPos",
-"Jejak langsung",
-"Kemas kini setiap imbasan.",
-"2,000+ titik hantar",
-"Kedai serbaneka berdekatan.",
-"Insurans",
-"Hingga RM 500 setiap bungkusan.",
-"© 2026 LajuPos (rekaan) · Templat Kurier / Logistik",
-"🔍 UNTUK BELAJAR",
-"Apa yang digunakan dalam templat ini",
-"Fail:",
-"kurier.html",
-"· satu fail (HTML + CSS + JS) ·",
-"11 KB",
-"@keyframes · tiada library / CDN · jenama & data rekaan",
-"✨ Efek & animasi",
-"Van bergerak di jalan",
-"Header melengkung (clip-path)",
-"Garis masa jejak masuk satu-satu",
-"Titik semasa berdenyut",
-"Bar progres scaleX",
-"⚙️ Fungsi JavaScript",
-"Jejak bungkusan (regex nombor)",
-"Jana garis masa status",
-"Kalkulator kadar (berat × zon × jenis)",
-"📊 Prestasi",
-"Ringan",
-"transform/opacity sahaja, sesuai untuk telefon lama.",
-"🧱 Teknologi",
-"HTML5",
-"CSS3",
-"JavaScript (vanilla)",
-"🎨 Teknik CSS dikesan dalam kod",
-"@keyframes",
-"transition",
-"transform",
-"linear-gradient",
-"clip-path",
-":has()",
-"CSS Grid",
-"Flexbox",
-"clamp()",
-"cubic-bezier",
-"CSS variables",
-"prefers-reduced-motion",
-"@media (responsif)",
-"🧩 API / teknik JS dikesan",
-"requestAnimationFrame",
-"setTimeout",
-"Date",
-"Intl (toLocaleString)",
-"form submit",
-"innerHTML (template string)",
-"data-* (dataset)",
-"🔁 Kalau nak buat guna Tailwind atau Bootstrap",
-"Komponen",
-"Tailwind CSS (kelas)",
-"Bootstrap 5 (kelas)",
-"navbar",
-"flex items-center justify-between h-16",
-".navbar .navbar-expand-lg",
-"form",
-"border rounded-lg px-3 py-2 focus:ring",
-".form-control / .form-select",
-"list",
-"space-y-3 divide-y",
-".list-group",
-"progress",
-"h-2 rounded-full bg-gray-200 > div",
-".progress > .progress-bar",
-"badge",
-"rounded-full px-2 text-xs",
-".badge .rounded-pill",
-"card",
-"rounded-2xl bg-white shadow p-6",
-".card > .card-body",
-"Animasi @keyframes khas tiada dalam Bootstrap — tulis CSS sendiri. Dalam Tailwind, daftar di",
-"theme.extend.keyframes",
-"atau guna",
-"animate-[nama_1s_ease]",
-"🧩 Salin seksyen untuk guna dalam projek sendiri",
-"Tekan \"Mod salin\": setiap seksyen ditanda dan dapat butang",
-"📋 Salin HTML+CSS",
-": HTML seksyen itu bersama CSS yang",
-"hanya",
-"dipakai olehnya (termasuk @media & @keyframes berkaitan). Butang",
-"⚙️ JS",
-"pula menyalin JS yang berkaitan seksyen itu sahaja (dipilih automatik, dengan amaran jika ia perlukan elemen lain).",
-"🧩 Hidupkan mod salin",
-"Salin semua CSS",
-"Salin semua JS",
-"← Semua templat",
-"Katalog efek",
-"Pustaka animasi",
-"Lihat kod sumber ↗",
-"Nombor penjejakan",
-"cth: LP2026MY88123",
-"LajuPos — Kurier & Jejak Bungkusan (Templat)",
-"Tiba di hab destinasi",
-"Dihantar",
-"Diterima oleh: Puan A.",
-"Keluar untuk penghantaran",
-"Penghantar: Rizal",
-"Hab Pulau Pinang",
-"23 Dis, 11:05 PG",
-"Dalam perjalanan",
-"Ke hab destinasi",
-"23 Dis, 09:36 PG",
-"Diproses di hab",
-"Hab Utama Klang",
-"23 Dis, 08:08 PG",
-"Bungkusan diterima",
-"Pusat LajuPos Shah Alam",
-"23 Dis, 06:40 PG",
-"23 Dis, 05:11 PG",
-"23 Dis, 03:43 PG",
-"RM 8.00",
-"RM 14.00",
-"header",
-"main#jejak.w",
-"section#kadar.w",
-"section#ciri.w",
-"footer",
-"🧩 Mod salin · 5 seksyen",
-"Salin CSS",
-"Salin JS",
-"Salin semua",
-"✕ Keluar",
-"Salin JS yang berkaitan seksyen ini",
-"✅ CSS templat disalin",
-"✅ JS templat disalin",
-"✅ HTML + CSS header disalin",
-"✅ JS seksyen header disalin (10 baris)",
-"✅ HTML + CSS main#jejak.w disalin",
-"✅ JS seksyen main#jejak.w disalin (8 baris)",
-"✅ HTML + CSS section#kadar.w disalin",
-"✅ JS seksyen section#kadar.w disalin (4 baris)",
-"✅ HTML + CSS section#ciri.w disalin",
-"ℹ️ Seksyen ini tiada JS khusus (CSS sahaja)",
-"✅ HTML + CSS footer disalin",
-"✅ Semua seksyen + CSS + JS disalin"
-],
+"kurier": [],
 "kursus": [
 "Akademi",
 "Kod",
@@ -31967,260 +31638,7 @@
 "✅ HTML + CSS footer disalin",
 "✅ Semua seksyen + CSS + JS disalin"
 ],
-"masjid": [
-"Masjid Al-Hidayah",
-"Kuliah",
-"Makluman",
-"Tabung",
-"Kemudahan",
-"Infaq",
-"Pusat ibadah & komuniti",
-"Taman Contoh",
-"Solat berjemaah · Kuliah · Kelas al-Quran · Kebajikan",
-"Waktu solat hari ini",
-"Rabu, 23 Disember 2026",
-"🕐 Seterusnya:",
-"Zohor",
-"Zon",
-"JHR01 · Pulau Aur, Pemanggil",
-"JHR02 · JB, Kota Tinggi, Mersing, Kulai",
-"JHR03 · Kluang, Pontian",
-"JHR04 · Batu Pahat, Muar, Segamat, Tangkak",
-"KDH01 · Kota Setar, Kubang Pasu, Pokok Sena",
-"KDH02 · Kuala Muda, Yan, Pendang",
-"KDH03 · Padang Terap, Sik",
-"KDH04 · Baling",
-"KDH05 · Bandar Baharu, Kulim",
-"KDH06 · Langkawi",
-"KDH07 · Puncak Gunung Jerai",
-"KTN01 · Kota Bharu, Bachok, Machang, Pasir Mas, Tumpat, dll.",
-"KTN02 · Gua Musang, Jeli, Lojing",
-"MLK01 · Seluruh negeri",
-"NGS01 · Tampin, Jempol",
-"NGS02 · Jelebu, Kuala Pilah, Rembau",
-"NGS03 · Port Dickson, Seremban",
-"PHG01 · Pulau Tioman",
-"PHG02 · Kuantan, Pekan, Muadzam Shah",
-"PHG03 · Jerantut, Temerloh, Maran, Bera",
-"PHG04 · Bentong, Lipis, Raub",
-"PHG05 · Genting Sempah, Janda Baik, Bukit Tinggi",
-"PHG06 · Cameron Highlands, Genting, Bukit Fraser",
-"PHG07 · Rompin (zon khas)",
-"PRK01 · Tapah, Slim River, Tanjung Malim",
-"PRK02 · Ipoh, Kuala Kangsar, Batu Gajah, Kampar",
-"PRK03 · Lenggong, Pengkalan Hulu, Grik",
-"PRK04 · Temengor, Belum",
-"PRK05 · Teluk Intan, Lumut, Sitiawan, Seri Iskandar, dll.",
-"PRK06 · Taiping, Selama, Bagan Serai, Parit Buntar",
-"PRK07 · Bukit Larut",
-"PLS01 · Seluruh negeri",
-"PNG01 · Seluruh negeri",
-"SBH01 · Sandakan (Timur)",
-"SBH02 · Beluran, Telupid, Sandakan (Barat)",
-"SBH03 · Lahad Datu, Kunak, Semporna",
-"SBH04 · Tawau, Kalabakan",
-"SBH05 · Kudat, Kota Marudu, Pitas",
-"SBH06 · Gunung Kinabalu",
-"SBH07 · Kota Kinabalu, Ranau, Tuaran, Papar",
-"SBH08 · Keningau, Tambunan, Nabawan",
-"SBH09 · Beaufort, Sipitang, Tenom",
-"SWK01 · Limbang, Lawas",
-"SWK02 · Miri, Niah, Marudi",
-"SWK03 · Bintulu, Belaga, Tatau",
-"SWK04 · Sibu, Mukah, Kapit",
-"SWK05 · Sarikei, Matu, Bintangor",
-"SWK06 · Sri Aman, Betong, Saratok",
-"SWK07 · Samarahan, Serian, Simunjan",
-"SWK08 · Kuching, Bau, Lundu",
-"SWK09 · Kampung Patarikan (zon khas)",
-"SGR01 · Gombak, Petaling, Sepang, Hulu Langat, Shah Alam",
-"SGR02 · Kuala Selangor, Sabak Bernam",
-"SGR03 · Klang, Kuala Langat",
-"TRG01 · Kuala Terengganu, Marang, Kuala Nerus",
-"TRG02 · Besut, Setiu",
-"TRG03 · Hulu Terengganu",
-"TRG04 · Dungun, Kemaman",
-"WLY01 · Kuala Lumpur, Putrajaya",
-"WLY02 · Labuan",
-"⚠️ Tidak dapat memuat (luar talian / API). Waktu di bawah hanyalah contoh.",
-"Subuh",
-"Syuruk",
-"Asar",
-"Maghrib",
-"Isyak",
-"Waktu solat daripada JAKIM e-Solat (melalui api.waktusolat.app). Disimpan dalam pelayar untuk sebulan supaya tidak memanggil API berulang kali. Di cPanel, letak",
-"waktu-solat.php",
-"(dalam kit PHP) dalam folder sama sebagai sandaran.",
-"Jadual kuliah",
-"Selepas Maghrib, kecuali dinyatakan",
-"Isn",
-"MINGGUAN",
-"Tafsir al-Quran",
-"Ustaz Ahmad (rekaan)",
-"Rab",
-"HARI INI",
-"Fiqh ibadah",
-"Ustaz Hakim (rekaan)",
-"Kha",
-"Bacaan Yasin & tahlil",
-"Imam masjid",
-"Jum",
-"Tazkirah selepas Subuh",
-"Bergilir",
-"Sab",
-"Kelas tajwid dewasa",
-"Ustazah Siti (rekaan)",
-"Terkini dari AJK masjid",
-"Gotong-royong perdana",
-"Sabtu ini 8:00 pagi. Sarapan disediakan.",
-"Dikemas kini 2 hari lalu",
-"Pendaftaran kelas al-Quran dewasa",
-"Kelas setiap Selasa & Khamis. Yuran percuma.",
-"Dikemas kini 5 hari lalu",
-"Kutipan zakat fitrah",
-"Kaunter dibuka mulai 1 Ramadan di serambi masjid.",
-"Makluman tetap",
-"\"Sesungguhnya yang memakmurkan masjid-masjid Allah hanyalah orang yang beriman kepada Allah dan hari akhirat…\" (at-Taubah 9:18)",
-"Tabung pembesaran surau wanita",
-"Sasaran RM 150,000 untuk ruang solat wanita & tempat wuduk baharu.",
-"RM 0",
-"terkumpul ·",
-"Bank Contoh · 1234-5678-90 · Masjid Al-Hidayah (rekaan). Kod QR di sebelah hanyalah ilustrasi.",
-"Untuk jemaah dan komuniti",
-"Parkir 120 kereta",
-"Laluan OKU & lif",
-"Bilik ibu & anak",
-"Perpustakaan mini",
-"Dapur kebajikan",
-"Ruang musafir",
-"Urusan jenazah",
-"Kelas tadika",
-"© 2026 Masjid Al-Hidayah (rekaan) · Templat Masjid / Surau / Komuniti",
-"🔍 UNTUK BELAJAR",
-"Apa yang digunakan dalam templat ini",
-"Fail:",
-"masjid.html",
-"· satu fail (HTML + CSS + JS) ·",
-"19 KB",
-"@keyframes · tiada library / CDN · jenama & data rekaan",
-"✨ Efek & animasi",
-"Kubah SVG dilukis (stroke-dashoffset)",
-"Corak Islamik (SVG)",
-"Waktu solat seterusnya diserlah",
-"Bar tabung tumbuh",
-"⚙️ Fungsi JavaScript",
-"Waktu solat JAKIM sebenar ikut zon (fetch api.waktusolat.app → proksi php-kit/waktu-solat jika disekat → contoh statik jika luar talian)",
-"Pilih zon (59 zon, disimpan localStorage) + cache sebulan",
-"Waktu solat seterusnya + kiraan detik (Asia/Kuala_Lumpur)",
-"Jadual kuliah (hari ini diserlah)",
-"Tabung count-up",
-"QR ilustrasi dijana",
-"📊 Prestasi",
-"Ringan",
-"transform/opacity sahaja, sesuai untuk telefon lama.",
-"🧱 Teknologi",
-"HTML5",
-"CSS3",
-"JavaScript (vanilla)",
-"🎨 Teknik CSS dikesan dalam kod",
-"@keyframes",
-"transition",
-"transform",
-"linear-gradient",
-"CSS Grid",
-"Flexbox",
-"clamp()",
-"cubic-bezier",
-"CSS variables",
-"prefers-reduced-motion",
-"@media (responsif)",
-"SVG",
-"🧩 API / teknik JS dikesan",
-"IntersectionObserver",
-"requestAnimationFrame",
-"setInterval",
-"localStorage",
-"Date",
-"Intl (toLocaleString)",
-"innerHTML (template string)",
-"classList.toggle",
-"🔁 Kalau nak buat guna Tailwind atau Bootstrap",
-"Komponen",
-"Tailwind CSS (kelas)",
-"Bootstrap 5 (kelas)",
-"navbar",
-"flex items-center justify-between h-16",
-".navbar .navbar-expand-lg",
-"grid",
-"grid grid-cols-1 md:grid-cols-3 gap-4",
-".row > .col-md-4",
-"card",
-"rounded-2xl bg-white shadow p-6",
-".card > .card-body",
-"list",
-"space-y-3 divide-y",
-".list-group",
-"progress",
-"h-2 rounded-full bg-gray-200 > div",
-".progress > .progress-bar",
-"Animasi @keyframes khas tiada dalam Bootstrap — tulis CSS sendiri. Dalam Tailwind, daftar di",
-"theme.extend.keyframes",
-"atau guna",
-"animate-[nama_1s_ease]",
-"🧩 Salin seksyen untuk guna dalam projek sendiri",
-"Tekan \"Mod salin\": setiap seksyen ditanda dan dapat butang",
-"📋 Salin HTML+CSS",
-": HTML seksyen itu bersama CSS yang",
-"hanya",
-"dipakai olehnya (termasuk @media & @keyframes berkaitan). Butang",
-"⚙️ JS",
-"pula menyalin JS yang berkaitan seksyen itu sahaja (dipilih automatik, dengan amaran jika ia perlukan elemen lain).",
-"🧩 Hidupkan mod salin",
-"Salin semua CSS",
-"Salin semua JS",
-"← Semua templat",
-"Katalog efek",
-"Pustaka animasi",
-"Lihat kod sumber ↗",
-"Pilih zon waktu solat",
-"Kod QR contoh (bukan sebenar)",
-"Masjid Al-Hidayah — Laman Komuniti (Templat)",
-"Memuat waktu JHR01…",
-"Memuat waktu JHR02…",
-"Memuat waktu JHR03…",
-"Memuat waktu JHR04…",
-"Memuat waktu KDH01…",
-"Memuat waktu KDH02…",
-"nav",
-"header.hero",
-"div.w",
-"section#kuliah",
-"div.pat",
-"section#tabung",
-"section#kemudahan",
-"footer",
-"🧩 Mod salin · 8 seksyen",
-"Salin CSS",
-"Salin JS",
-"Salin semua",
-"✕ Keluar",
-"Salin JS yang berkaitan seksyen ini",
-"✅ CSS templat disalin",
-"✅ JS templat disalin",
-"✅ HTML + CSS nav disalin",
-"ℹ️ Seksyen ini tiada JS khusus (CSS sahaja)",
-"✅ HTML + CSS header.hero disalin",
-"✅ HTML + CSS div.w disalin",
-"✅ JS seksyen div.w disalin (29 baris)",
-"✅ HTML + CSS section#kuliah disalin",
-"✅ JS seksyen section#kuliah disalin (26 baris)",
-"✅ HTML + CSS div.pat disalin",
-"✅ HTML + CSS section#tabung disalin",
-"✅ JS seksyen section#tabung disalin (2 baris)",
-"✅ HTML + CSS section#kemudahan disalin",
-"✅ HTML + CSS footer disalin",
-"✅ Semua seksyen + CSS + JS disalin"
-],
+"masjid": [],
 "penuh-acara": [
 "Mod Demo Hidup",
 "· Pilih kerusi sebenar → jana E-Tiket QR → imbas Check-In dalam Portal Penganjur!",
@@ -49106,178 +48524,7 @@
 "✅ Semua seksyen + CSS + JS disalin",
 "Jualan minggu ini RM 48,200 (+12%). Produk paling laku: Kotak 3 lapis (412 unit). Jualan tertinggi pada Sabtu."
 ],
-"salon": [
-"SERI AYU",
-"Servis",
-"Galeri",
-"Tempahan",
-"Tempah",
-"SALON · SPA · MUSLIMAH FRIENDLY",
-"Rehat sejenak,",
-"serikan",
-"diri.",
-"Rawatan rambut, wajah dan spa dalam suasana tenang dan privasi penuh. Juruterapi wanita sahaja.",
-"Tempah slot",
-"Lihat harga",
-"SERVIS & HARGA",
-"Menu rawatan",
-"Potong & gaya rambut",
-"Termasuk cuci & blow",
-"RM 45",
-"Warna rambut penuh",
-"Pewarna bebas ammonia",
-"RM 180",
-"Rawatan keratin",
-"Licin sehingga 3 bulan",
-"RM 260",
-"Facial deep cleansing",
-"60 minit",
-"RM 120",
-"Urutan badan tradisional",
-"90 minit, minyak herba",
-"RM 150",
-"Manicure & pedicure",
-"Inai halal tersedia",
-"RM 75",
-"GALERI",
-"Hasil kerja kami",
-"TEMPAHAN",
-"Pilih juruterapi",
-"Kak Ros",
-"Rambut",
-"Yuna",
-"Wajah",
-"Mira",
-"Spa",
-"Kad juruterapi bertukar warna dengan CSS",
-":has(input:checked)",
-", tanpa JavaScript.",
-"Potong & gaya — RM 45",
-"Warna rambut — RM 180",
-"Facial — RM 120",
-"Urutan — RM 150",
-"Mani-pedi — RM 75",
-"Tambah rawatan kepala (+RM 30)",
-"Jumlah anggaran",
-"Sahkan tempahan",
-"\"Tempat paling tenang di bandar. Rambut saya tak pernah selembut ini.\"",
-"— Aishah, pelanggan setia",
-"\"Juruterapi sangat teliti. Facial terbaik yang pernah saya cuba.\"",
-"— Michelle",
-"\"Privasi penuh, sangat sesuai untuk muslimah. Pasti datang lagi!\"",
-"— Nurul",
-"© 2026 Seri Ayu Salon (jenama rekaan) · Templat Salon & Spa",
-"🔍 UNTUK BELAJAR",
-"Apa yang digunakan dalam templat ini",
-"Fail:",
-"salon.html",
-"· satu fail (HTML + CSS + JS) ·",
-"11 KB",
-"@keyframes · tiada library / CDN · jenama & data rekaan",
-"✨ Efek & animasi",
-"Hero lengkung + kilauan",
-"Bintang berkelip",
-"Galeri masonry + kapsyen hover",
-"Karusel testimoni auto",
-"⚙️ Fungsi JavaScript",
-"Pilih stylist (:has + radio, tanpa JS)",
-"Kira jumlah servis",
-"Karusel testimoni + dot",
-"📊 Prestasi",
-"Ringan",
-"transform/opacity sahaja, sesuai untuk telefon lama.",
-"🧱 Teknologi",
-"HTML5",
-"CSS3",
-"JavaScript (vanilla)",
-"🎨 Teknik CSS dikesan dalam kod",
-"@keyframes",
-"transition",
-"transform",
-"linear-gradient",
-":has()",
-"CSS Grid",
-"Flexbox",
-"clamp()",
-"aspect-ratio",
-"CSS variables",
-"prefers-reduced-motion",
-"@media (responsif)",
-"🧩 API / teknik JS dikesan",
-"setTimeout",
-"form submit",
-"classList.toggle",
-"🔁 Kalau nak buat guna Tailwind atau Bootstrap",
-"Komponen",
-"Tailwind CSS (kelas)",
-"Bootstrap 5 (kelas)",
-"navbar",
-"flex items-center justify-between h-16",
-".navbar .navbar-expand-lg",
-"grid",
-"grid grid-cols-1 md:grid-cols-3 gap-4",
-".row > .col-md-4",
-"card",
-"rounded-2xl bg-white shadow p-6",
-".card > .card-body",
-"form",
-"border rounded-lg px-3 py-2 focus:ring",
-".form-control / .form-select",
-"carousel",
-"flex overflow-x-auto snap-x snap-mandatory",
-".carousel .slide",
-"Animasi @keyframes khas tiada dalam Bootstrap — tulis CSS sendiri. Dalam Tailwind, daftar di",
-"theme.extend.keyframes",
-"atau guna",
-"animate-[nama_1s_ease]",
-"🧩 Salin seksyen untuk guna dalam projek sendiri",
-"Tekan \"Mod salin\": setiap seksyen ditanda dan dapat butang",
-"📋 Salin HTML+CSS",
-": HTML seksyen itu bersama CSS yang",
-"hanya",
-"dipakai olehnya (termasuk @media & @keyframes berkaitan). Butang",
-"⚙️ JS",
-"pula menyalin JS yang berkaitan seksyen itu sahaja (dipilih automatik, dengan amaran jika ia perlukan elemen lain).",
-"🧩 Hidupkan mod salin",
-"Salin semua CSS",
-"Salin semua JS",
-"← Semua templat",
-"Katalog efek",
-"Pustaka animasi",
-"Lihat kod sumber ↗",
-"Tarikh",
-"Telefon",
-"No. telefon",
-"Seri Ayu Salon — Kecantikan & Spa (Templat)",
-"RM 105",
-"nav",
-"header.hero",
-"section#servis.w",
-"section#galeri.w",
-"section#tempah.w",
-"section.w",
-"footer",
-"🧩 Mod salin · 7 seksyen",
-"Salin CSS",
-"Salin JS",
-"Salin semua",
-"✕ Keluar",
-"Salin JS yang berkaitan seksyen ini",
-"✅ CSS templat disalin",
-"✅ JS templat disalin",
-"✅ Tempahan bersama Mira diterima (RM 105). Kami akan sahkan melalui WhatsApp.",
-"✅ HTML + CSS nav disalin",
-"ℹ️ Seksyen ini tiada JS khusus (CSS sahaja)",
-"✅ HTML + CSS header.hero disalin",
-"✅ HTML + CSS section#servis.w disalin",
-"✅ HTML + CSS section#galeri.w disalin",
-"✅ HTML + CSS section#tempah.w disalin",
-"✅ JS seksyen section#tempah.w disalin (2 baris)",
-"✅ HTML + CSS section.w disalin",
-"✅ JS seksyen section.w disalin (3 baris)",
-"✅ HTML + CSS footer disalin",
-"✅ Semua seksyen + CSS + JS disalin"
-],
+"salon": [],
 "shop-farmasi": [
 "💊 Farmasi Sejahtera",
 "🛒 Troli (",
@@ -51419,149 +50666,7 @@
 "Bilik tidak tersedia pada tarikh itu",
 "RM3,799"
 ],
-"sis-hr": [
-"PekerjaKu",
-"Staf",
-"HR / Admin",
-"🕒 Kehadiran",
-"🌴 Cuti",
-"🧾 Slip gaji",
-"Rabu, 23 Disember 2026",
-"Selamat datang, Aina",
-"Belum daftar masuk hari ini",
-"Daftar masuk",
-"Hari hadir",
-"Lewat",
-"Baki cuti tahunan",
-"Kadar kehadiran",
-"Disember 2026",
-"Ahd",
-"Isn",
-"Sel",
-"Rab",
-"Kha",
-"Jum",
-"Sab",
-"🟩 Tepat 🟨 Lewat (selepas 9:00) 🟪 Cuti",
-"Rekod terkini",
-"Tarikh",
-"Masuk",
-"Keluar",
-"Status",
-"Tepat",
-"🗄️ Skema SQL",
-"Skema SQL — sis-hr.sql",
-"Salin",
-"Muat turun .sql",
-"🔍 UNTUK BELAJAR",
-"Apa yang digunakan dalam templat ini",
-"Fail:",
-"sis-hr.html",
-"· satu fail (HTML + CSS + JS) ·",
-"21 KB",
-"@keyframes · tiada library / CDN · jenama & data rekaan",
-"✨ Efek & animasi",
-"Jam hidup",
-"Hover butang",
-"⚙️ Fungsi JavaScript",
-"Daftar masuk/keluar",
-"Kalendar bulanan",
-"Mohon cuti + baki",
-"Peranan Staf / Admin",
-"Slip gaji cetak",
-"📊 Prestasi",
-"Ringan",
-"transform/opacity sahaja, sesuai untuk telefon lama.",
-"🧱 Teknologi",
-"HTML5",
-"CSS3",
-"JavaScript (vanilla)",
-"🎨 Teknik CSS dikesan dalam kod",
-"transition",
-"transform",
-"linear-gradient",
-"position: sticky",
-"CSS Grid",
-"Flexbox",
-"aspect-ratio",
-"CSS variables",
-"@media print",
-"@media (responsif)",
-"🧩 API / teknik JS dikesan",
-"setInterval",
-"setTimeout",
-"localStorage",
-"Clipboard API",
-"Date",
-"Intl (toLocaleString)",
-"innerHTML (template string)",
-"classList.toggle",
-"data-* (dataset)",
-"🔁 Kalau nak buat guna Tailwind atau Bootstrap",
-"Komponen",
-"Tailwind CSS (kelas)",
-"Bootstrap 5 (kelas)",
-"tabs",
-"flex gap-2 + state JS sendiri",
-".nav.nav-tabs + data-bs-toggle=\"tab\"",
-"form",
-"border rounded-lg px-3 py-2 focus:ring",
-".form-control / .form-select",
-"table",
-"w-full text-left divide-y",
-".table .table-hover",
-"Animasi @keyframes khas tiada dalam Bootstrap — tulis CSS sendiri. Dalam Tailwind, daftar di",
-"theme.extend.keyframes",
-"atau guna",
-"animate-[nama_1s_ease]",
-"🧩 Salin seksyen untuk guna dalam projek sendiri",
-"Tekan \"Mod salin\": setiap seksyen ditanda dan dapat butang",
-"📋 Salin HTML+CSS",
-": HTML seksyen itu bersama CSS yang",
-"hanya",
-"dipakai olehnya (termasuk @media & @keyframes berkaitan). Butang",
-"⚙️ JS",
-"pula menyalin JS yang berkaitan seksyen itu sahaja (dipilih automatik, dengan amaran jika ia perlukan elemen lain).",
-"🧩 Hidupkan mod salin",
-"Salin semua CSS",
-"Salin semua JS",
-"← Semua templat",
-"Katalog efek",
-"Pustaka animasi",
-"Lihat kod sumber ↗",
-"PekerjaKu — Sistem HR: Kehadiran, Cuti & Slip Gaji (Templat Sistem)",
-"✅ Kelulusan cuti",
-"📊 Laporan kehadiran",
-"Menunggu kelulusan",
-"Jenis",
-"Sebab",
-"Aina Sofea",
-"Tahunan",
-"3 hari",
-"Cuti hujung tahun",
-"Lulus",
-"Tolak",
-"Telah diputuskan",
-"Diluluskan",
-"Kamal Hassan",
-"Sakit",
-"-- HR: skema MySQL / MariaDB (utf8mb4) CREATE TABLE jabatan (id INT AUTO_INCREMENT PRIMARY KEY, nama VARCHAR(80) NOT NULL); CREATE TABLE pekerja ( id INT AUTO_INCREMENT PRIMARY KEY, no_pekerja VARCHAR(20) NOT NULL UNIQUE, nama VARCHAR(100) NOT NULL, jawatan VARCHAR(80), jabatan_id INT, tarikh_mula DATE, gaji_asas DECIMAL(10,2) DEFAULT 0, FOREIGN KEY (jabatan_id) REFERENCES jabatan(id) ); CREATE TABLE kehadiran ( id BIGINT AUTO_INCREMENT PRIMARY KEY, pekerja_id INT NOT NULL, tarikh DATE NOT NULL, masuk TIME NULL, keluar TIME NULL, UNIQUE KEY (pekerja_id, tarikh), FOREIGN KEY (pekerja_id) REFERENCES pekerja(id) ); CREATE TABLE cuti ( id INT AUTO_INCREMENT PRIMARY KEY, pekerja_id INT NOT NULL, jenis ENUM('tahunan','sakit','kecemasan','tanpa_gaji') NOT NULL, mula DATE NOT NULL, tamat DATE NOT NULL, status ENUM('menunggu','lulus','tolak') NOT NULL DEFAULT 'menunggu', FOREIGN KEY (pekerja_id) REFERENCES pekerja(id) ); INSERT INTO jabatan (nama) VALUES ('Operasi'),('Kewangan'),('Pemasaran'); -- Baki cuti tahunan (cuti diluluskan tahun ini) -- SELECT p.nama, 14 - COALESCE(SUM(DATEDIFF(c.tamat,c.mula)+1),0) baki FROM pekerja p -- LEFT JOIN cuti c ON c.pekerja_id=p.id AND c.jenis='tahunan' AND c.status='lulus' AND YEAR(c.mula)=YEAR(CURDATE()) GROUP BY p.id;",
-"header",
-"div.w",
-"🧩 Mod salin · 2 seksyen",
-"Salin CSS",
-"Salin JS",
-"Salin semua",
-"✕ Keluar",
-"Salin JS yang berkaitan seksyen ini",
-"✅ CSS templat disalin",
-"✅ JS templat disalin",
-"✅ HTML + CSS header disalin",
-"✅ JS seksyen header disalin (57 baris)",
-"✅ HTML + CSS div.w disalin",
-"✅ JS seksyen div.w disalin (57 baris)",
-"✅ Semua seksyen + CSS + JS disalin"
-],
+"sis-hr": [],
 "sis-inventori": [
 "StokKu",
 "📋 Senarai stok",
@@ -60305,6 +59410,744 @@
 "\\nAnggaran: ",
 "\\nEstimate: "
 ]
+],
+"masjid": [
+[
+"['Isn','Tafsir al-Quran','Ustaz Ahmad (rekaan)']",
+"['Mon','Quran commentary','Ustaz Ahmad (fictional)']"
+],
+[
+"['Rab','Fiqh ibadah','Ustaz Hakim (rekaan)']",
+"['Wed','Fiqh of worship','Ustaz Hakim (fictional)']"
+],
+[
+"['Kha','Bacaan Yasin & tahlil','Imam masjid']",
+"['Thu','Yasin and tahlil recital','Mosque imam']"
+],
+[
+"['Jum','Tazkirah selepas Subuh','Bergilir']",
+"['Fri','Reminder after Subuh','By rotation']"
+],
+[
+"['Sab','Kelas tajwid dewasa','Ustazah Siti (rekaan)']",
+"['Sat','Adult tajwid class','Ustazah Siti (fictional)']"
+],
+[
+"['Ahd','Isn','Sel','Rab','Kha','Jum','Sab']",
+"['Sun','Mon','Tue','Wed','Thu','Fri','Sat']"
+],
+[
+"· Hari ini</em>",
+"· Today</em>"
+],
+[
+"ms-MY",
+"en-MY"
+],
+[
+"'Memuat waktu '",
+"'Loading times for '"
+],
+[
+"papar(null,'Memuat…')",
+"papar(null,'Loading…')"
+],
+[
+"'JAKIM e-Solat, zon '",
+"'JAKIM e-Solat, zone '"
+],
+[
+"Tidak dapat memuat (luar talian). Waktu di atas hanyalah contoh.",
+"Could not load (offline). The times above are samples only."
+],
+[
+"'Bank Contoh 1234",
+"'Sample Bank 1234"
+],
+[
+"textContent='Salin butiran bank'",
+"textContent='Copy bank details'"
+],
+[
+"'Parkir 120 kereta'",
+"'Parking for 120 cars'"
+],
+[
+"'Laluan OKU dan lif'",
+"'Accessible path and lift'"
+],
+[
+"'Bilik ibu dan anak'",
+"'Mother and child room'"
+],
+[
+"'Perpustakaan mini'",
+"'Mini library'"
+],
+[
+"'Dapur kebajikan'",
+"'Charity kitchen'"
+],
+[
+"'Ruang musafir'",
+"'Travellers’ rest room'"
+],
+[
+"'Urusan jenazah'",
+"'Funeral services'"
+],
+[
+"'Kelas tadika'",
+"'Preschool class'"
+],
+[
+"'Tidak dapat salin'",
+"'Could not copy'"
+],
+[
+"'Disalin ✓'",
+"'Copied ✓'"
+]
+],
+"kurier": [
+[
+"'Bungkusan diterima','Pusat LajuPos Shah Alam','DITERIMA'",
+"'Parcel received','LajuPos Centre Shah Alam','RECEIVED'"
+],
+[
+"'Diproses di hab','Hab Utama Klang','DIPROSES'",
+"'Processed at hub','Klang Main Hub','SORTED'"
+],
+[
+"'Dalam perjalanan','Ke hab destinasi','TRANSIT','LEBUH RAYA'",
+"'On the road','To the destination hub','TRANSIT','HIGHWAY'"
+],
+[
+"'Tiba di hab destinasi','Hab Pulau Pinang','TIBA','P. PINANG'",
+"'At destination hub','Penang Hub','ARRIVED','PENANG'"
+],
+[
+"'Keluar untuk penghantaran','Penghantar: Rizal','KELUAR'",
+"'Out for delivery','Courier: Rizal','OUT'"
+],
+[
+"'Dihantar','Diterima oleh: Puan A.','SELESAI','TERIMA KASIH'",
+"'Delivered','Received by: Mrs A.','DONE','THANK YOU'"
+],
+[
+"Kod bar ${t}",
+"Barcode ${t}"
+],
+[
+"Format nombor: LP, 4 digit, MY, 5 digit. Contoh LP2026MY88123.",
+"Number format: LP, 4 digits, MY, 5 digits. Example LP2026MY88123."
+],
+[
+"ms-MY",
+"en-MY"
+],
+[
+"Kepada<b>Nama penerima</b>Alamat contoh, 00000 Bandar Contoh",
+"To<b>Recipient name</b>Sample address, 00000 Sample Town"
+]
+],
+"salon": [
+[
+"'Potong & gaya rambut','Termasuk cuci dan blow'",
+"'Haircut & styling','Wash and blow-dry included'"
+],
+[
+"'Warna rambut penuh','Pewarna bebas ammonia'",
+"'Full hair colour','Ammonia-free colour'"
+],
+[
+"'Rawatan keratin','Licin sehingga 3 bulan'",
+"'Keratin treatment','Smooth for up to 3 months'"
+],
+[
+"'60 minit'",
+"'60 minutes'"
+],
+[
+"'Urutan badan tradisional','90 minit, minyak herba'",
+"'Traditional body massage','90 minutes, herbal oil'"
+],
+[
+"'Inai halal tersedia'",
+"'Halal henna available'"
+],
+[
+"'Hitam asal'",
+"'Natural black'"
+],
+[
+"'Coklat madu'",
+"'Honey brown'"
+],
+[
+"'Tembaga'",
+"'Copper'"
+],
+[
+"'Kelabu abu'",
+"'Ash grey'"
+],
+[
+"'Ros emas'",
+"'Rose gold'"
+],
+[
+"`Perlu <b>",
+"`Needs <b>"
+],
+[
+"Cuba tukar gaya, warna atau panjang.",
+"Try another style, colour or length."
+],
+[
+"Pilih servis dari menu rawatan dahulu.",
+"Choose from the treatment menu first."
+],
+[
+"L.length+' servis'",
+"L.length+(L.length>1?' services':' service')"
+],
+[
+"['Warna balayage'",
+"['Balayage colour'"
+],
+[
+"['Inai & kuku'",
+"['Henna & nails'"
+],
+[
+"['Pengantin'",
+"['Bridal'"
+],
+[
+"['Produk'",
+"['Products'"
+],
+[
+"'Kak Ros','Rambut'",
+"'Kak Ros','Hair'"
+],
+[
+"'Yuna','Wajah'",
+"'Yuna','Face'"
+],
+[
+"['Ahd','Isn','Sel','Rab','Kha','Jum','Sab']",
+"['Sun','Mon','Tue','Wed','Thu','Fri','Sat']"
+],
+[
+"ms-MY",
+"en-MY"
+],
+[
+"'Pilih sekurang-kurangnya satu servis.':'Pilih masa dahulu.'",
+"'Choose at least one service.':'Pick a time first.'"
+],
+[
+"', rawatan kepala'",
+"', scalp treatment'"
+],
+[
+"Slot ${j}, ${d}, ${ms} sedia dihantar.",
+"Your slot with ${j}, ${d}, ${ms}, is ready to send."
+],
+[
+"`Salam Seri Ayu, saya mahu tempah:\\n${L}\\nJuruterapi: ${j}\\nMasa: ${d}, ${ms}\\nTelefon: ${$('tl').value}\\nAnggaran:",
+"`Hello Seri Ayu, I would like to book:\\n${L}\\nTherapist: ${j}\\nTime: ${d}, ${ms}\\nPhone: ${$('tl').value}\\nEstimate:"
+],
+[
+"Hantar melalui WhatsApp</a>",
+"Send on WhatsApp</a>"
+]
+],
+"sis-hr": [
+[
+"'pekerjaku-demo-v2'",
+"'pekerjaku-demo-v2-en'"
+],
+[
+"t:'Tahunan'",
+"t:'Annual'"
+],
+[
+"t:'Sakit'",
+"t:'Sick'"
+],
+[
+"{Tahunan:14,Sakit:14}",
+"{Annual:14,Sick:14}"
+],
+[
+"KUOTA.Tahunan-used('Tahunan'",
+"KUOTA.Annual-used('Annual'"
+],
+[
+"pip('Tahunan','')}${pip('Sakit','s')",
+"pip('Annual','')}${pip('Sick','s')"
+],
+[
+"<option>Tahunan</option><option>Sakit</option>",
+"<option>Annual</option><option>Sick</option>"
+],
+[
+"'Menunggu'",
+"'Pending'"
+],
+[
+"'Diluluskan'",
+"'Approved'"
+],
+[
+"'Ditolak'",
+"'Rejected'"
+],
+[
+"'Urusan keluarga'",
+"'Family matters'"
+],
+[
+"'Pindah rumah'",
+"'Moving house'"
+],
+[
+"'Demam'",
+"'Fever'"
+],
+[
+"'Balik kampung'",
+"'Trip home'"
+],
+[
+"ms-MY",
+"en-MY"
+],
+[
+"[['hadir','Hadir'],['cuti','Cuti'],['slip','Slip gaji']]",
+"[['hadir','Attendance'],['cuti','Leave'],['slip','Payslip']]"
+],
+[
+"[['lulus','Kelulusan'],['laporan','Laporan']]",
+"[['lulus','Approvals'],['laporan','Report']]"
+],
+[
+"Jam kerja hari ini",
+"Working hours today"
+],
+[
+"`Masuk ${a.i}, sudah ${Math.floor(lm/60)} jam ${lm%60} minit`",
+"`In at ${a.i}, ${Math.floor(lm/60)} h ${lm%60} min so far`"
+],
+[
+"Selamat ${now.getHours()<12?'pagi':now.getHours()<14?'tengah hari':now.getHours()<19?'petang':'malam'}",
+"Good ${now.getHours()<12?'morning':now.getHours()<19?'afternoon':'evening'}"
+],
+[
+"`Masuk ${a.i}, keluar ${a.o}`:'Masuk '+a.i",
+"`In ${a.i}, out ${a.o}`:'In at '+a.i"
+],
+[
+"'. Belum daftar masuk.'",
+"'. Not clocked in yet.'"
+],
+[
+"Selesai untuk hari ini. Jumpa esok!",
+"Done for today. See you tomorrow!"
+],
+[
+"Luncur untuk daftar ${a?'keluar':'masuk'}",
+"Slide to clock ${a?'out':'in'}"
+],
+[
+"aria-label=\"Daftar ${a?'keluar':'masuk'}\"",
+"aria-label=\"Clock ${a?'out':'in'}\""
+],
+[
+"</b>hari hadir<",
+"</b>days present<"
+],
+[
+"</b>kali lewat<",
+"</b>times late<"
+],
+[
+"</b>hari cuti tahunan<",
+"</b>annual leave days<"
+],
+[
+"</b>kehadiran<",
+"</b>attendance<"
+],
+[
+"['9 pg',540],['1 ptg',780],['5 ptg',1020]",
+"['9 am',540],['1 pm',780],['5 pm',1020]"
+],
+[
+"Ketik satu hari untuk lihat jamnya.",
+"Tap a day to see its hours."
+],
+[
+"</i>Tepat</span><span><i style=\"--c:var(--koral)\"></i>Lewat (selepas 9:00)</span><span><i style=\"--c:var(--langit)\"></i>Cuti<",
+"</i>On time</span><span><i style=\"--c:var(--koral)\"></i>Late (after 9:00)</span><span><i style=\"--c:var(--langit)\"></i>Leave<"
+],
+[
+"</b> hari baki",
+"</b> days left"
+],
+[
+"Rancang cuti",
+"Plan your leave"
+],
+[
+"Titik kuning menunggu kelulusan.",
+"Yellow dots are waiting for approval."
+],
+[
+"<h2>Mohon cuti</h2>",
+"<h2>Request leave</h2>"
+],
+[
+"<label>Jenis<",
+"<label>Type<"
+],
+[
+"<label>Bilangan<span class=\"hari\" id=\"ld\">1 hari<",
+"<label>Length<span class=\"hari\" id=\"ld\">1 day<"
+],
+[
+"<label>Dari<",
+"<label>From<"
+],
+[
+"<label>Hingga<",
+"<label>To<"
+],
+[
+">Sebab<",
+">Reason<"
+],
+[
+"Nyatakan sebab",
+"Give a reason"
+],
+[
+"Hantar permohonan",
+"Send request"
+],
+[
+"Permohonan saya",
+"My requests"
+],
+[
+"<b>${l.t}, ${days(l)} hari</b><small>${tk(l.a)} hingga ${tk(l.b)}",
+"<b>${l.t}, ${days(l)} days</b><small>${tk(l.a)} to ${tk(l.b)}"
+],
+[
+"Tiada permohonan.",
+"No requests."
+],
+[
+"\">Slip gaji</h1>",
+"\">Payslip</h1>"
+],
+[
+"Cetak / PDF",
+"Print / PDF"
+],
+[
+"Syarikat Contoh Sdn Bhd",
+"Sample Company Sdn Bhd"
+],
+[
+"EMP-0042, Eksekutif",
+"EMP-0042, Executive"
+],
+[
+"Gaji bersih<b>",
+"Net pay<b>"
+],
+[
+"Pecahan gaji",
+"Pay breakdown"
+],
+[
+"</i>Bersih<",
+"</i>Net<"
+],
+[
+"</i>KWSP<",
+"</i>EPF<"
+],
+[
+"</i>PERKESO, EIS<",
+"</i>SOCSO, EIS<"
+],
+[
+"</i>Cukai<",
+"</i>Tax<"
+],
+[
+"<h3>Pendapatan</h3>",
+"<h3>Earnings</h3>"
+],
+[
+"'Gaji pokok'",
+"'Basic salary'"
+],
+[
+"'Elaun pengangkutan'",
+"'Transport allowance'"
+],
+[
+"<h3>Potongan</h3>",
+"<h3>Deductions</h3>"
+],
+[
+"'KWSP (11%)'",
+"'EPF (11%)'"
+],
+[
+"'PERKESO'",
+"'SOCSO'"
+],
+[
+"'Cukai (PCB)'",
+"'Tax (PCB)'"
+],
+[
+"`Kelewatan (${lw} kali)`",
+"`Lateness (${lw} times)`"
+],
+[
+"Data rekaan untuk demo. Kadar sebenar mengikut peraturan semasa.",
+"Fictional data for the demo. Actual rates follow current rules."
+],
+[
+"p.length+' permohonan menunggu':'Semua sudah diputuskan'",
+"p.length+(p.length>1?' requests waiting':' request waiting'):'All decided'"
+],
+[
+"data-l=\"Lulus\" data-t=\"Tolak\"",
+"data-l=\"Approve\" data-t=\"Reject\""
+],
+[
+"${l.t}, ${days(l)} hari</p>",
+"${l.t}, ${days(l)} days</p>"
+],
+[
+"<p class=\"pd\">${tk(l.a)} hingga ",
+"<p class=\"pd\">${tk(l.a)} to "
+],
+[
+"data-p=\"0\">Tolak<",
+"data-p=\"0\">Reject<"
+],
+[
+"data-p=\"1\">Lulus<",
+"data-p=\"1\">Approve<"
+],
+[
+"Leret kad ke kanan untuk lulus, ke kiri untuk tolak.",
+"Swipe the card right to approve, left to reject."
+],
+[
+"Tiada yang tertangguh.",
+"Nothing is waiting."
+],
+[
+"Telah diputuskan",
+"Decided"
+],
+[
+"${tk(l.a)}, ${days(l)} hari</small>",
+"${tk(l.a)}, ${days(l)} days</small>"
+],
+[
+"Kehadiran bulan ini",
+"Attendance this month"
+],
+[
+"${s[1]} hari hadir, ${s[2]} lewat",
+"${s[1]} days present, ${s[2]} late"
+],
+[
+"</i>Tepat</span><span><i style=\"--c:var(--koral)\"></i>Lewat</span>",
+"</i>On time</span><span><i style=\"--c:var(--koral)\"></i>Late</span>"
+],
+[
+"</i>Tidak hadir<",
+"</i>Absent<"
+],
+[
+"toast('Daftar masuk '",
+"toast('Clocked in '"
+],
+[
+"toast('Daftar keluar '",
+"toast('Clocked out '"
+],
+[
+"'Cuti diluluskan':'Cuti ditolak'",
+"'Leave approved':'Leave rejected'"
+],
+[
+"`masuk ${r.i}, ${r.o?'keluar '+r.o:'masih bekerja'}`",
+"`in ${r.i}, ${r.o?'out '+r.o:'still working'}`"
+],
+[
+"?'cuti':'tiada rekod'",
+"?'on leave':'no record'"
+],
+[
+"days({a,b})+' hari':'Semak tarikh'",
+"days({a,b})+(days({a,b})>1?' days':' day'):'Check dates'"
+],
+[
+"Tarikh hingga mesti selepas tarikh dari",
+"The end date must be after the start date"
+],
+[
+"'Permohonan dihantar'",
+"'Request sent'"
+]
+],
+"gym": [
+[
+"kata='ANGKAT'",
+"kata='LIFTED'"
+],
+[
+"Tambah plat ${p[0]} kg setiap sisi",
+"Add a ${p[0]} kg plate per side"
+],
+[
+"Buang plat terakhir",
+"Remove the last plate"
+],
+[
+"'Lepas!'",
+"'Let go!'"
+],
+[
+"'Angkat…'",
+"'Lifting…'"
+],
+[
+"textContent='Tahan untuk angkat';mula()",
+"textContent='Hold to lift';mula()"
+],
+[
+"textContent='Tahan untuk angkat'},1200",
+"textContent='Hold to lift'},1200"
+],
+[
+"'Palang sudah penuh'",
+"'The bar is full'"
+],
+[
+"'hari'],",
+"'days'],"
+],
+[
+"'jam'],",
+"'hours'],"
+],
+[
+"'minit'],",
+"'min'],"
+],
+[
+"'saat']]",
+"'sec']]"
+],
+[
+"['Isn','Sel','Rab','Kha','Jum','Sab']",
+"['Mon','Tue','Wed','Thu','Fri','Sat']"
+],
+[
+"'HIIT Pagi'",
+"'Morning HIIT'"
+],
+[
+"'Yoga Asas'",
+"'Basic Yoga'"
+],
+[
+"'Kekuatan 45'",
+"'Strength 45'"
+],
+[
+"'Tinju Kardio'",
+"'Cardio Boxing'"
+],
+[
+"'Tinggi',8]",
+"'Hard',8]"
+],
+[
+"'Tinggi',2]",
+"'Hard',2]"
+],
+[
+"'Mudah',3]",
+"'Easy',3]"
+],
+[
+"'Mudah',10]",
+"'Easy',10]"
+],
+[
+"'Sederhana',5]",
+"'Medium',5]"
+],
+[
+"{Mudah:[250,'100%'],Sederhana:[600,'92%'],Tinggi:[900,'80%']}",
+"{Easy:[250,'100%'],Medium:[600,'92%'],Hard:[900,'80%']}"
+],
+[
+"'Ditempah ✓':s>0?s+' tempat':'Penuh'",
+"'Booked ✓':s>0?s+(s>1?' places':' place'):'Full'"
+],
+[
+"'Kurang berat.':b<25?'Normal.':b<30?'Lebih berat.':'Obes.'",
+"'Underweight.':b<25?'Normal.':b<30?'Overweight.':'Obese.'"
+],
+[
+"'Zul','Kekuatan'",
+"'Zul','Strength'"
+],
+[
+"'HIIT dan kardio'",
+"'HIIT and cardio'"
+],
+[
+"'Yoga dan pilates'",
+"'Yoga and pilates'"
+],
+[
+"'Dev','Tinju'",
+"'Dev','Boxing'"
+],
+[
+"['Harian','15','setiap masuk',['Semua mesin','Loker dan mandi'],'Beli pas']",
+"['Daily','15','per visit',['All machines','Lockers and showers'],'Buy a pass']"
+],
+[
+"['Bulanan','119','sebulan',['Akses 24 jam','Semua kelas','1 sesi PT percuma'],'Sertai sekarang']",
+"['Monthly','119','a month',['24 hour access','All classes','1 free PT session'],'Join now']"
+],
+[
+"['Tahunan','1,099','setahun',['Jimat RM329','Semua kelas dan 4 sesi PT','Bawa kawan 2 kali sebulan'],'Pilih tahunan']",
+"['Yearly','1,099','a year',['Save RM329','All classes and 4 PT sessions','Bring a friend twice a month'],'Go yearly']"
+],
+[
+"`Salam Besi Fitness, saya berminat dengan keahlian ${p[0]} (",
+"`Hello Besi Fitness, I am interested in the ${p[0]} membership ("
+]
 ]
 },
 "frasa": {
@@ -60524,24 +60367,6 @@
 "<b>Links</b>Practice areas<br>Careers<br>Privacy policy"
 ]
 ],
-"gym": [
-[
-"Jadual <span>kelas</span>",
-"<span>Class</span> schedule"
-],
-[
-"Kira <span>BMI</span> anda",
-"Calculate your <span>BMI</span>"
-],
-[
-"Jurulatih <span>kami</span>",
-"Our <span>coaches</span>"
-],
-[
-"Pilih <span>keahlian</span>",
-"Choose a <span>membership</span>"
-]
-],
 "hartanah": [
 [
 "Rumah<span>ku</span>",
@@ -60654,12 +60479,6 @@
 [
 "<span>✅ <b>ISO 9001</b> diperakui</span><span>✅ Gred <b>makanan</b> SUS304</span><span>✅ Servis <b>24 jam</b></span>",
 "<span>✅ <b>ISO 9001</b> certified</span><span>✅ <b>Food</b> grade SUS304</span><span>✅ <b>24-hour</b> service</span>"
-]
-],
-"kurier": [
-[
-"Laju<span>Pos</span>",
-"Laju<span>Pos</span>"
 ]
 ],
 "kursus": [
@@ -60868,12 +60687,6 @@
 "An AI assistant that <span>really understands</span> your business"
 ]
 ],
-"salon": [
-[
-"Rehat sejenak,<br><em>serikan</em> diri.",
-"Take a short break,<br><em>brighten</em> your day."
-]
-],
 "shop-petshop": [
 [
 "Sayang mereka, <span style=\"color:var(--acc)\">manjakan</span> mereka",
@@ -61067,10 +60880,6 @@
 "lancar-kempen": [
 "Lenggok"
 ],
-"kurier": [
-"Laju",
-"Pos"
-],
 "kursus": [
 "Akademi",
 "Kod"
@@ -61177,7 +60986,37 @@
 "Servis": "Services"
 },
 "salon": {
-"Servis": "Services"
+"Seri Ayu — Salon & Spa Muslimah (Templat)": "Seri Ayu — Salon & Spa for Muslim Women (Template)",
+"Laman salon dengan lukisan garis hidup: pilih gaya, warna dan panjang rambut yang berayun, servis dipadankan terus, tempah juruterapi, tarikh dan masa.": "Salon site with a living line drawing: choose the style, colour and length of swaying hair, services are matched at once, then book a therapist, date and time.",
+"Servis": "Services",
+"Tempah": "Book",
+"Rehat sejenak, serikan diri.": "Rest a while, glow again.",
+"Lukisan garis wanita dengan rambut yang berayun mengikut pilihan anda": "Line drawing of a woman whose hair sways and follows your choices",
+"Gaya rambut": "Hair style",
+"Lurus": "Straight",
+"Beralun": "Wavy",
+"Kerinting": "Curly",
+"Warna rambut": "Hair colour",
+"Panjang": "Length",
+"Pilih": "Choose",
+"Menu rawatan": "Treatment menu",
+"Rambut, wajah dan spa dalam suasana tenang dan privasi penuh. Juruterapi wanita sahaja.": "Hair, face and spa in calm surroundings with full privacy. Female therapists only.",
+"Apa yang kami buat": "What we do",
+"Tempah juruterapi": "Book a therapist",
+"Hari": "Day",
+"Masa": "Time",
+"Tambah rawatan kepala (+RM30)": "Add a scalp treatment (+RM30)",
+"No. telefon": "Phone number",
+"Anggaran": "Estimate",
+"Sahkan tempahan": "Confirm booking",
+"Tempat paling tenang di bandar. Rambut saya tak pernah selembut ini.": "The calmest place in town. My hair has never been this soft.",
+"Aishah, pelanggan setia": "Aishah, a loyal customer",
+"Juruterapi sangat teliti. Facial terbaik yang pernah saya cuba.": "Very careful therapists. The best facial I have ever had.",
+"Privasi penuh, sangat sesuai untuk muslimah. Pasti datang lagi!": "Full privacy, perfect for Muslim women. I will be back!",
+"Ulasan 1": "Review 1",
+"Ulasan 2": "Review 2",
+"Ulasan 3": "Review 3",
+"Seri Ayu. Templat, semua maklumat dan ulasan rekaan.": "Seri Ayu. Template, all details and reviews are fictional."
 },
 "klinik": {
 "Servis": "Services",
@@ -61195,7 +61034,31 @@
 "PROJEK": "PROJECTS"
 },
 "gym": {
-"hari.": "day."
+"Besi Fitness — Gym (Templat)": "Besi Fitness — Gym (Template)",
+"Laman gym dengan huruf yang bertambah berat bila plat ditambah: tahan untuk angkat, jadual kelas ikut hari, kalkulator BMI, jurulatih dan keahlian.": "Gym site whose letters get heavier as you add plates: hold to lift, a class timetable by day, a BMI calculator, coaches and memberships.",
+"BESI": "BESI",
+"Kelas": "Classes",
+"Keahlian": "Membership",
+"Lebih kuat setiap hari. Tambah plat, kemudian tahan butang untuk angkat.": "Stronger every day. Add plates, then hold the button to lift.",
+"Plat setiap sisi": "Plates per side",
+"Tahan untuk angkat": "Hold to lift",
+"Berat": "Weight",
+"Ulangan": "Reps",
+"Jumlah": "Total",
+"Gym 24 jam. Cuba 7 hari percuma sebelum promo tamat.": "Open 24 hours. Try 7 days free before the promo ends.",
+"Baki masa promo": "Promo time left",
+"Lebih tebal namanya, lebih berat latihannya. Ketik untuk tempah tempat.": "The bolder the name, the harder the class. Tap to book a place.",
+"Hari": "Day",
+"Kira BMI": "Your BMI",
+"Tinggi": "Height",
+"Kurang": "Under",
+"Normal": "Normal",
+"Lebih": "Over",
+"Obes": "Obese",
+"BMI ialah anggaran umum dan tidak mengira jisim otot.": "BMI is a general estimate and does not count muscle mass.",
+"Jurulatih": "Coaches",
+"Jadi ahli": "Join us",
+"Besi Fitness. 40+ kelas seminggu dan ruang khas wanita. Templat, semua maklumat rekaan.": "Besi Fitness. 40+ classes a week and a women-only area. Template, all details are fictional."
 },
 "layout-kolaj": {
 "Reka": "Design",
@@ -62435,6 +62298,79 @@
 "Tak terlalu manis. Penghantaran tepat masa.": "Not too sweet. Delivered on time.",
 "Puan Zura": "Mrs Zura",
 "Dapur Manis. Tempah sekurang-kurangnya 3 hari awal. Templat, semua maklumat, ulasan dan nombor telefon ialah rekaan.": "Dapur Manis. Order at least 3 days ahead. Template, all details, reviews and phone numbers are fictional."
+},
+"masjid": {
+"Masjid Al-Hidayah — Laman Masjid & Komuniti (Templat)": "Masjid Al-Hidayah — Mosque & Community Site (Template)",
+"Laman masjid dengan pemandangan potongan kertas: langit, matahari dan lampu berubah ikut waktu solat JAKIM sebenar mengikut zon, jadual kuliah, makluman, tabung dan kemudahan.": "Mosque site with a paper-cut landscape: the sky, sun and lamps change with real JAKIM prayer times by zone, plus talks, notices, a building fund and facilities.",
+"Kuliah": "Talks",
+"Makluman": "Notices",
+"Kemudahan": "Facilities",
+"Infaq": "Donate",
+"Seret untuk lihat langit pada waktu lain": "Drag to see the sky at another time",
+"bermula dalam": "starts in",
+"Pilih zon waktu solat": "Choose a prayer time zone",
+"Memuat…": "Loading…",
+"Ketik satu waktu, atau seret matahari, untuk lihat langitnya. Waktu solat daripada JAKIM e-Solat melalui api.waktusolat.app, disimpan sebulan dalam pelayar. Di cPanel, letak": "Tap a time, or drag the sun, to see its sky. Prayer times come from JAKIM e-Solat through api.waktusolat.app and are kept for a month in the browser. On cPanel, put",
+"(dalam kit PHP) dalam folder sama sebagai sandaran.": "(in the PHP kit) in the same folder as a fallback.",
+"Kuliah minggu ini": "Talks this week",
+"Selepas Maghrib, kecuali dinyatakan.": "After Maghrib unless stated.",
+"Gotong-royong perdana": "Community clean-up day",
+"Sabtu ini 8:00 pagi. Sarapan disediakan.": "This Saturday, 8:00 am. Breakfast provided.",
+"Dikemas kini 2 hari lalu": "Updated 2 days ago",
+"Pendaftaran kelas al-Quran dewasa": "Adult Quran class registration",
+"Kelas setiap Selasa dan Khamis. Yuran percuma.": "Classes every Tuesday and Thursday. Free of charge.",
+"Dikemas kini 5 hari lalu": "Updated 5 days ago",
+"Kutipan zakat fitrah": "Zakat fitrah collection",
+"Kaunter dibuka mulai 1 Ramadan di serambi masjid.": "The counter opens from 1 Ramadan in the mosque porch.",
+"Makluman tetap": "Standing notice",
+"\"Sesungguhnya yang memakmurkan masjid-masjid Allah hanyalah orang yang beriman kepada Allah dan hari akhirat…\" (at-Taubah 9:18)": "\"The mosques of Allah are only to be maintained by those who believe in Allah and the Last Day…\" (at-Taubah 9:18)",
+"Bina surau wanita, bata demi bata": "Building the women’s prayer hall, brick by brick",
+"Surau yang siap dibina ikut jumlah kutipan": "A prayer hall that is built up by the amount collected",
+"daripada RM 150,000 untuk ruang solat wanita dan tempat wuduk baharu.": "of RM 150,000 for a women’s prayer space and a new ablution area.",
+"Jumlah infaq": "Donation amount",
+"Salin butiran bank": "Copy bank details",
+"Bank Contoh, 1234-5678-90, Masjid Al-Hidayah (rekaan). Tiada bayaran dibuat di sini.": "Sample Bank, 1234-5678-90, Masjid Al-Hidayah (fictional). No payment is made here.",
+"Masjid Al-Hidayah. Templat, maklumat masjid ialah rekaan.": "Masjid Al-Hidayah. Template, the mosque details are fictional."
+},
+"kurier": {
+"Laman kurier bergaya label penghantaran: taip nombor terus pada label, cop perjalanan mengetuk satu demi satu, penimbang kadar, dan cetak label baharu dengan kod bar sebenar.": "Courier site styled as a shipping label: type the number right on the label, journey stamps land one by one, a rate scale, and print a new label with a real barcode.",
+"Kadar": "Rates",
+"Kenapa kami": "Why us",
+"Di mana bungkusan saya?": "Where is my parcel?",
+"Taip nombor pada label ini": "Type your number on this label",
+"Jejak": "Track",
+"Letak atas penimbang": "Put it on the scale",
+"Berat": "Weight",
+"Hantar ke": "Send to",
+"Dalam negeri": "Same state",
+"Semenanjung": "Peninsular",
+"Sabah, Sarawak": "Sabah, Sarawak",
+"Kelajuan": "Speed",
+"3–5 hari": "3–5 days",
+"Ekspres": "Express",
+"1–2 hari": "1–2 days",
+"Hari sama": "Same day",
+"hari ini": "today",
+"Kadar asas": "Base rate",
+"Caj berat": "Weight charge",
+"Cetak label": "Print label",
+"Kenapa LajuPos": "Why LajuPos",
+"Jejak langsung": "Live tracking",
+"Kemas kini setiap imbasan.": "Updated at every scan.",
+"2,000+ titik hantar": "2,000+ drop points",
+"Kedai serbaneka berdekatan.": "At nearby convenience stores.",
+"Insurans RM500": "RM500 insurance",
+"Untuk setiap bungkusan.": "For every parcel.",
+"LajuPos. Templat, semua maklumat rekaan.": "LajuPos. Template, all details are fictional.",
+"Label baharu": "New label",
+"Cetak": "Print",
+"Jejak nombor ini": "Track this number"
+},
+"sis-hr": {
+"PekerjaKu — Sistem HR (Templat Sistem)": "PekerjaKu — HR System (System Template)",
+"Sistem HR di telefon: muka jam grafik, luncur untuk daftar masuk, jalur masa setiap hari, mohon cuti, leret kad untuk lulus atau tolak, dan slip gaji cetak.": "HR on your phone: a graphic clock face, slide to clock in, a time strip for every day, leave requests, swipe cards to approve or reject, and a printable payslip.",
+"Peranan": "Role",
+"Staf": "Staff"
 }
 },
 "kit": {

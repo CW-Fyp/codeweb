@@ -3,101 +3,82 @@
 <html lang="ms">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Besi Fitness — Gym &amp; Kecergasan (Templat)</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Besi Fitness — Gym (Templat)</title>
+<meta name="description" content="Laman gym dengan huruf yang bertambah berat bila plat ditambah: tahan untuk angkat, jadual kelas ikut hari, kalkulator BMI, jurulatih dan keahlian.">
+<meta name="theme-color" content="#ffd800">
 <style>
-:root{--bg:#0d0d0d;--card:#171717;--line:#2a2a2a;--ink:#f5f5f5;--mut:#a3a3a3;--lime:#c6ff2e;--red:#ff3b3b}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;overflow-x:clip}
-a{color:inherit;text-decoration:none}
-.w{max-width:1160px;margin:0 auto;padding:0 20px}
-.cond{font-family:Impact,"Arial Narrow Bold","Franklin Gothic Medium",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.01em}
-nav .w{display:flex;justify-content:space-between;align-items:center;height:70px}
-nav b{font-size:26px}nav b span{color:var(--lime)}
-nav ul{display:flex;gap:24px;list-style:none;font-weight:600;font-size:14px;color:var(--mut)}
-.btn{display:inline-block;padding:13px 24px;font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.05em;border:0;cursor:pointer;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);transition:transform .2s,background .2s}
-.btn.l{background:var(--lime);color:#0d0d0d}.btn.l:hover{background:#fff;transform:translateY(-2px)}
-.btn.o{background:var(--card);color:var(--ink)}
-.hero{position:relative;padding:60px 0 90px;overflow:hidden}
-.hero .bg{position:absolute;right:-6%;top:0;font-size:min(38vw,460px);line-height:1;opacity:.95;animation:fl 4s ease-in-out infinite}
-@keyframes fl{50%{transform:translateY(-14px) rotate(-3deg)}}
-.hero h1{font-size:clamp(64px,13vw,170px);line-height:.85;position:relative}
-.hero h1 .o{color:transparent;-webkit-text-stroke:2px var(--lime)}
-.hero h1 .l{display:block;overflow:hidden}.hero h1 .l span{display:inline-block;animation:up .8s cubic-bezier(.2,.9,.2,1) both}
-.hero h1 .l:nth-child(2) span{animation-delay:.1s}.hero h1 .l:nth-child(3) span{animation-delay:.2s}
-@keyframes up{from{transform:translateY(105%)}}
-.hero p{max-width:420px;color:var(--mut);margin:20px 0 26px;position:relative;font-size:17px}
-.promo{background:var(--lime);color:#0d0d0d;padding:14px 0;transform:rotate(-1.5deg) scaleX(1.04);margin:0}
-.pwrap{overflow:hidden;padding:14px 0}
-.promo .w{display:flex;justify-content:center;gap:16px;align-items:center;flex-wrap:wrap;font-weight:800}
-.promo .cd{display:flex;gap:6px}.promo .cd span{background:#0d0d0d;color:var(--lime);padding:4px 8px;font-variant-numeric:tabular-nums;min-width:42px;text-align:center}
-section{padding:80px 0}
-h2{font-size:clamp(40px,7vw,76px);line-height:.95;margin-bottom:24px}
-h2 span{color:var(--lime)}
-.days{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
-.days button{font:800 14px system-ui;background:var(--card);border:1px solid var(--line);color:var(--mut);padding:10px 16px;cursor:pointer;text-transform:uppercase}
-.days button.on{background:var(--lime);color:#0d0d0d;border-color:var(--lime)}
-.sch{display:grid;gap:8px}
-.cl{display:grid;grid-template-columns:90px 1fr auto auto;gap:16px;align-items:center;background:var(--card);border-left:4px solid var(--lime);padding:16px 18px;animation:sl .4s both;transition:transform .2s,background .2s}
-.cl:hover{transform:translateX(6px);background:#1f1f1f}
-@keyframes sl{from{opacity:0;transform:translateX(-16px)}}
-.cl time{font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
-.cl b{font-size:17px;display:block}.cl small{color:var(--mut)}
-.lv{font-size:11px;font-weight:800;padding:4px 8px;border:1px solid var(--line);text-transform:uppercase}
-.slot{font-size:12px;color:var(--lime);font-weight:700}
-.bmi{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;background:var(--card);padding:34px;border:1px solid var(--line)}
-.bmi label{display:grid;gap:6px;font-size:13px;color:var(--mut);font-weight:600;margin-bottom:14px}
-.bmi label span{display:flex;justify-content:space-between;color:var(--ink)}
-.bmi input{accent-color:var(--lime);width:100%}
-.res{text-align:center}
-.res .n{font-size:90px;line-height:1;color:var(--lime)}
-.scale{height:12px;display:flex;margin:16px 0 6px;position:relative}
-.scale i{flex:1}.scale i:nth-child(1){background:#60a5fa}.scale i:nth-child(2){background:#22c55e}.scale i:nth-child(3){background:#f59e0b}.scale i:nth-child(4){background:var(--red)}
-.scale b{position:absolute;top:-6px;width:4px;height:24px;background:#fff;transition:left .5s cubic-bezier(.3,1.4,.5,1)}
-.coach{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.co{background:var(--card);overflow:hidden;position:relative}
-.co .im{height:220px;display:grid;place-items:center;font-size:80px;background:linear-gradient(180deg,#262626,#111);transition:transform .5s}
-.co:hover .im{transform:scale(1.08)}
-.co .tx{padding:14px}.co b{font-size:20px;display:block}.co small{color:var(--lime);font-weight:700;font-size:12px;text-transform:uppercase}
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.pl{background:var(--card);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;gap:12px;transition:transform .3s,border-color .3s}
-.pl:hover{transform:translateY(-6px);border-color:var(--lime)}
-.pl.hot{background:var(--lime);color:#0d0d0d}.pl.hot .btn{background:#0d0d0d;color:var(--lime)}
-.pl .pr{font-size:54px;line-height:1}.pl .pr small{font-size:15px;font-family:system-ui;text-transform:none}
-.pl ul{list-style:none;display:grid;gap:6px;flex:1}.pl li::before{content:"▸ "}
-footer{border-top:1px solid var(--line);color:var(--mut);font-size:13px;padding:30px 0;text-align:center}
-.rv{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
-@media (max-width:860px){nav ul{display:none}.bmi{grid-template-columns:1fr;padding:22px}.coach{grid-template-columns:1fr 1fr}.plans{grid-template-columns:1fr}.cl{grid-template-columns:70px 1fr}.cl .lv,.cl .slot{display:none}.hero .bg{opacity:.25}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@font-face{font-family:Mona;src:url(../templates/pustaka/mona-sans.woff2) format("woff2"),url(https://cdn.jsdelivr.net/gh/CW-Fyp/codeweb@main/templates/pustaka/mona-sans.woff2) format("woff2");font-weight:200 900;font-stretch:75% 125%;font-display:swap}
+/* Tukar warna di sini */
+:root{--kuning:#ffd800;--hitam:#0e0e0e;--putih:#fff;--merah:#e3192d;--biru:#1b57e0;--hijau:#128a45;--e:cubic-bezier(.2,.9,.25,1)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{background:var(--kuning);color:var(--hitam);font:560 16.500px/1.45 Mona,system-ui,sans-serif;-webkit-tap-highlight-color:transparent;overflow-x:clip}
+button,input{font:inherit;color:inherit}button{border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation}a{color:inherit}[hidden]{display:none!important}h2{font-weight:900;font-stretch:75%;letter-spacing:-.02em;line-height:.84;font-size:clamp(76px,22vw,190px);text-transform:uppercase}:focus-visible{outline:3px solid var(--biru);outline-offset:3px}
+.w{max-width:1240px;margin:auto;padding:0 16px}.btn{display:flex;align-items:center;justify-content:center;min-height:60px;padding:0 24px;background:var(--hitam);color:#fff;font-weight:800;text-decoration:none;transition:transform .12s}.btn:active{transform:translateY(3px)}
+.atas{display:flex;align-items:center;gap:18px;padding-top:calc(10px + env(safe-area-inset-top))}.atas b{font-weight:900;font-stretch:125%;font-size:24px;letter-spacing:-.05em;margin-right:auto}.atas a{font-weight:750;text-decoration:none;min-height:44px;display:flex;align-items:center}
+/* ---------- Angkat: huruf menanggung berat ---------- */
+.hero{position:relative;overflow:clip}.hero h1{font-size:clamp(25px,6.900vw,46px);font-weight:750;letter-spacing:-.035em;line-height:1.08;padding-top:14px;max-width:16em}.pel{position:relative;height:min(84vw,430px);margin-top:8px}.pel::after{content:"";position:absolute;left:-50vw;right:-50vw;bottom:0;height:12px;background:var(--hitam)}
+.beban{position:absolute;top:0;bottom:0;left:50%;width:min(100%,820px);margin-left:calc(min(100%,820px)/-2);transform:translateY(calc(var(--n)*-1px))}.kata{position:absolute;left:0;right:0;bottom:var(--kb);display:flex;justify-content:center;align-items:flex-end;height:var(--ht);font-weight:var(--wg);font-stretch:var(--wd);font-size:var(--fs);line-height:.72;letter-spacing:-.05em;text-transform:uppercase;user-select:none;-webkit-user-select:none}.kata span{display:block;transform-origin:50% 100%;transform:scaleY(var(--sy)) translateY(calc(var(--b)*1px))}.beban svg{position:absolute;left:0;bottom:0;width:100%;height:auto;overflow:visible}
+.plt{display:flex;justify-content:space-between;gap:4px;margin:16px 0 12px;max-width:560px}.plt button{width:58px;height:58px;border-radius:50%;background:var(--c);color:var(--t,#fff);font-weight:850;font-size:19px;box-shadow:inset 0 0 0 4px #00000024;transition:transform .15s var(--e)}.plt button:active{transform:scale(.84)}.plt .bg{background:none;box-shadow:inset 0 0 0 3px var(--hitam);color:var(--hitam);font-size:26px}
+.kwl{display:grid;gap:10px;padding-bottom:26px;max-width:560px}.tahan{min-height:76px;background:var(--hitam);color:#fff;font-weight:850;font-size:20px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none;touch-action:none}.tahan::before{content:"";position:absolute;inset:0;background:var(--merah);transform:scaleX(var(--g,0));transform-origin:0 0}.tahan span{position:relative}.kir{display:flex;justify-content:space-between;font-weight:700;font-variant-numeric:tabular-nums}.kir b{font-weight:900;font-size:21px}.gegar{animation:gegar .32s}@keyframes gegar{0%{transform:translateY(9px)}35%{transform:translateY(-5px)}70%{transform:translateY(3px)}}
+@media(min-width:960px){.pel{height:460px;margin-top:-30px}.kawal{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.kwl{padding-top:22px;justify-self:end;width:100%}}
+/* ---------- Promo ---------- */
+.promo{background:var(--merah);color:#fff;overflow:hidden;padding:16px 0}.promo .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:6px 20px}.cd{display:flex;gap:12px;font-weight:900;font-stretch:75%;font-size:clamp(50px,15vw,92px);line-height:.86;font-variant-numeric:tabular-nums;letter-spacing:-.02em}.cd small{display:block;font:650 14.500px/1.2 Mona;letter-spacing:0;margin-top:5px}
+section{padding-top:86px}.hr{display:flex;gap:0;margin-top:22px}.hr button{flex:1;height:58px;font-weight:800;background:#0000}.hr .on{background:var(--hitam);color:#fff}
+.kls{width:100%;display:grid;grid-template-columns:62px 1fr auto;gap:4px 14px;align-items:center;text-align:left;padding:14px 0;min-height:92px;line-height:1.15;transition:padding .25s var(--e),background .2s}.kls time{font-weight:750;font-variant-numeric:tabular-nums}.kls b{display:block;font-size:clamp(33px,9.600vw,64px);line-height:.95;letter-spacing:-.045em;font-weight:var(--k);font-stretch:var(--l)}.kls small{font-size:15px;font-weight:600}.kls em{font-style:normal;font-weight:750;font-size:15px;text-align:right}.kls:disabled{opacity:.42;cursor:not-allowed}.kls.ambil{background:var(--hitam);color:#fff;padding-left:14px;padding-right:14px}
+/* ---------- BMI ---------- */
+.bmi{background:var(--putih);margin-top:86px;padding:56px 0 62px}.bmi section{padding:0}.bmg{display:grid;gap:22px;margin-top:22px}@media(min-width:860px){.bmg{grid-template-columns:1fr 1fr;align-items:center;gap:60px}}.bmg label{display:block;font-weight:700;margin-bottom:8px}.bmg label b{float:right;font-size:26px;font-weight:900}.bmg input{width:100%;height:48px;accent-color:var(--hitam)}.nb{font-weight:900;font-stretch:75%;font-size:clamp(130px,40vw,250px);line-height:.76;letter-spacing:-.05em;font-variant-numeric:tabular-nums}.skl{position:relative;display:flex;gap:4px;margin:34px 0 8px}.skl i{height:22px;background:var(--c);flex:var(--f)}.skl b{position:absolute;top:-13px;width:8px;height:48px;margin-left:-4px;background:var(--hitam);transition:left .3s var(--e)}.skt{display:flex;gap:4px;font-size:14.500px}.skt span{flex:var(--f);min-width:0}
+/* ---------- Jurulatih & pelan ---------- */
+.jl{display:grid;gap:0;margin-top:24px}.cg{background:var(--c);color:var(--t,#fff);padding:18px 16px 14px;overflow:hidden;position:relative}.cg b{display:block;font-weight:var(--k);font-stretch:var(--l);font-size:var(--z);line-height:.78;letter-spacing:-.06em;margin:18px 0 6px -4px;transition:font-weight .5s var(--e),font-stretch .5s var(--e)}.cg:is(:hover,:focus-within) b{font-weight:900;font-stretch:75%}@media(min-width:860px){.jl{grid-template-columns:1fr 1fr}}
+.pln{display:grid;gap:10px;margin-top:24px}@media(min-width:900px){.pln{grid-template-columns:1fr 1.300fr 1fr;align-items:stretch}}.pl{background:var(--putih);padding:20px 18px 18px;display:flex;flex-direction:column}.pl.ht{background:var(--hitam);color:#fff}.pl h3{font-weight:800;font-size:22px;letter-spacing:-.03em}.pl .hg{font-weight:900;font-stretch:75%;font-size:clamp(92px,27vw,150px);line-height:.82;letter-spacing:-.04em;margin:12px 0 2px}.pl ul{list-style:none;padding:0;margin:12px 0 18px}.pl li{padding:3px 0}.pl .btn{margin-top:auto}.pl.ht .btn{background:var(--kuning);color:var(--hitam)}
+footer{padding:70px 0 calc(28px + env(safe-area-inset-bottom));font-weight:650}
+@media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><div class="w"><b class="cond">Besi<span>.</span></b><ul><li><a href="#kelas">Kelas</a></li><li><a href="#bmi">Kira BMI</a></li><li><a href="#jurulatih">Jurulatih</a></li><li><a href="#ahli">Keahlian</a></li></ul><a class="btn l" href="#ahli">Sertai</a></div></nav>
-<header class="hero w"><span class="bg">🏋️</span><h1 class="cond"><span class="l"><span>Lebih kuat</span></span><span class="l"><span class="o">setiap</span></span><span class="l"><span>hari.</span></span></h1><p>Gym 24 jam dengan 40+ kelas seminggu, jurulatih bertauliah dan ruang khas wanita.</p><a class="btn l" href="#ahli">Cuba 7 hari percuma</a> <a class="btn o" href="#kelas">Jadual kelas</a></header>
-<div class="pwrap"><div class="promo"><div class="w cond"><span>⚡ Promo ahli baru tamat dalam</span><div class="cd" id="cd"><span>00</span><span>00</span><span>00</span><span>00</span></div></div></div></div>
-
-<section id="kelas" class="w"><h2 class="cond">Jadual <span>kelas</span></h2><div class="days" id="days"></div><div class="sch" id="sch"></div></section>
-
-<section id="bmi" class="w"><div class="bmi rv"><div><h2 class="cond" style="font-size:48px">Kira <span>BMI</span> anda</h2><label><span>Tinggi <b id="hv"></b></span><input type="range" id="h" min="140" max="200" value="170"></label><label><span>Berat <b id="wv"></b></span><input type="range" id="wt" min="40" max="140" value="72"></label></div>
-<div class="res"><div class="n cond" id="bmiN">0</div><b id="bmiL"></b><div class="scale"><i></i><i></i><i></i><i></i><b id="mk"></b></div><small style="color:var(--mut)">Kurang · Normal · Lebih · Obes</small></div></div></section>
-
-<section id="jurulatih" class="w"><h2 class="cond">Jurulatih <span>kami</span></h2><div class="coach"><div class="co rv"><div class="im">🧔🏽</div><div class="tx"><small>Kekuatan</small><b class="cond">Coach Zul</b></div></div><div class="co rv"><div class="im">👩🏻</div><div class="tx"><small>HIIT &amp; Kardio</small><b class="cond">Coach Wen</b></div></div><div class="co rv"><div class="im">🧕🏽</div><div class="tx"><small>Yoga &amp; Pilates</small><b class="cond">Coach Nisa</b></div></div><div class="co rv"><div class="im">👨🏾</div><div class="tx"><small>Tinju</small><b class="cond">Coach Dev</b></div></div></div></section>
-
-<section id="ahli" class="w"><h2 class="cond">Pilih <span>keahlian</span></h2><div class="plans"><div class="pl rv"><b class="cond" style="font-size:24px">Harian</b><div class="pr cond">RM15 <small>/ masuk</small></div><ul><li>Semua mesin</li><li>Loker &amp; mandi</li></ul><a class="btn o" href="#">Beli pas</a></div><div class="pl hot rv"><b class="cond" style="font-size:24px">Bulanan</b><div class="pr cond">RM119 <small>/ bulan</small></div><ul><li>Akses 24 jam</li><li>Semua kelas</li><li>1 sesi PT percuma</li></ul><a class="btn" href="#">Sertai sekarang</a></div><div class="pl rv"><b class="cond" style="font-size:24px">Tahunan</b><div class="pr cond">RM1099 <small>/ tahun</small></div><ul><li>Jimat RM329</li><li>Semua kelas + 4 sesi PT</li><li>Bawa kawan 2x sebulan</li></ul><a class="btn o" href="#">Pilih tahunan</a></div></div></section>
-<footer>© 2026 Besi Fitness (jenama rekaan) · Templat Gym</footer>
+<header class="hero"><div class="w"><div class="atas"><b>BESI</b><a href="#kelas">Kelas</a><a href="#bmi">BMI</a><a href="#ahli">Keahlian</a></div>
+<h1>Lebih kuat setiap hari. Tambah plat, kemudian tahan butang untuk angkat.</h1>
+<div class="pel" id="pel"><div class="beban" id="bb"><div class="kata" id="kt" aria-hidden="true"></div><svg id="br" viewBox="0 0 400 130" aria-hidden="true"></svg></div></div>
+<div class="kawal"><div class="plt" id="plt" role="group" aria-label="Plat setiap sisi"></div><div class="kwl"><button class="tahan" id="th" type="button"><span id="tx">Tahan untuk angkat</span></button><div class="kir" aria-live="polite"><span>Berat <b id="kg"></b></span><span>Ulangan <b id="ul">0</b></span><span>Jumlah <b id="jk">0 kg</b></span></div></div></div></div></header>
+<div class="promo"><div class="w"><span style="font-weight:700;font-size:19px;max-width:13em;line-height:1.2">Gym 24 jam. Cuba 7 hari percuma sebelum promo tamat.</span><div class="cd" id="cd" role="timer" aria-label="Baki masa promo"></div></div></div>
+<main>
+<section id="kelas"><div class="w"><h2>Kelas</h2><p style="margin-top:12px">Lebih tebal namanya, lebih berat latihannya. Ketik untuk tempah tempat.</p><div class="hr" id="hr" role="group" aria-label="Hari"></div><div id="sch"></div></div></section>
+<div class="bmi" id="bmi"><section><div class="w"><h2>Kira BMI</h2><div class="bmg"><div><label>Tinggi <b id="hv"></b><input type="range" id="h" min="140" max="200" value="170"></label><label>Berat <b id="wv"></b><input type="range" id="wt" min="40" max="140" value="72"></label></div><div><div class="nb" id="bmiN"></div><div class="skl"><i style="--c:#8fc4ff;--f:3.500"></i><i style="--c:#128a45;--f:6.500"></i><i style="--c:#ffd800;--f:5"></i><i style="--c:#e3192d;--f:5"></i><b id="mk"></b></div><div class="skt"><span style="--f:3.500">Kurang</span><span style="--f:6.500">Normal</span><span style="--f:5">Lebih</span><span style="--f:5">Obes</span></div><p style="margin-top:16px"><b id="bmiL"></b> BMI ialah anggaran umum dan tidak mengira jisim otot.</p></div></div></div></section></div>
+<section id="jurulatih"><div class="w"><h2>Jurulatih</h2></div><div class="jl" id="jl"></div></section>
+<section id="ahli"><div class="w"><h2>Jadi ahli</h2><div class="pln" id="pln"></div></div></section>
+</main>
+<footer><div class="w">© <span id="yr"></span> Besi Fitness. 40+ kelas seminggu dan ruang khas wanita. Templat, semua maklumat rekaan.</div></footer>
 <script>
-const end=Date.now()+3*864e5+5*36e5;const cd=[...document.querySelectorAll('#cd span')],L=['H','J','M','S'];
-setInterval(function t(){let s=Math.max(0,(end-Date.now())/1000|0);[s/86400|0,(s%86400)/3600|0,(s%3600)/60|0,s%60].forEach((v,i)=>cd[i].textContent=String(v).padStart(2,'0')+L[i]);return t}(),1000);
-const D=['Isn','Sel','Rab','Kha','Jum','Sab'],C=[['06:30','HIIT Pagi','Coach Wen','Tinggi',8],['08:00','Yoga Asas','Coach Nisa','Mudah',3],['12:30','Kekuatan 45','Coach Zul','Sederhana',5],['18:00','Tinju Kardio','Coach Dev','Tinggi',2],['20:00','Pilates','Coach Nisa','Mudah',10]];
-const days=document.getElementById('days'),sch=document.getElementById('sch');days.innerHTML=D.map((d,i)=>`<button class="${i?'':'on'}">${d}</button>`).join('');
-function show(k){sch.innerHTML=C.map((c,i)=>{const s=(c[4]+k*3)%12;return `<div class="cl" style="animation-delay:${i*.06}s"><time>${c[0]}</time><div><b class="cond">${c[1]}</b><small>${c[2]}</small></div><span class="lv">${c[3]}</span><span class="slot">${s?s+' slot':'PENUH'}</span></div>`}).join('')}
-days.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...days.children].forEach(x=>x.classList.toggle('on',x===b));show([...days.children].indexOf(b))});show(0);
-const h=document.getElementById('h'),wt=document.getElementById('wt');
-function bmi(){const v=wt.value/((h.value/100)**2);document.getElementById('hv').textContent=h.value+' cm';document.getElementById('wv').textContent=wt.value+' kg';document.getElementById('bmiN').textContent=v.toFixed(1);
-document.getElementById('bmiL').textContent=v<18.5?'Kurang berat':v<25?'Normal 💪':v<30?'Lebih berat':'Obes';document.getElementById('mk').style.left=Math.min(Math.max((v-15)/(35-15),0),1)*100+'%'}
-h.oninput=wt.oninput=bmi;bmi();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const WA='60123456789', $=i=>document.getElementById(i), diam=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* ---------- Plat: [kg, warna, warna tulisan, jejari] ---------- */
+const PL=[[5,'#ffffff','#0e0e0e',26],[10,'#128a45','#ffffff',34],[15,'#ff8a00','#0e0e0e',41],[20,'#1b57e0','#ffffff',48],[25,'#e3192d','#ffffff',54]],BAR=20,MAKS=5;
+let P=[4,3],y=0,v=0,tahan=0,atas=0,rep=0,jum=0,bk=0,W=BAR,wN=BAR;const kata='ANGKAT';$('kt').innerHTML=[...kata].map(c=>`<span>${c}</span>`).join('');
+$('plt').innerHTML=PL.map((p,i)=>`<button type="button" data-p="${i}" style="--c:${p[1]};--t:${p[2]}" aria-label="Tambah plat ${p[0]} kg setiap sisi">${p[0]}</button>`).join('')+'<button type="button" class="bg" data-p="-1" aria-label="Buang plat terakhir">−</button>';
+const berat=()=>BAR+2*P.reduce((a,i)=>a+PL[i][0],0);
+function lukis(){/* palang melentur ikut berat, plat di hujung */const L=(wN-BAR)/250,len=Math.min(20,L*18+Math.max(0,v)*.6),cy=64;let g=`<path d="M8 ${cy+len}Q200 ${cy-len} 392 ${cy+len}" fill="none" stroke="#0e0e0e" stroke-width="9" stroke-linecap="round"/>`;[-1,1].forEach(d=>{let x=d<0?64:336;g+=`<rect x="${x-3}" y="${cy-12+len*.55}" width="6" height="24" fill="#0e0e0e"/>`;x+=d*5;[...P].sort((a,b)=>b-a).forEach(i=>{const r=PL[i][3],w=11,yy=cy+len*(.55+Math.abs(x-200)/420*.4);g+=`<rect x="${d<0?x-w:x}" y="${yy-r}" width="${w-1}" height="${r*2}" rx="3" fill="${PL[i][1]}" stroke="#0e0e0e" stroke-width="2"/>`;x+=d*w})});$('br').innerHTML=g;
+const w=$('bb').clientWidth,h=$('pel').clientHeight,t=Math.min(1,Math.max(0,(wN-BAR)/150)),wd=75+t*50,wg=200+t*700,hb=w/400*130,naik=(h-hb)*.34,S=$('bb').style;
+/* makin berat: huruf makin tebal, lebar dan terhimpit; di atas: huruf meregang */
+S.setProperty('--wg',wg|0);S.setProperty('--wd',wd.toFixed(1)+'%');S.setProperty('--fs','100px');const lebar=[...$('kt').children].reduce((a,e)=>a+e.getBoundingClientRect().width,0)||400,fs=100*w*.655/(lebar-28),ruang=Math.min(2.600,(h-hb*.62-naik-10)/(fs*.72)),sy=ruang*(1-.5*t)*(1+.12*(y/naik||0));S.setProperty('--n',y);S.setProperty('--kb',hb*.62-len*w/400*-.5+'px');S.setProperty('--fs',fs+'px');S.setProperty('--ht',fs*.72+'px');[...$('kt').children].forEach((e,i)=>{e.style.setProperty('--sy',(sy*(1-.05*Math.cos((i-2.5)*1.1)*t)).toFixed(3));e.style.setProperty('--b',-len*w/400*(1-Math.abs(i-2.5)/2.5)*.7+len*w/400*.5)});return naik}
+function gerak(){let naik=lukis();wN+=(W-wN)*.16;if(Math.abs(W-wN)<.2)wN=W;const laju=.9+6.500*(1-Math.min(.86,(W-BAR)/290));if(tahan){v=Math.min(laju,v+.45);y+=v;if(y>=naik){y=naik;v=0;if(!atas){atas=1;rep++;jum+=W;$('ul').textContent=rep;$('jk').textContent=jum.toLocaleString('en')+' kg';$('tx').textContent='Lepas!'}}}else if(y>0||v){v-=1.300;y+=v;if(y<=0){const hentak=-v;y=0;if(hentak>7&&!diam){v=hentak*.28;$('pel').classList.remove('gegar');void $('pel').offsetWidth;$('pel').classList.add('gegar')}else v=0}}
+$('th').style.setProperty('--g',Math.min(1,y/naik));if(tahan||y>0||v||wN!==W)bk=requestAnimationFrame(gerak);else{bk=0;lukis()}}
+const mula=()=>{if(!bk)bk=requestAnimationFrame(gerak)};
+const mulaT=()=>{if(tahan)return;tahan=1;v=0;$('tx').textContent='Angkat…';mula()},lepas=()=>{if(!tahan)return;tahan=0;v=0;atas=0;$('tx').textContent='Tahan untuk angkat';mula()};
+$('th').addEventListener('pointerdown',e=>{$('th').setPointerCapture(e.pointerId);mulaT()});['pointerup','pointercancel','lostpointercapture'].forEach(n=>$('th').addEventListener(n,lepas));$('th').addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();mulaT()}});$('th').addEventListener('keyup',lepas);$('th').addEventListener('blur',lepas);$('th').addEventListener('contextmenu',e=>e.preventDefault());
+const papar=()=>{W=berat();$('kg').textContent=W+' kg';mula()};$('plt').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.p;if(i<0)P.pop();else if(P.length>=MAKS){$('tx').textContent='Palang sudah penuh';setTimeout(()=>{if(!tahan)$('tx').textContent='Tahan untuk angkat'},1200);return}else P.push(i);papar()};
+wN=berat();papar();new ResizeObserver(lukis).observe($('pel'));document.fonts.ready.then(lukis);
+/* ---------- Promo ---------- */
+const end=Date.now()+3*864e5+5*36e5;function kira(){const s=Math.max(0,(end-Date.now())/1000|0);$('cd').innerHTML=[[s/86400|0,'hari'],[(s%86400)/3600|0,'jam'],[(s%3600)/60|0,'minit'],[s%60,'saat']].map(a=>`<span>${String(a[0]).padStart(2,'0')}<small>${a[1]}</small></span>`).join('')}kira();setInterval(kira,1000);
+/* ---------- Jadual: tahap menentukan ketebalan huruf ---------- */
+const D=['Isn','Sel','Rab','Kha','Jum','Sab'],C=[['06:30','HIIT Pagi','Coach Wen','Tinggi',8],['08:00','Yoga Asas','Coach Nisa','Mudah',3],['12:30','Kekuatan 45','Coach Zul','Sederhana',5],['18:00','Tinju Kardio','Coach Dev','Tinggi',2],['20:00','Pilates','Coach Nisa','Mudah',10]],TB={Mudah:[250,'100%'],Sederhana:[600,'92%'],Tinggi:[900,'80%']},T=new Set;let hk=(new Date().getDay()+6)%7%6;
+$('hr').innerHTML=D.map(d=>`<button type="button">${d}</button>`).join('');
+function show(){[...$('hr').children].forEach((b,i)=>{b.classList.toggle('on',i===hk);b.setAttribute('aria-pressed',i===hk)});$('sch').innerHTML=C.map((c,i)=>{const k=hk+'-'+i,a=T.has(k),s=(c[4]+hk*3)%12-(a?1:0),[g,l]=TB[c[3]];return`<button type="button" class="kls ${a?'ambil':''}" data-k="${k}" ${s<=0&&!a?'disabled':''} aria-pressed="${a}" style="--k:${g};--l:${l}"><time>${c[0]}</time><span><b>${c[1]}</b><small>${c[2]}, ${c[3].toLowerCase()}</small></span><em>${a?'Ditempah ✓':s>0?s+' tempat':'Penuh'}</em></button>`}).join('')}
+$('hr').onclick=e=>{const b=e.target.closest('button');if(b){hk=[...$('hr').children].indexOf(b);show()}};$('sch').onclick=e=>{const b=e.target.closest('.kls');if(!b)return;const k=b.dataset.k;T.has(k)?T.delete(k):T.add(k);show();$('sch').querySelector(`[data-k="${k}"]`).focus({preventScroll:true})};show();
+/* ---------- BMI ---------- */
+function bmi(){const b=$('wt').value/(($('h').value/100)**2);$('hv').textContent=$('h').value+' cm';$('wv').textContent=$('wt').value+' kg';$('bmiN').textContent=b.toFixed(1);$('bmiL').textContent=b<18.5?'Kurang berat.':b<25?'Normal.':b<30?'Lebih berat.':'Obes.';$('mk').style.left=Math.min(Math.max((b-15)/20,0),1)*100+'%'}$('h').oninput=$('wt').oninput=bmi;bmi();
+/* ---------- Jurulatih: [nama, bidang, warna, tulisan, tebal, lebar, saiz] ---------- */
+$('jl').innerHTML=[['Zul','Kekuatan','#0e0e0e','#ffd800',900,'125%','clamp(120px,37vw,300px)'],['Wen','HIIT dan kardio','#e3192d','#ffffff',700,'75%','clamp(150px,49vw,330px)'],['Nisa','Yoga dan pilates','#ffffff','#0e0e0e',210,'100%','clamp(130px,40vw,290px)'],['Dev','Tinju','#1b57e0','#ffffff',900,'100%','clamp(140px,43vw,310px)']].map(c=>`<article class="cg" tabindex="0" style="--c:${c[2]};--t:${c[3]};--k:${c[4]};--l:${c[5]};--z:${c[6]}">${c[1]}<b>${c[0]}</b></article>`).join('');
+/* ---------- Keahlian ---------- */
+$('pln').innerHTML=[['Harian','15','setiap masuk',['Semua mesin','Loker dan mandi'],'Beli pas'],['Bulanan','119','sebulan',['Akses 24 jam','Semua kelas','1 sesi PT percuma'],'Sertai sekarang'],['Tahunan','1,099','setahun',['Jimat RM329','Semua kelas dan 4 sesi PT','Bawa kawan 2 kali sebulan'],'Pilih tahunan']].map((p,i)=>`<article class="pl ${i===1?'ht':''}"><h3>${p[0]}</h3><div class="hg">${p[1]}</div><span>RM ${p[2]}</span><ul>${p[3].map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent(`Salam Besi Fitness, saya berminat dengan keahlian ${p[0]} (RM${p[1]}).`)}">${p[4]}</a></article>`).join('');
+$('yr').textContent=new Date().getFullYear();
 </script>
 <!--TPL-INFO-->
 <style id="tpl-info-css">
@@ -134,16 +115,16 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 </style>
 <div id="tpl-info" role="complementary" aria-label="Apa yang digunakan dalam templat ini"><div class="ti-w">
 <span class="ti-k">🔍 UNTUK BELAJAR</span><span class="ti-h">Apa yang digunakan dalam templat ini</span>
-<p class="ti-p">Fail: <b>gym.html</b> · satu fail (HTML + CSS + JS) · <b>11 KB</b> · <b>3</b> @keyframes · tiada library / CDN · jenama &amp; data rekaan</p>
+<p class="ti-p">Fail: <b>gym.html</b> · satu fail (HTML + CSS + JS) · <b>18 KB</b> · <b>1</b> @keyframes · tiada library / CDN · jenama &amp; data rekaan</p>
 <div class="ti-g">
-<div class="ti-c"><b>✨ Efek &amp; animasi</b><ul class="ti-l"><li>Tajuk muncul baris demi baris</li><li>Countdown promo</li><li>Jalur promo condong</li><li>Butang potong (clip-path)</li><li>Penanda BMI gelongsor</li></ul></div>
-<div class="ti-c"><b>⚙️ Fungsi JavaScript</b><ul class="ti-l"><li>Countdown</li><li>Jadual kelas ikut hari (tab)</li><li>Kalkulator BMI</li><li>Toggle pelan</li></ul></div>
+<div class="ti-c"><b>✨ Efek &amp; animasi</b><ul class="ti-l"><li>Huruf boleh ubah: tebal dan lebar ikut berat</li><li>Palang melentur dan menghentak lantai</li><li>Penanda BMI gelongsor</li></ul></div>
+<div class="ti-c"><b>⚙️ Fungsi JavaScript</b><ul class="ti-l"><li>Tambah plat, tahan untuk angkat, kira ulangan</li><li>Countdown promo</li><li>Jadual kelas ikut hari + tempah tempat</li><li>Kalkulator BMI</li><li>Pilih keahlian (WhatsApp)</li></ul></div>
 <div class="ti-c"><b>📊 Prestasi</b><p class="ti-perf"><i style="background:#16a34a"></i>Ringan</p><p style="font-size:13px;color:#94a3b8;margin-top:6px">transform/opacity sahaja, sesuai untuk telefon lama.</p>
 <b style="margin-top:14px">🧱 Teknologi</b><div class="ti-ch"><span>HTML5</span><span>CSS3</span><span>JavaScript (vanilla)</span></div></div>
 </div>
 <div class="ti-g">
-<div class="ti-c"><b>🎨 Teknik CSS dikesan dalam kod</b><div class="ti-ch"><span class="">@keyframes</span><span class="">transition</span><span class="">transform</span><span class="">linear-gradient</span><span class="">clip-path</span><span class="">CSS Grid</span><span class="">Flexbox</span><span class="">clamp()</span><span class="">cubic-bezier</span><span class="">CSS variables</span><span class="">prefers-reduced-motion</span><span class="">@media (responsif)</span></div></div>
-<div class="ti-c"><b>🧩 API / teknik JS dikesan</b><div class="ti-ch"><span class="">IntersectionObserver</span><span class="">setInterval</span><span class="">Date</span><span class="">innerHTML (template string)</span><span class="">classList.toggle</span></div></div>
+<div class="ti-c"><b>🎨 Teknik CSS dikesan dalam kod</b><div class="ti-ch"><span class="">@keyframes</span><span class="">transition</span><span class="">transform</span><span class="">CSS Grid</span><span class="">Flexbox</span><span class="">clamp()</span><span class="">cubic-bezier</span><span class="">CSS variables</span><span class="">prefers-reduced-motion</span><span class="">@media (responsif)</span><span class="">SVG</span></div></div>
+<div class="ti-c"><b>🧩 API / teknik JS dikesan</b><div class="ti-ch"><span class="">requestAnimationFrame</span><span class="">setInterval</span><span class="">setTimeout</span><span class="">matchMedia</span><span class="">Date</span><span class="">Intl (toLocaleString)</span><span class="">innerHTML (template string)</span><span class="">classList.toggle</span><span class="">data-* (dataset)</span></div></div>
 </div>
 <div class="ti-c"><b>🔁 Kalau nak buat guna Tailwind atau Bootstrap</b><div class="ti-sc"><table class="ti-t"><thead><tr><th>Komponen</th><th>Tailwind CSS (kelas)</th><th>Bootstrap 5 (kelas)</th></tr></thead><tbody><tr><td>navbar</td><td><code>flex items-center justify-between h-16</code></td><td><code>.navbar .navbar-expand-lg</code></td></tr><tr><td>tabs</td><td><code>flex gap-2 + state JS sendiri</code></td><td><code>.nav.nav-tabs + data-bs-toggle=&quot;tab&quot;</code></td></tr><tr><td>grid</td><td><code>grid grid-cols-1 md:grid-cols-3 gap-4</code></td><td><code>.row &gt; .col-md-4</code></td></tr><tr><td>card</td><td><code>rounded-2xl bg-white shadow p-6</code></td><td><code>.card &gt; .card-body</code></td></tr><tr><td>form</td><td><code>border rounded-lg px-3 py-2 focus:ring</code></td><td><code>.form-control / .form-select</code></td></tr><tr><td>progress</td><td><code>h-2 rounded-full bg-gray-200 &gt; div</code></td><td><code>.progress &gt; .progress-bar</code></td></tr></tbody></table></div>
 <p style="font-size:12.5px;color:#94a3b8;margin-top:10px">Animasi @keyframes khas tiada dalam Bootstrap — tulis CSS sendiri. Dalam Tailwind, daftar di <code style="color:#a5f3fc">theme.extend.keyframes</code> atau guna <code style="color:#a5f3fc">animate-[nama_1s_ease]</code>.</p></div>

@@ -1833,21 +1833,21 @@
   },
   {
    "fail": "gym",
-   "nama": "Besi Fitness — Gym",
+   "nama": "Besi Fitness — Huruf yang mengangkat besi",
    "kategori": "Perniagaan & Servis",
-   "gaya": "Gelap, lime tebal",
-   "penerangan": "Gym dengan tajuk besar, countdown promo, jadual kelas ikut hari dan kalkulator BMI.",
+   "gaya": "Huruf bergerak, kuning + hitam",
+   "penerangan": "Gym yang hurufnya bertambah berat bila plat ditambah: tahan untuk angkat, jadual kelas ikut ketebalan huruf, kalkulator BMI, jurulatih dan keahlian.",
    "ciri": [
-    "Countdown promo",
-    "Jadual bertab",
+    "Tahan untuk angkat",
+    "Huruf ikut berat",
     "Kalkulator BMI",
-    "Butang potong"
+    "Tempah kelas"
    ],
    "warna": [
-    "#0d0d0d",
-    "#c6ff00",
-    "#ff3d3d",
-    "#f5f5f5"
+    "#ffd800",
+    "#0e0e0e",
+    "#ffffff",
+    "#e3192d"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/gym.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/gym.html",
@@ -1855,21 +1855,21 @@
   },
   {
    "fail": "salon",
-   "nama": "Seri Ayu — Salon & spa",
+   "nama": "Seri Ayu — Salon lukisan garis hidup",
    "kategori": "Perniagaan & Servis",
-   "gaya": "Lembut, merah jambu",
-   "penerangan": "Salon muslimah dengan menu harga, galeri masonry, pilih stylist dan karusel testimoni.",
+   "gaya": "Lukisan garis, sej + anggur",
+   "penerangan": "Salon muslimah dengan lukisan garis: rambut berayun ikut jari, pilih gaya, warna dan panjang, servis dipadankan terus, kemudian tempah juruterapi dan masa.",
    "ciri": [
-    "Menu harga",
-    "Masonry hover",
-    "Pilih stylist (:has)",
-    "Karusel auto"
+    "Rambut berayun",
+    "Tukar gaya dan warna",
+    "Padan servis",
+    "Tempah juruterapi"
    ],
    "warna": [
-    "#fff7f5",
-    "#d9718b",
-    "#3b2a2f",
-    "#f3d9d0"
+    "#dfe6d2",
+    "#5c0f2c",
+    "#fbfcf7",
+    "#e9a23b"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/salon.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/salon.html",
@@ -1987,21 +1987,21 @@
   },
   {
    "fail": "kurier",
-   "nama": "LajuPos — Kurier & jejak",
+   "nama": "LajuPos — Label dan cop kurier",
    "kategori": "Perniagaan & Servis",
-   "gaya": "Biru + oren",
-   "penerangan": "Kurier dengan jejak bungkusan (garis masa status) dan kalkulator kadar ikut berat & zon.",
+   "gaya": "Label cetak, jingga + hitam",
+   "penerangan": "Laman kurier bergaya label penghantaran: taip nombor pada label, cop perjalanan mengetuk satu demi satu, penimbang kadar dan cetak label dengan kod bar sebenar.",
    "ciri": [
-    "Jejak bungkusan",
-    "Garis masa",
-    "Kalkulator kadar",
-    "Van bergerak"
+    "Cop perjalanan",
+    "Kod bar sebenar",
+    "Penimbang kadar",
+    "Cetak label"
    ],
    "warna": [
-    "#f4f6fb",
-    "#1e3a8a",
-    "#ff6a13",
-    "#16a34a"
+    "#ff5a1f",
+    "#ffffff",
+    "#131313",
+    "#1c2fd0"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/kurier.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/kurier.html",
@@ -2317,21 +2317,21 @@
   },
   {
    "fail": "masjid",
-   "nama": "Masjid Al-Hidayah — Komuniti",
+   "nama": "Masjid Al-Hidayah — Langit ikut waktu solat",
    "kategori": "Komuniti & Pendidikan",
-   "gaya": "Hijau + emas, Islamik",
-   "penerangan": "Laman masjid/surau: waktu solat seterusnya dengan kiraan detik, jadual kuliah, makluman, tabung dan kemudahan.",
+   "gaya": "Potongan kertas",
+   "penerangan": "Laman masjid bergaya potongan kertas: langit, matahari dan lampu berubah ikut waktu solat JAKIM sebenar, seret matahari untuk lihat waktu lain, kuliah, makluman dan tabung bata demi bata.",
    "ciri": [
-    "Waktu solat",
-    "Kubah SVG dilukis",
-    "Jadual kuliah",
-    "Tabung"
+    "Langit ikut waktu",
+    "Waktu solat JAKIM",
+    "Tabung bata demi bata",
+    "Jadual kuliah"
    ],
    "warna": [
-    "#0e5a46",
-    "#c8a24a",
-    "#faf6ec",
-    "#167a5f"
+    "#ffffff",
+    "#0d6a6b",
+    "#ffc145",
+    "#10273a"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/masjid.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/masjid.html",
@@ -2803,21 +2803,21 @@
   },
   {
    "fail": "sis-hr",
-   "nama": "PekerjaKu — Sistem HR",
+   "nama": "PekerjaKu — HR dengan muka jam grafik",
    "kategori": "Sistem & Aplikasi Web",
-   "gaya": "Ungu lembut, kad",
-   "penerangan": "HR ringkas: daftar masuk/keluar, kalendar kehadiran, mohon cuti, kelulusan HR dan slip gaji cetak.",
+   "gaya": "Grafik geometri, hijau + lemon",
+   "penerangan": "Sistem HR untuk telefon: luncur untuk daftar masuk, muka jam menunjukkan waktu kerja, jalur masa setiap hari, mohon cuti, leret kad untuk lulus dan slip gaji cetak.",
    "ciri": [
-    "Daftar masuk",
-    "Kalendar kehadiran",
-    "Mohon & lulus cuti",
+    "Luncur daftar masuk",
+    "Jalur masa harian",
+    "Leret untuk lulus",
     "Slip gaji"
    ],
    "warna": [
-    "#f3f5fb",
-    "#5b5bd6",
-    "#1e9e63",
-    "#1a2036"
+    "#eef2ec",
+    "#0b6b47",
+    "#ffe256",
+    "#ff6f59"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/sis-hr.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/sis-hr.html",
