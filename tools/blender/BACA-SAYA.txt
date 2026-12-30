@@ -19,3 +19,5 @@ t_kuih.py     4 kek dan kuih           mkdir k; W=440 SP=44 python3 t_kuih.py
 t_bunga.py    10 jambangan + 12 bunga  W=440 SP=40 python3 t_bunga.py [nama ...]
 t_kereta.py   kereta luar / dalam      W=1440 SP=60 python3 t_kereta.py luar
 t_futsal.py   arena petang / malam     W=1440 SP=48 python3 t_futsal.py malam
+t_wangi.py    8 botol + kumpulan       FON=young-serif.ttf python3 t_wangi.py semua 960 1200 56 keluaran
+t_mesin.py    6 mesin + barisan        python3 t_mesin.py semua 1120 840 48 keluaran

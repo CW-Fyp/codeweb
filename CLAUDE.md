@@ -399,6 +399,16 @@ Pengguna menghantar 5 video; semuanya dibina semula dengan rekaan dan kod sendir
 - Jangan tulis domain sebenar dalam repo awam ini.
 - Keselamatan: blok `# BEGIN katalog` dalam `.htaccess` laman ditulis oleh skrip (baris cPanel dikekalkan): tiada senarai folder, PHP/ini/fail tersembunyi disekat, HTTPS dipaksa, pengepala keselamatan. Tukar peraturan dalam `cpanel_deploy.sh`, bukan di cPanel.
 
+## v9.63 — Lima laman penuh berbilang halaman (219 templat)
+Maklum balas: demo lama "straightforward" (tekan terus keluar) dan terlalu minimum. Kini setiap satu ialah laman lengkap 14–32 halaman dalam satu fail HTML, dengan laluan `#/halaman/id`, butang Back berfungsi dan data dalam `localStorage`.
+- **Baharu:** `shop-minyak-wangi` (Senjakala, promosi + jualan), `app-muzik` (Gema, penstriman + langganan; muzik dijana Web Audio, tiada fail lagu), `korp-jentera` (Jenteraya, korporat mesin + pembina barisan). **Dibina semula:** `hotel` (The Seraya), `travel` (Jelajah).
+- **Enjin kongsi** (di dalam setiap fail, "Kit kecil"): `H.nama=(id)=>({t:tajuk,h:html,p:pasang})` = halaman; `A.nama` + `data-a`/`data-v` = tindakan; `medan()` borang; `sahkan()`; `bayarHTML()` bayaran CONTOH (ada butang kad ujian, tiada wang bergerak, nombor kad tidak disimpan). Tambah halaman = tambah satu `H.x`.
+- **Gambar:** `templates/aset/{wangi,korporat,hotel,jelajah}`. Botol dan mesin: Blender (`tools/blender/t_wangi.py`, `t_mesin.py`). Foto: Burst dan Wikimedia Commons, lihat `templates/aset/KREDIT.txt`. Foto CC BY-SA WAJIB kekal kreditnya (halaman `#/kredit`).
+- **English:** sumber ditulis dengan tanda dwibahasa, jadi `tools/en_templat.json` → `js[id]` menyimpan baris penuh BM→EN. Ubah teks dalam templat = ubah juga baris itu, kemudian jalankan `en_templat.py`.
+- **Ujian:** `tools/tests/laman_penuh.py` merangkak semua laluan (lebar, h1, gambar, "undefined", baki Melayu dalam EN) dan menjalankan aliran beli, langgan, sebut harga, tempah dan batal. 1,675 semakan.
+- **Rujukan reka bentuk:** Baymard (checkout tanpa akaun, langkah boleh diklik, ringkasan), Syntegon (susunan laman mesin), Spotify web melalui SaaSFrame (rak + bar pemain), SaaSFrame/htmlBurger (jadual harga), panduan laman hotel Hooray/Cloudbeds (bar tempahan melekat).
+- Pengajaran: `<img height>` tanpa `height:auto` meregangkan gambar; `grid-column:span` lebih besar daripada auto-fill mencipta lajur tersirat (lebar 461px di telefon); kelas pendek seperti `.g` dalam footer berlanggar dengan `.bt.g`.
+
 ## v9.62 (30 Dis 2026): lima templat lama dibina semula tanpa 3D
 Permintaan: "jangan asyik guna 3D saja, buat lagi 5 tapi cara lain". Setiap satu guna gaya lukisan sendiri, semuanya SVG/CSS/canvas dalam satu fail, tiada fail aset:
 - `masjid` potongan kertas: langit, bukit dan tingkap dikira daripada minit (`LANGIT`, `BUKIT` dalam skrip), matahari boleh diseret, waktu solat JAKIM kekal (API, proksi PHP, contoh). Tabung = surau daripada bata. Elak bentuk silang pada pintu, tingkap dan ikon.
@@ -427,7 +437,7 @@ Permintaan: pilih ~10 templat yang biasa sahaja dan jadikan cantik, kemas, berfu
 - **`belajar-blender.html`** (`js/belajar-blender.js`): banding cahaya, penulis skrip Blender (`skripBlender()`, semua gabungan diuji dalam bpy 5.3), penyambung rasmi Claude-Blender, kuiz.
 - MCP: jenis baharu `karya` (html penuh + prompt). Ujian: `tools/tests/pameran.py`.
 
-## v9.59 (29 Dis 2026): dua templat operasi untuk telefon (216 templat)
+## v9.59 (29 Dis 2026): dua templat operasi untuk telefon (219 templat)
 - **`templates/ops-job-operasi.html`** (nama katalog: Job Operasi): skrin OS dengan kad kecil `.kad-ops` → papan job. Muka `#os #hari #jadual #jual`. `jobDaripadaDokumen(dok)` = jambatan Jualan → Operasi (satu dokumen = satu job; sebut harga = `tentatif`, tidak boleh dijadualkan sehingga menjadi invois). Status: tentatif, baru, jadual, jalan, sampai, siap. Leret (`geser()`) menolak jika krew, barang, nama penerima atau tandatangan belum lengkap.
 - **`templates/ops-inventori-qr.html`** (Inventori QR): rak isometrik SVG (`iso()`), QR versi 2-M dijana sendiri (kod ≤ 26 aksara), imbas = BarcodeDetector, sandaran `templates/pustaka/jsqr.min.js` (Apache-2.0) untuk iPhone. Semua stok berubah melalui `catat()`. Membaca `ops-job-v1` untuk menanda barang job.
 - Warna kedua-duanya: merah `#df1220`, putih, hitam, kuning `#ffc71f` (pilihan pengguna). Tukar di `:root` sahaja.

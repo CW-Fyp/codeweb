@@ -1,0 +1,12 @@
+KREDIT GAMBAR (templates/aset)
+
+wangi/ (botol, set, lilin, kumpulan) dan korporat/ (mesin, baris): dijana untuk CodeWeb dengan Blender, bebas digunakan.
+wangi/fern, daun, hujan2; korporat/kompleks, jurutera, mesyuarat; hotel/spa, laut, sarapan, karang;
+jelajah/ selain turki, turki2: foto dari Burst (https://burst.shopify.com), lesen Burst.
+
+hotel/kolam, lobi, sofa, perpustakaan, senja, makan, katil, mandi:
+  Amantaka, Luang Prabang, Laos. Foto oleh Basile Morin, CC BY-SA 4.0, melalui Wikimedia Commons. Saiz dikecilkan.
+  https://commons.wikimedia.org/wiki/Category:Amantaka
+jelajah/turki: "Hot air balloon start in Cappadocia 2014" oleh Wolfgang Moroder, CC BY-SA 3.0, Wikimedia Commons. Saiz dikecilkan.
+
+Foto CC BY-SA: kekalkan kredit jika anda menggunakannya. Lebih baik gantikan dengan foto anda sendiri.

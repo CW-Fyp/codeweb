@@ -1,6 +1,6 @@
 {
  "arahan": "Bila pengguna beri pautan mana-mana templat: hasil akhir sebiji macam asal, tukar maklumat sahaja. Lihat GUNA-TEMPLAT.md.",
- "jumlah": 216,
+ "jumlah": 219,
  "templat": [
   {
    "fail": "penuh-pelancongan",
@@ -1456,6 +1456,28 @@
    "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/dashboard-gelap.jpg"
   },
   {
+   "fail": "app-muzik",
+   "nama": "Gema — Penstriman muzik & langganan (laman penuh)",
+   "kategori": "App Mobile",
+   "gaya": "Ungu tua, jingga, kulit album",
+   "penerangan": "Laman muzik seperti aplikasi: album, senarai main, artis, bar pemain, giliran, muat turun WAV, pelan Percuma, Pro dan Ultra, bayaran dan akaun. Muzik dijana dalam pelayar.",
+   "ciri": [
+    "Bar pemain",
+    "Pelan bulanan/tahunan",
+    "Senarai main sendiri",
+    "Muat turun WAV"
+   ],
+   "warna": [
+    "#160e14",
+    "#ff6b4a",
+    "#5b2333",
+    "#fbf1ea"
+   ],
+   "pautan": "https://cw-fyp.github.io/codeweb/templates/app-muzik.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/app-muzik.html",
+   "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/app-muzik.jpg"
+  },
+  {
    "fail": "app-mobile",
    "nama": "Duit Mudah — App kewangan",
    "kategori": "App Mobile",
@@ -1544,6 +1566,28 @@
    "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/agensi.jpg"
   },
   {
+   "fail": "shop-minyak-wangi",
+   "nama": "Senjakala — Promosi & jualan produk (laman penuh)",
+   "kategori": "E-dagang & Kedai",
+   "gaya": "Warna ikut wangi, serif",
+   "penerangan": "Laman jenama produk: kisah syarikat, katalog, halaman produk dengan ukiran nama, kuiz, troli, bayaran 3 langkah, jejak pesanan, jurnal dan hubungi kami.",
+   "ciri": [
+    "Warna ikut waktu",
+    "Ukir nama",
+    "Kuiz wangi",
+    "Jejak pesanan"
+   ],
+   "warna": [
+    "#24130b",
+    "#b16c71",
+    "#88a07e",
+    "#f3ece1"
+   ],
+   "pautan": "https://cw-fyp.github.io/codeweb/templates/shop-minyak-wangi.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/shop-minyak-wangi.html",
+   "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/shop-minyak-wangi.jpg"
+  },
+  {
    "fail": "produk",
    "nama": "Aura Buds Pro — Produk",
    "kategori": "E-dagang & Kedai",
@@ -1609,6 +1653,28 @@
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/restoran.html",
    "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/restoran.jpg",
    "kit_php": "php-kit/restoran/"
+  },
+  {
+   "fail": "korp-jentera",
+   "nama": "Jenteraya — Korporat industri (laman penuh)",
+   "kategori": "Profesional & Korporat",
+   "gaya": "Kelabu studio, jingga, biru gelap",
+   "penerangan": "Laman korporat berbilang halaman untuk syarikat mesin: katalog dan perbandingan, pembina barisan pengeluaran, sebut harga, servis, alat ganti, pelabur, kerjaya, berita dan pejabat.",
+   "ciri": [
+    "Bina barisan mesin",
+    "Banding mesin",
+    "Sebut harga",
+    "Kerjaya + pelabur"
+   ],
+   "warna": [
+    "#0f1f2b",
+    "#ff5a1f",
+    "#eef1f2",
+    "#ffffff"
+   ],
+   "pautan": "https://cw-fyp.github.io/codeweb/templates/korp-jentera.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/korp-jentera.html",
+   "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/korp-jentera.jpg"
   },
   {
    "fail": "korporat",
@@ -1877,21 +1943,21 @@
   },
   {
    "fail": "travel",
-   "nama": "Jelajah — Agensi pelancongan",
+   "nama": "Jelajah — Agensi pelancongan (laman penuh)",
    "kategori": "Perniagaan & Servis",
-   "gaya": "Langit biru, ceria",
-   "penerangan": "Agensi pelancongan dengan langit beranimasi, borang carian, tapis destinasi dan itinerari.",
+   "gaya": "Kuning, biru kobalt, papan perlepasan",
+   "penerangan": "Laman agensi berbilang halaman: papan perlepasan hidup, lapan trip dengan itinerari dan baki tempat duduk, simpanan, tempahan berkumpulan dengan deposit, dan pas perjalanan QR.",
    "ciri": [
-    "Kapal terbang offset-path",
-    "Tapis destinasi",
-    "Accordion itinerari",
-    "Langgan"
+    "Papan perlepasan",
+    "Itinerari harian",
+    "Tempah + deposit",
+    "Pas QR"
    ],
    "warna": [
-    "#e8f4ff",
-    "#0b78d1",
-    "#ffb703",
-    "#0b2340"
+    "#ffcb1f",
+    "#1c3fd1",
+    "#f0482e",
+    "#17161c"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/travel.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/travel.html",
@@ -1899,21 +1965,21 @@
   },
   {
    "fail": "hotel",
-   "nama": "The Seraya — Hotel mewah",
+   "nama": "The Seraya — Hotel mewah (laman penuh)",
    "kategori": "Perniagaan & Servis",
-   "gaya": "Hitam + emas, serif",
-   "penerangan": "Hotel butik mewah dengan widget tempahan (malam × kadar), suite, kemudahan dan lightbox.",
+   "gaya": "Hijau tua, gading, tembaga",
+   "penerangan": "Laman hotel butik berbilang halaman: suite, kalendar harga, pilihan kadar, tambahan, bayaran, urus dan batal tempahan, tempah meja restoran, pengalaman dan galeri.",
    "ciri": [
-    "Widget tempahan",
-    "Ken Burns",
-    "Butang isi emas",
-    "Lightbox"
+    "Kalendar harga",
+    "Tempahan 4 langkah",
+    "Tempah meja",
+    "Urus tempahan"
    ],
    "warna": [
-    "#0d0c0a",
-    "#c9a55a",
-    "#efe6d2",
-    "#16140f"
+    "#1d3228",
+    "#f4efe4",
+    "#c79b57",
+    "#fffcf5"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/hotel.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/hotel.html",

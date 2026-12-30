@@ -82,6 +82,7 @@ echo "== ops"; python3 tools/tests/ops.py || { echo "GAGAL: ops"; GAGAL=1; }
 echo "== pameran"; python3 tools/tests/pameran.py || { echo "GAGAL: pameran"; GAGAL=1; }
 echo "== enam"; python3 tools/tests/enam.py || { echo "GAGAL: enam"; GAGAL=1; }
 echo "== lima"; python3 tools/tests/lima.py || { echo "GAGAL: lima"; GAGAL=1; }
+echo "== laman_penuh"; python3 tools/tests/laman_penuh.py || { echo "GAGAL: laman_penuh"; GAGAL=1; }
 echo "== kristal_chalet"; python3 tools/tests/kristal_chalet.py || { echo "GAGAL: kristal_chalet"; GAGAL=1; }
 echo "== php_sistem"; python3 tools/tests/php_sistem_test.py > "$T/php.txt" 2>&1; cat "$T/php.txt" | cut -c1-200 | tail -15
 grep -qE "GAGAL|Traceback" "$T/php.txt" && { echo "GAGAL: php_sistem"; GAGAL=1; }
