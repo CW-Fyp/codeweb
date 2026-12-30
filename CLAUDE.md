@@ -399,6 +399,16 @@ Pengguna menghantar 5 video; semuanya dibina semula dengan rekaan dan kod sendir
 - Jangan tulis domain sebenar dalam repo awam ini.
 - Keselamatan: blok `# BEGIN katalog` dalam `.htaccess` laman ditulis oleh skrip (baris cPanel dikekalkan): tiada senarai folder, PHP/ini/fail tersembunyi disekat, HTTPS dipaksa, pengepala keselamatan. Tukar peraturan dalam `cpanel_deploy.sh`, bukan di cPanel.
 
+## v9.61 (30 Dis 2026): enam templat lama dibina semula dengan gambar 3D
+Permintaan: pilih ~10 templat yang biasa sahaja dan jadikan cantik, kemas, berfungsi penuh dan hidup (ujian pertama; sedikit pun boleh). Enam siap; calon pusingan seterusnya: `kurier`, `salon`, `sis-hr`, `masjid`.
+- **Idea setiap satu** (id dan nama fail kekal, semua fungsi lama kekal): `biz-gerai-menu-qr` meja makan 3D berpusing + QR meja sebenar; `sis-pos` resit keluar dari mesin semasa mengira + ketik not RM (blok SQL-FAB kekal); `shop-kedai-bunga` susun jambangan (ketik, seret, buang); `bengkel` kereta tembus pandang (clip-path dua gambar) + nombor plat + kad kerja; `biz-futsal-sewa` arena senja ke malam ikut jam, ketik gelanggang; `kek` kek Three.js (`pustaka/three-3d.min.js`), potongan menunjukkan perisa, tiup lilin.
+- **Aset**: `templates/aset/{makan,bunga,bengkel,futsal}/*.webp` (~1.5 MB jumlah, 5-145 KB satu). Dirujuk `../templates/aset/...` supaya `templates-en` guna fail sama. Skrip kecil dalam `<head>` menukar gambar yang gagal kepada `https://kataloghtml.unisoc.cc/templates/aset/...`, jadi kod yang disalin (termasuk melalui MCP) tetap ada gambar.
+- **Jana semula aset**: `tools/blender/t_*.py` (bpy 5.x, `W=` lebar, `SP=` sampel; perlu `sama.py` dalam folder sama). `makan.py` memotong bayang yang mencecah tepi (fungsi `kemas`).
+- **QR** dalam templat: fungsi `qr(teks)` versi 1-5 aras L, sehingga 106 aksara, disahkan dengan pembaca OpenCV.
+- **English**: `tools/en_templat.json` -> `khas` (teks HTML) dan `js` (rentetan skrip) bagi enam id ini; `dinamik` kosong. Jika teks templat diubah, ubah pasangan `js` juga.
+- Ujian baharu: `tools/tests/enam.py` (390, 1280 dan 360 English).
+- Pengajaran: (1) elemen lebih lebar dari skrin di telefon membesarkan `innerWidth`, jadi semak `innerWidth == 390`, bukan hanya `scrollWidth - innerWidth`; guna `overflow:clip` pada seksyen. (2) Bar melekat di bawah mesti sembunyi bila borang yang dituju sudah nampak, jika tidak ia menutup butang. (3) Blender: bahan dicipta selepas `baru()`; ikosfera berkongsi mesh jauh lebih pantas daripada `bpy.ops` beratus kali.
+
 ## v9.60 (30 Dis 2026): Pameran 3D (13 karya) dan Belajar Blender
 - **`pameran.html`** (`css/pameran.css`, `js/pameran.js`): galeri gelap, dua warna (hitam hutan + mangga), sama dalam kedua-dua tema. Kad dijana oleh `tools/pameran.py` di antara `<!--KARYA-->`. Jalur "Masuk bilik gelap" di laman utama.
 - **`pameran/<id>.html`** DIJANA. Sumber: `tools/pameran/<id>.karya` (meta, gaya, badan, js), senarai + prompt `senarai.py`, English `en.json`. Tambah karya: satu `.karya`, satu entri, kemudian `python3 tools/pameran.py`, `python3 tools/pameran/rakam.py klip <id>`, dan `pameran.py` sekali lagi. Bahagian `<!--cw-->` dibuang daripada kod yang disalin dan ZIP.

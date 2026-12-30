@@ -3,7 +3,7 @@ from mathutils import Vector, noise
 def baru(seed=1):
     bpy.ops.wm.read_factory_settings(use_empty=True); random.seed(seed); return bpy.context.scene
 def lin(h): 
-    h=h.lstrip('#'); return tuple(((int(h[i:i+2],16)/255+.055)/1.055)**2.4 if int(h[i:i+2],16)>10 else int(h[i:i+2],16)/255/12.92 for i in(0,2,4))
+    h=h.lstrip('#'); h=h if len(h)==6 else ''.join(x*2 for x in h); return tuple(((int(h[i:i+2],16)/255+.055)/1.055)**2.4 if int(h[i:i+2],16)>10 else int(h[i:i+2],16)/255/12.92 for i in(0,2,4))
 def mat(n,c,r=.6,m=0,e=0,t=0,ior=1.45,coat=0,**k):
     x=bpy.data.materials.new(n); x.use_nodes=True; b=next(q for q in x.node_tree.nodes if q.type=='BSDF_PRINCIPLED')
     c=lin(c) if isinstance(c,str) else c

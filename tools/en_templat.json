@@ -15483,7 +15483,35 @@
 "Tinggal #, minimum #": "# left, minimum #",
 "minimum #, penuh #": "minimum #, full #",
 "# jenis barang. # perlu ditambah.": "# item types. # need topping up.",
-"# jenis barang. Semua cukup.": "# item types. All stocked."
+"# jenis barang. Semua cukup.": "# item types. All stocked.",
+"Meja makan 3D berpusing (leret, momentum, snap)": "Spinning 3D dining table (swipe, momentum, snap)",
+"Lauk terbang ke dulang (WAAPI)": "Dishes fly to the tray (WAAPI)",
+"Menu + dulang dengan nombor meja": "Menu + tray with table number",
+"QR meja sebenar (boleh diimbas dan dicetak)": "Real table QR (scannable and printable)",
+"Baris resit dicetak satu-satu": "Receipt lines print one by one",
+"Resit koyak bila dibayar": "Receipt tears off when paid",
+"Bayaran tunai (ketik not RM), QR dan kad": "Cash (tap RM notes), QR and card payment",
+"Baki dipecah ikut not": "Change split by note",
+"Laporan harian (localStorage)": "Daily report (localStorage)",
+"Bunga berputar masuk dan gugur": "Flowers spin in and fall out",
+"Jambangan berayun perlahan": "Bouquet sways slowly",
+"Seret dan lepas (pointer)": "Drag and drop (pointer)",
+"Susun jambangan sendiri, harga dikira terus": "Arrange your own bouquet, price updates live",
+"ada SVG/@property/banyak animasi serentak; dijeda bila luar skrin.": "has SVG/@property/many simultaneous animations; paused when off screen.",
+"Bilah tembus pandang (clip-path)": "See-through blade (clip-path)",
+"Titik servis berdenyut": "Pulsing service dots",
+"Kad kerja jatuh berayun": "Job card drops and swings",
+"Seret untuk lihat dalam kereta": "Drag to see inside the car",
+"Kalkulator anggaran (titik atau senarai × saiz enjin)": "Estimate calculator (dots or list × engine size)",
+"Kad kerja + WhatsApp": "Job card + WhatsApp",
+"Arena bertukar senja ke malam (opacity)": "Arena turns from dusk to night (opacity)",
+"Pemain masuk formasi": "Players move into formation",
+"Tempah pada gambar 3 gelanggang": "Book on a picture of 3 courts",
+"Kalkulator bahagi kos + salin mesej": "Cost splitter + copy message",
+"Kek 3D Three.js boleh dipusing": "3D Three.js cake you can spin",
+"Tingkat naik dan turun": "Tiers rise and fall",
+"Api lilin dan asap": "Candle flames and smoke",
+"Warna laman ikut perisa": "Page colour follows the flavour"
 },
 "dinamik": {
 "acara": [
@@ -19080,586 +19108,9 @@
 "RM 4,854.00",
 "RM 4,856.00"
 ],
-"bengkel": [
-"TORKA",
-"AUTO",
-"Anggaran",
-"Tempah",
-"Proses",
-"Tempah slot",
-"Servis kereta",
-"tanpa",
-"drama.",
-"Harga telus sebelum kerja bermula, alat ganti tulen, dan waranti 6 bulan. Semak anggaran anda dalam 10 saat.",
-"⚙️ Kira anggaran",
-"kereta diservis",
-"purata ulasan",
-"45 min",
-"servis asas",
-"KALKULATOR",
-"Anggaran servis",
-"🛢️ Tukar minyak hitam",
-"RM120",
-"🧰 Penapis udara",
-"RM45",
-"🛞 Penjajaran tayar",
-"RM60",
-"🔋 Bateri baharu",
-"RM260",
-"🧊 Servis aircond",
-"RM150",
-"🛑 Pad brek depan",
-"RM180",
-"💡 Lampu & elektrik",
-"RM80",
-"🧽 Cuci enjin",
-"RM40",
-"Saiz enjin",
-"Bawah 1.5L",
-"Atas 2.0L",
-"Pilih servis di sebelah",
-"RM 0",
-"*Termasuk upah. Harga akhir selepas pemeriksaan.",
-"JADUAL",
-"Kha",
-"Jum",
-"Sab",
-"Ahd",
-"Isn",
-"Sel",
-"Rab",
-"Sahkan tempahan",
-"CARA KAMI",
-"Proses 4 langkah",
-"Daftar",
-"Tempah online atau datang terus.",
-"Periksa",
-"Laporan foto dihantar ke WhatsApp.",
-"Baiki",
-"Hanya selepas anda setuju harga.",
-"Ambil",
-"Kereta dicuci percuma.",
-"© 2026 Torka Auto (rekaan) · Templat Bengkel / Servis",
-"🔍 UNTUK BELAJAR",
-"Apa yang digunakan dalam templat ini",
-"Fail:",
-"bengkel.html",
-"· satu fail (HTML + CSS + JS) ·",
-"11 KB",
-"@keyframes · tiada library / CDN · jenama & data rekaan",
-"✨ Efek & animasi",
-"Pita amaran bergerak",
-"Gear berputar",
-"Kad pilih servis (:has)",
-"Jumlah tween (rAF)",
-"Proses bernombor (CSS counter)",
-"⚙️ Fungsi JavaScript",
-"Kalkulator anggaran (checkbox × saiz enjin)",
-"Pilih hari & slot masa",
-"📊 Prestasi",
-"Ringan",
-"transform/opacity sahaja, sesuai untuk telefon lama.",
-"🧱 Teknologi",
-"HTML5",
-"CSS3",
-"JavaScript (vanilla)",
-"🎨 Teknik CSS dikesan dalam kod",
-"@keyframes",
-"transition",
-"transform",
-"linear-gradient",
-":has()",
-"position: sticky",
-"CSS Grid",
-"Flexbox",
-"clamp()",
-"aspect-ratio",
-"CSS counter",
-"CSS variables",
-"prefers-reduced-motion",
-"@media (responsif)",
-"SVG",
-"🧩 API / teknik JS dikesan",
-"IntersectionObserver",
-"requestAnimationFrame",
-"Date",
-"innerHTML (template string)",
-"data-* (dataset)",
-"🔁 Kalau nak buat guna Tailwind atau Bootstrap",
-"Komponen",
-"Tailwind CSS (kelas)",
-"Bootstrap 5 (kelas)",
-"navbar",
-"flex items-center justify-between h-16",
-".navbar .navbar-expand-lg",
-"grid",
-"grid grid-cols-1 md:grid-cols-3 gap-4",
-".row > .col-md-4",
-"card",
-"rounded-2xl bg-white shadow p-6",
-".card > .card-body",
-"form",
-"border rounded-lg px-3 py-2 focus:ring",
-".form-control / .form-select",
-"list",
-"space-y-3 divide-y",
-".list-group",
-"button-group",
-"inline-flex rounded-lg overflow-hidden",
-".btn-group",
-"Animasi @keyframes khas tiada dalam Bootstrap — tulis CSS sendiri. Dalam Tailwind, daftar di",
-"theme.extend.keyframes",
-"atau guna",
-"animate-[nama_1s_ease]",
-"🧩 Salin seksyen untuk guna dalam projek sendiri",
-"Tekan \"Mod salin\": setiap seksyen ditanda dan dapat butang",
-"📋 Salin HTML+CSS",
-": HTML seksyen itu bersama CSS yang",
-"hanya",
-"dipakai olehnya (termasuk @media & @keyframes berkaitan). Butang",
-"⚙️ JS",
-"pula menyalin JS yang berkaitan seksyen itu sahaja (dipilih automatik, dengan amaran jika ia perlukan elemen lain).",
-"🧩 Hidupkan mod salin",
-"Salin semua CSS",
-"Salin semua JS",
-"← Semua templat",
-"Katalog efek",
-"Pustaka animasi",
-"Lihat kod sumber ↗",
-"Torka Auto — Bengkel Kereta (Templat)",
-"Tukar minyak hitam",
-"RM 120",
-"RM 1",
-"Penapis udara",
-"RM 45",
-"RM 122",
-"Penjajaran tayar",
-"RM 60",
-"RM 166",
-"Bateri baharu",
-"RM 260",
-"RM 228",
-"Servis aircond",
-"RM 150",
-"RM 486",
-"Pad brek depan",
-"RM 180",
-"RM 636",
-"Lampu & elektrik",
-"RM 80",
-"RM 816",
-"Cuci enjin",
-"RM 40",
-"RM 895",
-"RM 935",
-"RM 144",
-"RM 54",
-"RM 72",
-"RM 312",
-"RM 216",
-"RM 96",
-"RM 48",
-"RM 174",
-"RM 65",
-"RM 87",
-"RM 377",
-"RM 218",
-"RM 261",
-"RM 116",
-"RM 58",
-"RM 1122",
-"RM 1123",
-"RM 1132",
-"RM 1142",
-"RM 1152",
-"RM 1162",
-"RM 1171",
-"⚠️ Pilih masa dahulu.",
-"nav",
-"header.hero",
-"RM 1191",
-"section#anggar.w",
-"section#tempah.w",
-"section#proses.w",
-"footer",
-"🧩 Mod salin · 6 seksyen",
-"Salin CSS",
-"Salin JS",
-"Salin semua",
-"✕ Keluar",
-"Salin JS yang berkaitan seksyen ini",
-"✅ CSS templat disalin",
-"RM 1210",
-"✅ JS templat disalin",
-"RM 1356",
-"✅ HTML + CSS nav disalin",
-"ℹ️ Seksyen ini tiada JS khusus (CSS sahaja)",
-"✅ HTML + CSS header.hero disalin",
-"✅ HTML + CSS section#anggar.w disalin",
-"✅ JS seksyen section#anggar.w disalin (12 baris)",
-"✅ HTML + CSS section#tempah.w disalin",
-"✅ JS seksyen section#tempah.w disalin (12 baris)",
-"✅ HTML + CSS section#proses.w disalin",
-"✅ HTML + CSS footer disalin",
-"✅ Semua seksyen + CSS + JS disalin"
-],
-"biz-futsal-sewa": [
-"Arena Futsal 7",
-"Tempah",
-"Bahagi kos",
-"Soalan lazim",
-"Tempah gelanggang",
-"Gelanggang sedia,",
-"kumpul pasukan",
-"Tempah slot per jam, lihat siapa sudah tempah dan bahagi kos sama rata.",
-"3 gelanggang",
-"Lampu LED",
-"Kafe",
-"Hijau = pilih. Harga puncak selepas 6 petang dan hujung minggu.",
-"Tarikh",
-"Isn",
-"Sel",
-"Rab",
-"Kha",
-"Jum",
-"Sab",
-"Ahd",
-"RM60",
-"Penuh",
-"RM75",
-"RM70",
-"RM85",
-"Tempahan anda",
-"Pilih slot di atas.",
-"Nama",
-"Tempah melalui WhatsApp",
-"Slot \"Penuh\" ialah contoh rawak mengikut tarikh.",
-"Masukkan jumlah tempahan dan bilangan pemain.",
-"Jumlah tempahan (RM)",
-"Pemain",
-"10 orang",
-"Sewa bola/jersi (RM)",
-"Setiap pemain bayar",
-"RM16",
-"Jumlah RM160 dibahagi 10 pemain",
-"Adakah perlu bayar pendahuluan?",
-"Ya, 50% untuk mengesahkan tempahan (contoh).",
-"Bolehkah batalkan?",
-"Batal 24 jam awal untuk bayaran balik penuh.",
-"Kasut apa dibenarkan?",
-"Kasut futsal sol getah, bukan kasut berstud.",
-"Arena Futsal 7 (templat, semua maklumat rekaan)",
-"Dibina dengan HTML, CSS dan JavaScript biasa.",
-"🔍 UNTUK BELAJAR",
-"Apa yang digunakan dalam templat ini",
-"Fail:",
-"biz-futsal-sewa.html",
-"· satu fail (HTML + CSS + JS) ·",
-"17 KB",
-"@keyframes · tiada library / CDN · jenama & data rekaan",
-"✨ Efek & animasi",
-"⚙️ Fungsi JavaScript",
-"Grid slot 7 hari, harga puncak",
-"Slot penuh dijana ikut tarikh",
-"Kalkulator bahagi kos",
-"Tema gelap",
-"📊 Prestasi",
-"Ringan",
-"transform/opacity sahaja, sesuai untuk telefon lama.",
-"🧱 Teknologi",
-"HTML5",
-"CSS3",
-"JavaScript (vanilla)",
-"🎨 Teknik CSS dikesan dalam kod",
-"@keyframes",
-"transition",
-"transform",
-"linear-gradient",
-"scroll-snap",
-"position: sticky",
-"CSS Grid",
-"Flexbox",
-"clamp()",
-"aspect-ratio",
-"backdrop-filter ⚠️",
-"CSS counter",
-"CSS variables",
-"prefers-reduced-motion",
-"@media (responsif)",
-"<details>",
-"🧩 API / teknik JS dikesan",
-"IntersectionObserver",
-"Date",
-"innerHTML (template string)",
-"classList.toggle",
-"data-* (dataset)",
-"🔁 Kalau nak buat guna Tailwind atau Bootstrap",
-"Komponen",
-"Tailwind CSS (kelas)",
-"Bootstrap 5 (kelas)",
-"table",
-"w-full text-left divide-y",
-".table .table-hover",
-"form",
-"border rounded-lg px-3 py-2 focus:ring",
-".form-control / .form-select",
-"badge",
-"rounded-full px-2 text-xs",
-".badge .rounded-pill",
-"Animasi @keyframes khas tiada dalam Bootstrap — tulis CSS sendiri. Dalam Tailwind, daftar di",
-"theme.extend.keyframes",
-"atau guna",
-"animate-[nama_1s_ease]",
-"🧩 Salin seksyen untuk guna dalam projek sendiri",
-"Tekan \"Mod salin\": setiap seksyen ditanda dan dapat butang",
-"📋 Salin HTML+CSS",
-": HTML seksyen itu bersama CSS yang",
-"hanya",
-"dipakai olehnya (termasuk @media & @keyframes berkaitan). Butang",
-"⚙️ JS",
-"pula menyalin JS yang berkaitan seksyen itu sahaja (dipilih automatik, dengan amaran jika ia perlukan elemen lain).",
-"🧩 Hidupkan mod salin",
-"Salin semua CSS",
-"Salin semua JS",
-"← Semua templat",
-"Katalog efek",
-"Pustaka animasi",
-"Lihat kod sumber ↗",
-"Menu",
-"Pilih slot",
-"Nama anda",
-"Arena Futsal 7 — Tempahan Gelanggang (Templat)",
-"2026-12-23 · Isn · 18:00",
-"Jumlah",
-"nav.top",
-"header.hero",
-"section#tempah",
-"section#kos.alt",
-"section#faq",
-"footer.ft",
-"🧩 Mod salin · 6 seksyen",
-"Salin CSS",
-"Salin JS",
-"Salin semua",
-"✕ Keluar",
-"Salin JS yang berkaitan seksyen ini",
-"✅ CSS templat disalin",
-"✅ JS templat disalin",
-"✅ HTML + CSS nav.top disalin",
-"✅ JS seksyen nav.top disalin (1 baris)",
-"✅ HTML + CSS header.hero disalin",
-"ℹ️ Seksyen ini tiada JS khusus (CSS sahaja)",
-"✅ HTML + CSS section#tempah disalin",
-"✅ JS seksyen section#tempah disalin (13 baris)",
-"✅ HTML + CSS section#kos.alt disalin",
-"✅ JS seksyen section#kos.alt disalin (2 baris)",
-"✅ HTML + CSS section#faq disalin",
-"✅ HTML + CSS footer.ft disalin",
-"✅ JS seksyen footer.ft disalin (2 baris)",
-"✅ Semua seksyen + CSS + JS disalin"
-],
-"biz-gerai-menu-qr": [
-"Gerai Mak Jah",
-"Menu",
-"QR meja",
-"Waktu",
-"Lihat menu",
-"Imbas, pilih,",
-"makan",
-"Menu digital untuk gerai: pelanggan imbas QR di meja dan hantar pesanan terus ke dapur.",
-"Tanpa app",
-"Nombor meja",
-"Halal",
-"Tambah item, masukkan nombor meja, hantar ke dapur.",
-"Semua",
-"Makanan",
-"Minuman",
-"Pencuci mulut",
-"Mi Kuah Special",
-"Telur & daging",
-"RM9",
-"Nasi Lemak Ayam",
-"Sambal pedas",
-"RM8",
-"Roti Canai (2)",
-"Dengan dal",
-"RM4",
-"Laksa Penang",
-"Asam pedas",
-"Kuey Teow Goreng",
-"Udang & taugeh",
-"Teh Tarik",
-"Panas / sejuk",
-"RM3",
-"Sirap Bandung",
-"Segar",
-"Milo Ais",
-"Cair",
-"Cendol",
-"Gula Melaka",
-"RM5",
-"Pisang Goreng (5)",
-"Rangup",
-"Jana QR untuk setiap meja",
-"Setiap meja ada kod sendiri yang membuka menu dengan nombor meja. QR di bawah ialah corak hiasan; sambungkan ke penjana QR sebenar untuk guna sebenar.",
-"Bilangan meja",
-"Meja 1",
-"?meja=1",
-"Meja 2",
-"?meja=2",
-"Meja 3",
-"?meja=3",
-"Meja 4",
-"?meja=4",
-"Meja 5",
-"?meja=5",
-"Meja 6",
-"?meja=6",
-"Cetak semua",
-"Waktu & lokasi",
-"Dibuka sekarang",
-"Hari",
-"Isnin",
-"7:00 pagi – 3:00 petang",
-"Selasa",
-"Rabu",
-"Khamis",
-"Jumaat",
-"7:00 pagi – 12:00 tengah hari",
-"Sabtu",
-"Ahad",
-"Tutup",
-"Lokasi",
-"Lorong 3, Pasar Pagi (alamat contoh)",
-"Gerai Mak Jah (templat, semua maklumat rekaan)",
-"Dibina dengan HTML, CSS dan JavaScript biasa.",
-"Lihat pesanan",
-"Pesanan anda",
-"Jumlah",
-"Nama",
-"Catatan",
-"Hantar melalui WhatsApp",
-"Salin pesanan",
-"Demo: nombor WhatsApp ialah contoh. Tukar pemalar WA dalam skrip.",
-"🔍 UNTUK BELAJAR",
-"Apa yang digunakan dalam templat ini",
-"Fail:",
-"biz-gerai-menu-qr.html",
-"· satu fail (HTML + CSS + JS) ·",
-"20 KB",
-"@keyframes · tiada library / CDN · jenama & data rekaan",
-"✨ Efek & animasi",
-"Status buka berdenyut",
-"⚙️ Fungsi JavaScript",
-"Menu + troli dengan nombor meja",
-"QR meja SVG boleh cetak",
-"Status buka ikut jam",
-"📊 Prestasi",
-"Ringan",
-"transform/opacity sahaja, sesuai untuk telefon lama.",
-"🧱 Teknologi",
-"HTML5",
-"CSS3",
-"JavaScript (vanilla)",
-"🎨 Teknik CSS dikesan dalam kod",
-"@keyframes",
-"transition",
-"transform",
-"linear-gradient",
-"scroll-snap",
-"position: sticky",
-"CSS Grid",
-"Flexbox",
-"clamp()",
-"aspect-ratio",
-"backdrop-filter ⚠️",
-"CSS counter",
-"CSS variables",
-"prefers-reduced-motion",
-"@media print",
-"@media (responsif)",
-"SVG",
-"🧩 API / teknik JS dikesan",
-"IntersectionObserver",
-"setInterval",
-"setTimeout",
-"Clipboard API",
-"Date",
-"innerHTML (template string)",
-"classList.toggle",
-"data-* (dataset)",
-"🔁 Kalau nak buat guna Tailwind atau Bootstrap",
-"Komponen",
-"Tailwind CSS (kelas)",
-"Bootstrap 5 (kelas)",
-"grid",
-"grid grid-cols-1 md:grid-cols-3 gap-4",
-".row > .col-md-4",
-"card",
-"rounded-2xl bg-white shadow p-6",
-".card > .card-body",
-"Animasi @keyframes khas tiada dalam Bootstrap — tulis CSS sendiri. Dalam Tailwind, daftar di",
-"theme.extend.keyframes",
-"atau guna",
-"animate-[nama_1s_ease]",
-"🧩 Salin seksyen untuk guna dalam projek sendiri",
-"Tekan \"Mod salin\": setiap seksyen ditanda dan dapat butang",
-"📋 Salin HTML+CSS",
-": HTML seksyen itu bersama CSS yang",
-"hanya",
-"dipakai olehnya (termasuk @media & @keyframes berkaitan). Butang",
-"⚙️ JS",
-"pula menyalin JS yang berkaitan seksyen itu sahaja (dipilih automatik, dengan amaran jika ia perlukan elemen lain).",
-"🧩 Hidupkan mod salin",
-"Salin semua CSS",
-"Salin semua JS",
-"← Semua templat",
-"Katalog efek",
-"Pustaka animasi",
-"Lihat kod sumber ↗",
-"Cari",
-"Kurang",
-"Tambah",
-"QR meja 1",
-"QR meja 2",
-"QR meja 3",
-"QR meja 4",
-"QR meja 5",
-"QR meja 6",
-"Cari…",
-"Nama anda",
-"Nombor meja & permintaan khas (cth: kurang pedas)",
-"Gerai Mak Jah — Menu QR & Pesanan Meja (Templat)",
-"RM0",
-"nav.top",
-"header.hero",
-"section#menu",
-"section#qr.alt",
-"section#jam",
-"footer.ft",
-"🧩 Mod salin · 6 seksyen",
-"Salin CSS",
-"Salin JS",
-"Salin semua",
-"✕ Keluar",
-"Salin JS yang berkaitan seksyen ini",
-"✅ CSS templat disalin",
-"✅ JS templat disalin",
-"✅ HTML + CSS nav.top disalin",
-"✅ JS seksyen nav.top disalin (1 baris)",
-"✅ HTML + CSS header.hero disalin",
-"ℹ️ Seksyen ini tiada JS khusus (CSS sahaja)",
-"0 item · RM0",
-"✅ HTML + CSS section#menu disalin",
-"✅ JS seksyen section#menu disalin (22 baris)",
-"✅ HTML + CSS section#qr.alt disalin",
-"✅ JS seksyen section#qr.alt disalin (3 baris)",
-"✅ HTML + CSS section#jam disalin",
-"✅ JS seksyen section#jam disalin (3 baris)",
-"✅ HTML + CSS footer.ft disalin",
-"✅ JS seksyen footer.ft disalin (3 baris)",
-"✅ Semua seksyen + CSS + JS disalin"
-],
+"bengkel": [],
+"biz-futsal-sewa": [],
+"biz-gerai-menu-qr": [],
 "biz-katering": [
 "🍛 Sajian Seri Katering",
 "Pakej",
@@ -27492,215 +26943,7 @@
 "50% siap (2/4)",
 "67% siap (2/3)"
 ],
-"kek": [
-"Dapur Manis",
-"Menu",
-"Reka kek",
-"Cara tempah",
-"🎂 Tempah",
-"Kek rumah yang",
-"dibuat dengan kasih",
-"Kek hari jadi, kek kahwin & pencuci mulut. Bahan segar, kurang manis, penghantaran sekitar Lembah Klang.",
-"Reka kek anda →",
-"Lihat menu",
-"Menu kegemaran",
-"Siap untuk diambil hari ini",
-"Kek Red Velvet",
-"Krim keju · 1 kg",
-"RM 95",
-"Kek Coklat Moist",
-"Ganache · 1 kg",
-"RM 85",
-"Cupcake (12 biji)",
-"Pelbagai perisa",
-"RM 48",
-"Tart Nenas",
-"Balang 50 biji",
-"RM 55",
-"🎨 Reka kek anda sendiri",
-"Pilih saiz, perisa dan hiasan. Pratonton berubah serta-merta, kemudian hantar pesanan terus ke WhatsApp.",
-"Selamat Hari Jadi",
-"1. Saiz",
-"1 tingkat · 1kg",
-"2 tingkat · 2.5kg",
-"3 tingkat · 4kg",
-"2. Perisa",
-"Vanila",
-"Coklat",
-"Red velvet",
-"Pandan",
-"3. Krim",
-"Putih",
-"Merah jambu",
-"Biru",
-"4. Hiasan atas",
-"🍓 Strawberi",
-"🕯️ Lilin",
-"🌸 Bunga",
-"⭐ Bintang",
-"5. Tulisan & tarikh",
-"Saiz",
-"Perisa",
-"Vanila · krim putih",
-"Hiasan",
-"Anggaran",
-"RM 80",
-"💬 Hantar pesanan ke WhatsApp",
-"Tempah sekurang-kurangnya 3 hari awal. Nombor WhatsApp dalam templat ini rekaan.",
-"Mudah, 4 langkah",
-"Reka",
-"Pilih saiz, perisa & hiasan.",
-"WhatsApp",
-"Mesej pesanan dijana automatik.",
-"Deposit",
-"Bayar 50% untuk sahkan.",
-"Ambil / hantar",
-"Kek segar pada hari anda.",
-"Kata pelanggan",
-"⭐ 4.9 daripada 600+ ulasan (contoh)",
-"\"Kek pandan paling lembut pernah saya rasa. Anak-anak habiskan!\"",
-"— Puan Zura",
-"\"Tempah 3 tingkat untuk majlis tunang, cantik macam gambar.\"",
-"— Aiman",
-"\"Tak terlalu manis. Penghantaran tepat masa.\"",
-"— Mei Ling",
-"© 2026 Dapur Manis (kedai rekaan) · Templat Kedai Kek / Tempahan",
-"🔍 UNTUK BELAJAR",
-"Apa yang digunakan dalam templat ini",
-"Fail:",
-"kek.html",
-"· satu fail (HTML + CSS + JS) ·",
-"15 KB",
-"@keyframes · tiada library / CDN · jenama & data rekaan",
-"✨ Efek & animasi",
-"Kek terapung + kilauan",
-"Gelombang SVG/CSS",
-"Kad menu condong bila hover",
-"Pratonton kek SVG bertukar warna",
-"Tingkat kek muncul (scale)",
-"⚙️ Fungsi JavaScript",
-"Pembina kek (saiz, perisa, krim, hiasan, tulisan)",
-"Kira harga automatik",
-"Jana mesej & buka WhatsApp (wa.me)",
-"Tarikh minimum 3 hari",
-"📊 Prestasi",
-"Ringan",
-"transform/opacity sahaja, sesuai untuk telefon lama.",
-"🧱 Teknologi",
-"HTML5",
-"CSS3",
-"JavaScript (vanilla)",
-"🎨 Teknik CSS dikesan dalam kod",
-"@keyframes",
-"transition",
-"transform",
-"radial-gradient",
-"position: sticky",
-"CSS Grid",
-"Flexbox",
-"clamp()",
-"aspect-ratio",
-"CSS counter",
-"cubic-bezier",
-"CSS variables",
-"prefers-reduced-motion",
-"@media (responsif)",
-"SVG",
-"🧩 API / teknik JS dikesan",
-"IntersectionObserver",
-"Date",
-"Intl (toLocaleString)",
-"form submit",
-"innerHTML (template string)",
-"data-* (dataset)",
-"🔁 Kalau nak buat guna Tailwind atau Bootstrap",
-"Komponen",
-"Tailwind CSS (kelas)",
-"Bootstrap 5 (kelas)",
-"navbar",
-"flex items-center justify-between h-16",
-".navbar .navbar-expand-lg",
-"grid",
-"grid grid-cols-1 md:grid-cols-3 gap-4",
-".row > .col-md-4",
-"card",
-"rounded-2xl bg-white shadow p-6",
-".card > .card-body",
-"form",
-"border rounded-lg px-3 py-2 focus:ring",
-".form-control / .form-select",
-"button-group",
-"inline-flex rounded-lg overflow-hidden",
-".btn-group",
-"button",
-"px-4 py-2 rounded-lg hover:-translate-y-0.5 transition",
-".btn .btn-primary",
-"Animasi @keyframes khas tiada dalam Bootstrap — tulis CSS sendiri. Dalam Tailwind, daftar di",
-"theme.extend.keyframes",
-"atau guna",
-"animate-[nama_1s_ease]",
-"🧩 Salin seksyen untuk guna dalam projek sendiri",
-"Tekan \"Mod salin\": setiap seksyen ditanda dan dapat butang",
-"📋 Salin HTML+CSS",
-": HTML seksyen itu bersama CSS yang",
-"hanya",
-"dipakai olehnya (termasuk @media & @keyframes berkaitan). Butang",
-"⚙️ JS",
-"pula menyalin JS yang berkaitan seksyen itu sahaja (dipilih automatik, dengan amaran jika ia perlukan elemen lain).",
-"🧩 Hidupkan mod salin",
-"Salin semua CSS",
-"Salin semua JS",
-"← Semua templat",
-"Katalog efek",
-"Pustaka animasi",
-"Lihat kod sumber ↗",
-"Pratonton kek",
-"Tulisan atas kek",
-"Tarikh ambil",
-"Dapur Manis — Kedai Kek & Tempahan (Templat)",
-"RM 160",
-"RM 260",
-"Coklat · krim putih",
-"RM 290",
-"Red velvet · krim putih",
-"RM 305",
-"Pandan · krim putih",
-"RM 275",
-"Pandan · krim merah jambu",
-"Pandan · krim biru",
-"Pandan · krim coklat",
-"RM 287",
-"RM 292",
-"RM 307",
-"RM 315",
-"nav",
-"header.hero",
-"div.wave",
-"section#menu",
-"section#reka.build",
-"section#cara",
-"section",
-"footer",
-"🧩 Mod salin · 8 seksyen",
-"Salin CSS",
-"Salin JS",
-"Salin semua",
-"✕ Keluar",
-"Salin JS yang berkaitan seksyen ini",
-"✅ CSS templat disalin",
-"✅ JS templat disalin",
-"✅ HTML + CSS nav disalin",
-"ℹ️ Seksyen ini tiada JS khusus (CSS sahaja)",
-"✅ HTML + CSS header.hero disalin",
-"✅ HTML + CSS div.wave disalin",
-"✅ HTML + CSS section#menu disalin",
-"✅ HTML + CSS section#reka.build disalin",
-"✅ JS seksyen section#reka.build disalin (12 baris)",
-"✅ HTML + CSS section#cara disalin",
-"✅ HTML + CSS section disalin",
-"✅ HTML + CSS footer disalin",
-"✅ Semua seksyen + CSS + JS disalin"
-],
+"kek": [],
 "klinik": [
 "Klinik Sihat Sentosa",
 "Servis",
@@ -50179,197 +49422,7 @@
 "✅ HTML + CSS div.note disalin",
 "✅ Semua seksyen + CSS + JS disalin"
 ],
-"shop-kedai-bunga": [
-"Kelopak & Kasih",
-"Koleksi",
-"Kad ucapan",
-"Soalan lazim",
-"Pilih jambangan",
-"Bunga segar untuk setiap",
-"detik",
-"Jambangan tangan, bunga meja dan hadiah istimewa. Tempah pagi, hantar petang.",
-"Tulis kad",
-"Segar setiap hari",
-"Hantar sekitar bandar",
-"Koleksi jambangan",
-"Pilih jambangan dan hantar tempahan terus ke WhatsApp.",
-"Semua",
-"Cinta",
-"Hari jadi",
-"Hari ibu",
-"Hari guru",
-"Graduasi",
-"Hadiah",
-"Majlis",
-"Jambangan Mawar Merah",
-"12 kuntum mawar + hijauan",
-"RM89",
-"Ros Pastel Lembut",
-"Ros merah jambu & baby breath",
-"RM79",
-"Tulip Ceria",
-"10 tangkai tulip campur",
-"RM85",
-"Matahari Bahagia",
-"5 bunga matahari besar",
-"RM69",
-"Kasih Ibu",
-"Carnation & lili putih",
-"RM95",
-"Terima Kasih Cikgu",
-"Jambangan kecil + kad",
-"RM45",
-"Tahniah Graduasi",
-"Bunga + beruang kecil",
-"RM99",
-"Pasu Orkid",
-"Orkid ungu dalam pasu",
-"RM120",
-"Bunga Meja Kenduri",
-"Susunan untuk meja",
-"RM60",
-"Hadiah Cepat Sembuh",
-"Bunga cerah + kad",
-"RM55",
-"Tulis kad ucapan",
-"Kad dilukis terus di bawah dan boleh dimuat turun sebagai gambar.",
-"Untuk",
-"Ucapan",
-"Terima kasih untuk segala kasih sayang. Selamat Hari Ibu!",
-"Warna",
-"Merah jambu",
-"Ungu",
-"Teal",
-"Muat turun kad (PNG)",
-"Boleh tempah untuk hari yang sama?",
-"Boleh jika dibuat sebelum tengah hari, tertakluk stok bunga.",
-"Bagaimana bunga dijaga?",
-"Potong hujung batang serong dan tukar air setiap dua hari.",
-"Boleh tukar jenis bunga?",
-"Boleh, kami ganti dengan bunga setara jika stok habis.",
-"Kelopak & Kasih (templat, semua maklumat rekaan)",
-"Dibina dengan HTML, CSS dan JavaScript biasa.",
-"Lihat pesanan",
-"Pesanan anda",
-"Tutup",
-"Termasuk caj penghantaran contoh RM10.",
-"Jumlah",
-"Nama",
-"Catatan",
-"Hantar melalui WhatsApp",
-"Salin pesanan",
-"Demo: nombor WhatsApp ialah contoh. Tukar pemalar WA dalam skrip.",
-"🔍 UNTUK BELAJAR",
-"Apa yang digunakan dalam templat ini",
-"Fail:",
-"shop-kedai-bunga.html",
-"· satu fail (HTML + CSS + JS) ·",
-"20 KB",
-"@keyframes · tiada library / CDN · jenama & data rekaan",
-"✨ Efek & animasi",
-"Hover angkat kad",
-"⚙️ Fungsi JavaScript",
-"Tapis ikut majlis + carian",
-"Troli + hantar WhatsApp",
-"Kad ucapan canvas, muat turun PNG",
-"📊 Prestasi",
-"Ringan",
-"transform/opacity sahaja, sesuai untuk telefon lama.",
-"🧱 Teknologi",
-"HTML5",
-"CSS3",
-"JavaScript (vanilla)",
-"🎨 Teknik CSS dikesan dalam kod",
-"@keyframes",
-"transition",
-"transform",
-"linear-gradient",
-"scroll-snap",
-"position: sticky",
-"CSS Grid",
-"Flexbox",
-"clamp()",
-"aspect-ratio",
-"backdrop-filter ⚠️",
-"CSS counter",
-"CSS variables",
-"prefers-reduced-motion",
-"@media (responsif)",
-"<details>",
-"🧩 API / teknik JS dikesan",
-"IntersectionObserver",
-"setTimeout",
-"Clipboard API",
-"Date",
-"innerHTML (template string)",
-"classList.toggle",
-"data-* (dataset)",
-"🔁 Kalau nak buat guna Tailwind atau Bootstrap",
-"Komponen",
-"Tailwind CSS (kelas)",
-"Bootstrap 5 (kelas)",
-"grid",
-"grid grid-cols-1 md:grid-cols-3 gap-4",
-".row > .col-md-4",
-"card",
-"rounded-2xl bg-white shadow p-6",
-".card > .card-body",
-"Animasi @keyframes khas tiada dalam Bootstrap — tulis CSS sendiri. Dalam Tailwind, daftar di",
-"theme.extend.keyframes",
-"atau guna",
-"animate-[nama_1s_ease]",
-"🧩 Salin seksyen untuk guna dalam projek sendiri",
-"Tekan \"Mod salin\": setiap seksyen ditanda dan dapat butang",
-"📋 Salin HTML+CSS",
-": HTML seksyen itu bersama CSS yang",
-"hanya",
-"dipakai olehnya (termasuk @media & @keyframes berkaitan). Butang",
-"⚙️ JS",
-"pula menyalin JS yang berkaitan seksyen itu sahaja (dipilih automatik, dengan amaran jika ia perlukan elemen lain).",
-"🧩 Hidupkan mod salin",
-"Salin semua CSS",
-"Salin semua JS",
-"← Semua templat",
-"Katalog efek",
-"Pustaka animasi",
-"Lihat kod sumber ↗",
-"Menu",
-"Cari",
-"Kurang",
-"Tambah",
-"Cari…",
-"Nama anda",
-"Alamat, tarikh & masa hantar",
-"Kelopak & Kasih — Kedai Bunga (Templat)",
-"RM10",
-"nav.top",
-"header.hero",
-"section#koleksi",
-"section#kad.alt",
-"section#faq",
-"footer.ft",
-"🧩 Mod salin · 6 seksyen",
-"Salin CSS",
-"Salin JS",
-"Salin semua",
-"✕ Keluar",
-"Salin JS yang berkaitan seksyen ini",
-"✅ CSS templat disalin",
-"✅ JS templat disalin",
-"✅ HTML + CSS nav.top disalin",
-"✅ JS seksyen nav.top disalin (1 baris)",
-"✅ HTML + CSS header.hero disalin",
-"ℹ️ Seksyen ini tiada JS khusus (CSS sahaja)",
-"0 item · RM0",
-"✅ HTML + CSS section#koleksi disalin",
-"✅ JS seksyen section#koleksi disalin (23 baris)",
-"✅ HTML + CSS section#kad.alt disalin",
-"✅ JS seksyen section#kad.alt disalin (23 baris)",
-"✅ HTML + CSS section#faq disalin",
-"✅ HTML + CSS footer.ft disalin",
-"✅ JS seksyen footer.ft disalin (23 baris)",
-"✅ Semua seksyen + CSS + JS disalin"
-],
+"shop-kedai-bunga": [],
 "shop-petshop": [
 "Cakar Ceria",
 "Kedai",
@@ -54429,177 +53482,7 @@
 "RM1,173",
 "✅ Semua seksyen + CSS + JS disalin"
 ],
-"sis-pos": [
-"KedaiPOS",
-"📜 Jualan hari ini",
-"Semua",
-"Makanan",
-"Minuman",
-"Pencuci mulut",
-"Nasi lemak",
-"RM 6.50",
-"Mee goreng",
-"RM 7.00",
-"Roti canai",
-"RM 2.50",
-"Ayam goreng",
-"RM 8.00",
-"Burger",
-"RM 9.50",
-"Kuih muih",
-"RM 1.50",
-"Teh tarik",
-"RM 3.50",
-"Kopi O",
-"RM 3.00",
-"Milo ais",
-"RM 4.50",
-"Air mineral",
-"Jus oren",
-"RM 5.00",
-"Cendol",
-"RM 5.50",
-"Aiskrim",
-"RM 4.00",
-"Pisang goreng",
-"Pesanan semasa",
-"Kosongkan",
-"Belum ada item.",
-"Ketik produk untuk tambah.",
-"Subjumlah",
-"RM 0.00",
-"Diskaun",
-"− RM 0.00",
-"SST 6%",
-"Jumlah",
-"Bayar",
-"0 item",
-"Lihat pesanan · RM 0.00",
-"Bayaran",
-"💵 Tunai",
-"📱 QR",
-"💳 Kad",
-"Wang diterima (RM)",
-"Baki: RM 0.00",
-"Imbas dengan aplikasi bank/e-dompet (demo)",
-"💳 Masukkan atau tap kad pada terminal (demo)",
-"Sahkan bayaran",
-"Resit",
-"🖨 Cetak",
-"Pesanan baharu",
-"Jualan hari ini",
-"JUMLAH",
-"RM 0",
-"TRANSAKSI",
-"No.",
-"Masa",
-"Kaedah",
-"RM",
-"Set semula jualan",
-"🗄️ Skema SQL",
-"Skema SQL — sis-pos.sql",
-"Salin",
-"Muat turun .sql",
-"🔍 UNTUK BELAJAR",
-"Apa yang digunakan dalam templat ini",
-"Fail:",
-"sis-pos.html",
-"· satu fail (HTML + CSS + JS) ·",
-"21 KB",
-"@keyframes · tiada library / CDN · jenama & data rekaan",
-"✨ Efek & animasi",
-"Item masuk troli",
-"Dialog bayaran",
-"⚙️ Fungsi JavaScript",
-"Troli + kuantiti",
-"Diskaun & SST",
-"Bayaran (tunai/QR/kad)",
-"Resit cetak",
-"Sejarah (localStorage)",
-"📊 Prestasi",
-"Ringan",
-"transform/opacity sahaja, sesuai untuk telefon lama.",
-"🧱 Teknologi",
-"HTML5",
-"CSS3",
-"JavaScript (vanilla)",
-"🎨 Teknik CSS dikesan dalam kod",
-"@keyframes",
-"transition",
-"transform",
-"CSS Grid",
-"Flexbox",
-"CSS variables",
-"@media print",
-"@media (responsif)",
-"<dialog>",
-"SVG",
-"🧩 API / teknik JS dikesan",
-"setTimeout",
-"localStorage",
-"dialog.showModal()",
-"Clipboard API",
-"Date",
-"Intl (toLocaleString)",
-"innerHTML (template string)",
-"classList.toggle",
-"data-* (dataset)",
-"🔁 Kalau nak buat guna Tailwind atau Bootstrap",
-"Komponen",
-"Tailwind CSS (kelas)",
-"Bootstrap 5 (kelas)",
-"grid",
-"grid grid-cols-1 md:grid-cols-3 gap-4",
-".row > .col-md-4",
-"dialog",
-"<dialog> + backdrop:bg-black/60",
-".modal + data-bs-toggle=\"modal\"",
-"table",
-"w-full text-left divide-y",
-".table .table-hover",
-"Animasi @keyframes khas tiada dalam Bootstrap — tulis CSS sendiri. Dalam Tailwind, daftar di",
-"theme.extend.keyframes",
-"atau guna",
-"animate-[nama_1s_ease]",
-"🧩 Salin seksyen untuk guna dalam projek sendiri",
-"Tekan \"Mod salin\": setiap seksyen ditanda dan dapat butang",
-"📋 Salin HTML+CSS",
-": HTML seksyen itu bersama CSS yang",
-"hanya",
-"dipakai olehnya (termasuk @media & @keyframes berkaitan). Butang",
-"⚙️ JS",
-"pula menyalin JS yang berkaitan seksyen itu sahaja (dipilih automatik, dengan amaran jika ia perlukan elemen lain).",
-"🧩 Hidupkan mod salin",
-"Salin semua CSS",
-"Salin semua JS",
-"← Semua templat",
-"Katalog efek",
-"Pustaka animasi",
-"Lihat kod sumber ↗",
-"Cari produk",
-"Tutup",
-"Cari produk…",
-"KedaiPOS — Sistem Jualan Kaunter (Templat Sistem)",
-"Tiada transaksi lagi.",
-"-- POS: skema MySQL / MariaDB (utf8mb4) CREATE TABLE produk (id INT AUTO_INCREMENT PRIMARY KEY, nama VARCHAR(100) NOT NULL, kategori VARCHAR(50), harga DECIMAL(8,2) NOT NULL, aktif TINYINT(1) DEFAULT 1); CREATE TABLE jualan ( id INT AUTO_INCREMENT PRIMARY KEY, no_resit VARCHAR(20) NOT NULL UNIQUE, kaedah ENUM('tunai','kad','qr') NOT NULL DEFAULT 'tunai', jumlah_kecil DECIMAL(10,2) NOT NULL, cukai DECIMAL(10,2) NOT NULL DEFAULT 0, jumlah DECIMAL(10,2) NOT NULL, dicipta TIMESTAMP DEFAULT CURRENT_TIMESTAMP, KEY idx_hari (dicipta) ); CREATE TABLE item_jualan ( id BIGINT AUTO_INCREMENT PRIMARY KEY, jualan_id INT NOT NULL, produk_id INT NOT NULL, kuantiti INT NOT NULL, harga DECIMAL(8,2) NOT NULL, FOREIGN KEY (jualan_id) REFERENCES jualan(id) ON DELETE CASCADE, FOREIGN KEY (produk_id) REFERENCES produk(id) ); INSERT INTO produk (nama, kategori, harga) VALUES ('Nasi Lemak','Makanan',6.50),('Teh Tarik','Minuman',3.00),('Roti Canai','Makanan',2.00); -- Jualan hari ini ikut kaedah bayaran -- SELECT kaedah, COUNT(*) bil, SUM(jumlah) jumlah FROM jualan WHERE DATE(dicipta)=CURDATE() GROUP BY kaedah;",
-"div.tp",
-"div#cats.cats",
-"div#gr.gr",
-"aside#rp.r",
-"🧩 Mod salin · 4 seksyen",
-"Salin CSS",
-"Salin JS",
-"Salin semua",
-"✕ Keluar",
-"Salin JS yang berkaitan seksyen ini",
-"✅ CSS templat disalin",
-"✅ JS templat disalin",
-"✅ HTML + CSS div.tp disalin",
-"✅ JS seksyen div.tp disalin (17 baris)",
-"✅ HTML + CSS aside#rp.r disalin",
-"✅ JS seksyen aside#rp.r disalin (21 baris)",
-"✅ Semua seksyen + CSS + JS disalin"
-],
+"sis-pos": [],
 "sis-projek-freelance": [
 "KerjaPro · Pengurusan Projek, Milestone & Invois Freelancer",
 "+ Projek Baharu",
@@ -60646,6 +59529,782 @@
 "a.download = 'rekod-stok.csv'",
 "a.download = 'stock-history.csv'"
 ]
+],
+"biz-gerai-menu-qr": [
+[
+"['Mi Kuah Special'",
+"['Special Noodle Soup'"
+],
+[
+"['Nasi Lemak Ayam'",
+"['Nasi Lemak with Chicken'"
+],
+[
+"['Roti Canai (2 keping)'",
+"['Roti Canai (2 pieces)'"
+],
+[
+"['Laksa Penang'",
+"['Penang Laksa'"
+],
+[
+"['Kuey Teow Goreng'",
+"['Fried Kuey Teow'"
+],
+[
+"['Sirap Bandung'",
+"['Rose Milk (Bandung)'"
+],
+[
+"['Milo Ais'",
+"['Iced Milo'"
+],
+[
+"['Pisang Goreng (5 keping)'",
+"['Fried Bananas (5 pieces)'"
+],
+[
+"'Makanan'",
+"'Food'"
+],
+[
+"'Minuman'",
+"'Drinks'"
+],
+[
+"'Pencuci mulut'",
+"'Desserts'"
+],
+[
+"HARI=['Ahd','Isn','Sel','Rab','Kha','Jum','Sab']",
+"HARI=['Sun','Mon','Tue','Wed','Thu','Fri','Sat']"
+],
+[
+"Kurang ${D[i].n}",
+"Less ${D[i].n}"
+],
+[
+"Tambah ${D[i].n}",
+"Add ${D[i].n}"
+],
+[
+"${c||'Semua'}",
+"${c||'All'}"
+],
+[
+"Tiada menu yang sepadan. Cuba perkataan lain.",
+"No matching dish. Try another word."
+],
+[
+"s.n+' item'",
+"s.n+(s.n>1?' items':' item')"
+],
+[
+"meja?'Meja '+meja:'Pilih meja'",
+"meja?'Table '+meja:'Pick a table'"
+],
+[
+"Dulang masih kosong. Pusing meja dan pilih lauk.",
+"Your tray is empty. Spin the table and pick a dish."
+],
+[
+"`Pesanan ${meja?'Meja '+meja:'(meja belum dipilih)'}\\nNama:",
+"`Order ${meja?'Table '+meja:'(no table picked)'}\\nName:"
+],
+[
+"\\nJumlah: ",
+"\\nTotal: "
+],
+[
+"\\nCatatan: ",
+"\\nNotes: "
+],
+[
+"'Tidak dapat salin'",
+"'Could not copy'"
+],
+[
+"'Disalin ✓'",
+"'Copied ✓'"
+],
+[
+"='Salin pesanan',1600",
+"='Copy order',1600"
+],
+[
+"'Alamat terlalu panjang'",
+"'Address is too long'"
+],
+[
+"<b>Meja ${i+1}</b><span>Imbas untuk pesan</span>",
+"<b>Table ${i+1}</b><span>Scan to order</span>"
+],
+[
+"${h<12?'pagi':h<14?'tengah hari':'petang'}",
+"${h<12?'am':'pm'}"
+],
+[
+"'Buka hingga '",
+"'Open until '"
+],
+[
+"t='Buka '+(k?k===1?'esok'",
+"t='Opens '+(k?k===1?'tomorrow'"
+],
+[
+"b?'Buka':'Tutup'",
+"b?'Open':'Closed'"
+],
+[
+"<span>Tutup</span>'}${i",
+"<span>Closed</span>'}${i"
+],
+[
+"https://contoh.com/menu",
+"https://example.com/menu"
+]
+],
+"sis-pos": [
+[
+"['Mee goreng'",
+"['Fried noodles'"
+],
+[
+"['Ayam goreng'",
+"['Fried chicken'"
+],
+[
+"['Kuih muih'",
+"['Malay cakes'"
+],
+[
+"['Kopi O'",
+"['Black coffee'"
+],
+[
+"['Milo ais'",
+"['Iced Milo'"
+],
+[
+"['Air mineral'",
+"['Mineral water'"
+],
+[
+"['Jus oren'",
+"['Orange juice'"
+],
+[
+"['Aiskrim'",
+"['Ice cream'"
+],
+[
+"['Pisang goreng'",
+"['Fried bananas'"
+],
+[
+"'Makanan'",
+"'Food'"
+],
+[
+"'Minuman'",
+"'Drinks'"
+],
+[
+"'Pencuci mulut'",
+"'Desserts'"
+],
+[
+"cat='Semua'",
+"cat='All'"
+],
+[
+"cat==='Semua'",
+"cat==='All'"
+],
+[
+"=['Semua',...new",
+"=['All',...new"
+],
+[
+"Tiada produk yang sepadan.",
+"No matching product."
+],
+[
+"Kurang ${P[i][0]}",
+"Less ${P[i][0]}"
+],
+[
+"Tambah ${P[i][0]}",
+"Add ${P[i][0]}"
+],
+[
+"Ketik gambar produk.<br>Resit dicetak di sini.",
+"Tap a product picture.<br>The receipt prints here."
+],
+[
+"'Bayar '+fm(t.t):'Bayar'",
+"'Pay '+fm(t.t):'Pay'"
+],
+[
+"t.n+' item, lihat resit':'Resit kosong'",
+"t.n+(t.n>1?' items':' item')+', view receipt':'Empty receipt'"
+],
+[
+"met='Tunai'",
+"met='Cash'"
+],
+[
+"met==='Tunai'",
+"met==='Cash'"
+],
+[
+"met!=='Tunai'",
+"met!=='Cash'"
+],
+[
+"met!=='Kad'",
+"met!=='Card'"
+],
+[
+"data-m=\"Tunai\"",
+"data-m=\"Cash\""
+],
+[
+"data-m=\"Kad\"",
+"data-m=\"Card\""
+],
+[
+"Masih kurang<b>",
+"Still short<b>"
+],
+[
+"Baki pelanggan<b>",
+"Change<b>"
+],
+[
+"<b>KEDAI KITA</b><small>Jalan Contoh 1, Bandar Contoh</small><small>${d.toLocaleString('ms-MY')} · Resit #",
+"<b>OUR SHOP</b><small>1 Sample Road, Sample Town</small><small>${d.toLocaleString('en-MY')} · Receipt #"
+],
+[
+"rw('Subjumlah'",
+"rw('Subtotal'"
+],
+[
+"rw('Diskaun'",
+"rw('Discount'"
+],
+[
+"<span>Jumlah</span><b>${fm(r.tot)}",
+"<span>Total</span><b>${fm(r.tot)}"
+],
+[
+"rw('Baki'",
+"rw('Change'"
+],
+[
+"Terima kasih, sila datang lagi.",
+"Thank you, please come again."
+],
+[
+"'Resit #'+nombor()",
+"'Receipt #'+nombor()"
+],
+[
+"ms-MY",
+"en-MY"
+],
+[
+"K.length+' transaksi'+(K.length?', purata '",
+"K.length+(K.length===1?' transaction':' transactions')+(K.length?', average '"
+],
+[
+"a+i<12?'pg':'ptg'",
+"a+i<12?'am':'pm'"
+],
+[
+"Belum ada jualan hari ini.",
+"No sales yet today."
+],
+[
+"Tiada transaksi lagi.",
+"No transactions yet."
+],
+[
+"'Ketik sekali lagi untuk padam'",
+"'Tap again to delete'"
+],
+[
+"textContent='Set semula jualan'",
+"textContent='Reset sales'"
+],
+[
+"KEDAI-KITA|CONTOH",
+"OUR-SHOP|SAMPLE"
+]
+],
+"shop-kedai-bunga": [
+[
+"'mawar','Mawar'",
+"'mawar','Rose'"
+],
+[
+"'Ros pastel'",
+"'Pastel rose'"
+],
+[
+"'matahari','Matahari'",
+"'matahari','Sunflower'"
+],
+[
+"'lili','Lili'",
+"'lili','Lily'"
+],
+[
+"'orkid','Orkid'",
+"'orkid','Orchid'"
+],
+[
+"value=\"Ibu\"",
+"value=\"Mum\""
+],
+[
+"'Jambangan Mawar Merah','12 kuntum mawar + hijauan'",
+"'Red Rose Bouquet','12 roses with greenery'"
+],
+[
+"'Ros Pastel Lembut','Ros merah jambu dan krim'",
+"'Soft Pastel Roses','Pink and cream roses'"
+],
+[
+"'Tulip Ceria','12 tangkai tulip campur'",
+"'Cheerful Tulips','12 mixed tulip stems'"
+],
+[
+"'Matahari Bahagia','5 bunga matahari besar'",
+"'Happy Sunflowers','5 large sunflowers'"
+],
+[
+"'Kasih Ibu','Carnation dan lili putih'",
+"'A Mother’s Love','Carnations and white lilies'"
+],
+[
+"'Terima Kasih Cikgu','Daisy dan ros, saiz comel'",
+"'Thank You Teacher','Daisies and roses, small size'"
+],
+[
+"'Tahniah Graduasi','Matahari, orkid dan ros krim'",
+"'Happy Graduation','Sunflowers, orchids and cream roses'"
+],
+[
+"'Pasu Orkid','Orkid ungu dalam pasu'",
+"'Potted Orchid','Purple orchids in a pot'"
+],
+[
+"'Bunga Meja Kenduri','Susunan lili untuk meja'",
+"'Feast Table Flowers','A lily arrangement for the table'"
+],
+[
+"'Hadiah Cepat Sembuh','Tulip, daisy dan ros + kad'",
+"'Get Well Soon Gift','Tulips, daisies and roses with a card'"
+],
+[
+"'Cinta'",
+"'Love'"
+],
+[
+"'Hari jadi'",
+"'Birthday'"
+],
+[
+"'Hari ibu'",
+"'Mother’s Day'"
+],
+[
+"'Hari guru'",
+"'Teacher’s Day'"
+],
+[
+"'Graduasi'",
+"'Graduation'"
+],
+[
+"120,'Hadiah'",
+"120,'Gift'"
+],
+[
+"55,'Hadiah'",
+"55,'Gift'"
+],
+[
+"60,'Majlis'",
+"60,'Event'"
+],
+[
+"Warna kertas ${i+1}",
+"Paper colour ${i+1}"
+],
+[
+"${B.length} tangkai, termasuk balutan",
+"${B.length} stems, wrapping included"
+],
+[
+"'Pilih tangkai pertama'",
+"'Pick your first stem'"
+],
+[
+"Jambangan penuh (16 tangkai)",
+"The bouquet is full (16 stems)"
+],
+[
+", ketik untuk buang",
+", tap to remove"
+],
+[
+"${c||'Semua'}",
+"${c||'All'}"
+],
+[
+"Kurang ${nm}",
+"Less ${nm}"
+],
+[
+"Tambah ${nm}",
+"Add ${nm}"
+],
+[
+"Tiada jambangan yang sepadan.",
+"No matching bouquet."
+],
+[
+"'Jambangan susunan sendiri'",
+"'Your own bouquet'"
+],
+[
+"${s.n} jambangan, ",
+"${s.n} bouquet${s.n>1?'s':''}, "
+],
+[
+"'Masuk ✓'",
+"'Added ✓'"
+],
+[
+"textContent='Masuk troli'",
+"textContent='Add to cart'"
+],
+[
+"Troli masih kosong.",
+"Your cart is empty."
+],
+[
+"`Salam, saya ${$('#nm').value.trim()||'(nama)'}. Saya mahu pesan:",
+"`Hello, I am ${$('#nm').value.trim()||'(name)'}. I would like to order:"
+],
+[
+"Jumlah dengan penghantaran:",
+"Total with delivery:"
+],
+[
+"\\nHantar: ",
+"\\nDeliver to: "
+],
+[
+"'Tidak dapat salin'",
+"'Could not copy'"
+],
+[
+"'Disalin ✓'",
+"'Copied ✓'"
+],
+[
+"='Salin pesanan',1600",
+"='Copy order',1600"
+],
+[
+"Warna kad ${i+1}",
+"Card colour ${i+1}"
+],
+[
+"'Untuk '+($",
+"'To '+($"
+],
+[
+"`Tempah dalam ${m>59?Math.floor(m/60)+' jam ':''}${m%60} minit untuk hantaran hari ini.`:'Tempahan sekarang dihantar esok.'",
+"`Order within ${m>59?Math.floor(m/60)+' h ':''}${m%60} min for delivery today.`:'Orders placed now go out tomorrow.'"
+],
+[
+"kad-ucapan.png",
+"greeting-card.png"
+]
+],
+"bengkel": [
+[
+"'Tukar minyak hitam'",
+"'Engine oil change'"
+],
+[
+"'Penapis udara'",
+"'Air filter'"
+],
+[
+"'Penjajaran tayar'",
+"'Wheel alignment'"
+],
+[
+"'Bateri baharu'",
+"'New battery'"
+],
+[
+"'Servis aircond'",
+"'Aircond service'"
+],
+[
+"'Pad brek depan'",
+"'Front brake pads'"
+],
+[
+"'Lampu dan elektrik'",
+"'Lights and electrics'"
+],
+[
+"'Cuci enjin'",
+"'Engine wash'"
+],
+[
+"Ketik titik pada kereta atau pilih dari senarai.",
+"Tap a dot on the car or pick from the list."
+],
+[
+"P.length+' servis'",
+"P.length+(P.length>1?' services':' service')"
+],
+[
+"H=['Ahd','Isn','Sel','Rab','Kha','Jum','Sab']",
+"H=['Sun','Mon','Tue','Wed','Thu','Fri','Sat']"
+],
+[
+"'Isi nombor plat dahulu.'",
+"'Enter your plate number first.'"
+],
+[
+"'Pilih masa dahulu.'",
+"'Pick a time first.'"
+],
+[
+"ms-MY",
+"en-MY"
+],
+[
+"`Salam Torka Auto, saya mahu tempah servis.\\nPlat: ${pl}\\nMasa: ${d}, ${ms}\\nServis: ${P.join(', ')||'pemeriksaan am'}\\nAnggaran:",
+"`Hello Torka Auto, I would like to book a service.\\nPlate: ${pl}\\nTime: ${d}, ${ms}\\nService: ${P.join(', ')||'general inspection'}\\nEstimate:"
+],
+[
+"Kad kerja ${pl}",
+"Job card ${pl}"
+],
+[
+"<dt>Masa</dt>",
+"<dt>Time</dt>"
+],
+[
+"<dt>Servis</dt>",
+"<dt>Service</dt>"
+],
+[
+"'Pemeriksaan am'",
+"'General inspection'"
+],
+[
+"<dt>Anggaran</dt>",
+"<dt>Estimate</dt>"
+],
+[
+"Hantar ke bengkel (WhatsApp)",
+"Send to the workshop (WhatsApp)"
+]
+],
+"biz-futsal-sewa": [
+[
+"[['Hijau'",
+"[['Green'"
+],
+[
+"['Biru'",
+"['Blue'"
+],
+[
+"['Jingga'",
+"['Orange'"
+],
+[
+"H=['Ahd','Isn','Sel','Rab','Kha','Jum','Sab']",
+"H=['Sun','Mon','Tue','Wed','Thu','Fri','Sat']"
+],
+[
+"`${j+6} malam`.replace('6 malam','6 petang').replace('7 malam','7 petang')",
+"`${j+6} pm`"
+],
+[
+"'Hari ini'",
+"'Today'"
+],
+[
+"p?'Penuh':on?'Dipilih ✓'",
+"p?'Full':on?'Picked ✓'"
+],
+[
+"${p?'Penuh':RM",
+"${p?'Full':RM"
+],
+[
+"ms-MY",
+"en-MY"
+],
+[
+"<span>${x.t}, gelanggang ${x.g}</span>",
+"<span>${x.t}, ${x.g} court</span>"
+],
+[
+"Buang ${x.t}\">Buang<",
+"Remove ${x.t}\">Remove<"
+],
+[
+"<span>Jumlah</span>",
+"<span>Total</span>"
+],
+[
+"Ketik gelanggang pada gambar atau slot dalam jadual.",
+"Tap a court in the picture or a slot in the schedule."
+],
+[
+"L.length+' slot dipilih'",
+"L.length+(L.length>1?' slots picked':' slot picked')"
+],
+[
+"Pilih sekurang-kurangnya satu slot.",
+"Pick at least one slot."
+],
+[
+"`Salam, saya ${$('#nm-tempah').value.trim()||'(nama)'}. Saya mahu tempah:",
+"`Hello, I am ${$('#nm-tempah').value.trim()||'(name)'}. I would like to book:"
+],
+[
+"`${x.t}, gelanggang ${x.g} (",
+"`${x.t}, ${x.g} court ("
+],
+[
+"\\nJumlah: ",
+"\\nTotal: "
+],
+[
+"np+' pemain'",
+"np+' players'"
+],
+[
+"`Jumlah ${RM(j+b)} dibahagi ${np} orang`",
+"`Total ${RM(j+b)} split between ${np}`"
+],
+[
+"${np} orang, setiap seorang",
+"${np} people, each pays"
+],
+[
+"'Tidak dapat salin'",
+"'Could not copy'"
+],
+[
+"'Disalin ✓'",
+"'Copied ✓'"
+],
+[
+"='Salin mesej untuk group',1600",
+"='Copy a message for the group',1600"
+]
+],
+"kek": [
+[
+"data-n=\"1 tingkat, 1 kg\"",
+"data-n=\"1 tier, 1 kg\""
+],
+[
+"data-n=\"2 tingkat, 2.5 kg\"",
+"data-n=\"2 tiers, 2.5 kg\""
+],
+[
+"data-n=\"3 tingkat, 4 kg\"",
+"data-n=\"3 tiers, 4 kg\""
+],
+[
+"value=\"Vanila\"",
+"value=\"Vanilla\""
+],
+[
+"value=\"Coklat\"",
+"value=\"Chocolate\""
+],
+[
+"value=\"Putih\"",
+"value=\"White\""
+],
+[
+"value=\"Merah jambu\"",
+"value=\"Pink\""
+],
+[
+"value=\"Biru\"",
+"value=\"Blue\""
+],
+[
+"value=\"Selamat Hari Jadi\"",
+"value=\"Happy Birthday\""
+],
+[
+"'Kek Red Velvet','Krim keju, 1 kg'",
+"'Red Velvet Cake','Cream cheese, 1 kg'"
+],
+[
+"'Kek Coklat Moist'",
+"'Moist Chocolate Cake'"
+],
+[
+"'Cupcake 12 biji','Pelbagai perisa'",
+"'12 Cupcakes','Mixed flavours'"
+],
+[
+"'Tart Nenas','Balang 50 biji'",
+"'Pineapple Tarts','Jar of 50'"
+],
+[
+"Salam Dapur Manis, saya nak ambil ${n} (${d}) RM ${p} hari ini. Masih ada?",
+"Hello Dapur Manis, I would like to collect ${n} (${d}) RM ${p} today. Is it still available?"
+],
+[
+"'Tiup lilin':'Nyalakan semula'",
+"'Blow out the candles':'Light them again'"
+],
+[
+"${b.r.value.toLowerCase()}, krim ${b.k.value.toLowerCase()}",
+"${b.r.value.toLowerCase()}, ${b.k.value.toLowerCase()} cream"
+],
+[
+"Salam Dapur Manis, saya nak tempah kek:\\nSaiz:",
+"Hello Dapur Manis, I would like to order a cake:\\nSize:"
+],
+[
+"\\nPerisa: ",
+"\\nFlavour: "
+],
+[
+"\\nKrim: ",
+"\\nCream: "
+],
+[
+"\\nHiasan: ${b.h.join(', ')||'tiada'}\\nTulisan: ${b.t||'tiada'}\\nTarikh:",
+"\\nToppings: ${b.h.map(x=>({strawberi:'strawberry',lilin:'candles',bunga:'flowers',bintang:'stars'})[x]).join(', ')||'none'}\\nMessage: ${b.t||'none'}\\nDate:"
+],
+[
+"\\nAnggaran: ",
+"\\nEstimate: "
+]
 ]
 },
 "frasa": {
@@ -60687,24 +60346,6 @@
 [
 "Duit cukup<br>hujung <span>bulan</span>.",
 "Money that lasts<br>to the <span>end of the month</span>."
-]
-],
-"bengkel": [
-[
-"Servis kereta <span>tanpa</span> drama.",
-"Car service with <span>no</span> drama."
-]
-],
-"biz-futsal-sewa": [
-[
-"Gelanggang sedia, <span style=\"color:var(--acc)\">kumpul pasukan</span>",
-"Courts are ready, <span style=\"color:var(--acc)\">gather your team</span>"
-]
-],
-"biz-gerai-menu-qr": [
-[
-"Imbas, pilih, <span style=\"color:var(--acc)\">makan</span>",
-"Scan, choose, <span style=\"color:var(--acc)\">eat</span>"
 ]
 ],
 "biz-kereta-sewa": [
@@ -60961,12 +60602,6 @@
 [
 "<b class=\"serif\">Kopi <span>Senja</span></b>",
 "<b class=\"serif\" translate=\"no\">Kopi <span>Senja</span></b>"
-]
-],
-"kek": [
-[
-"Kek rumah yang <span class=\"sc\">dibuat dengan kasih</span>",
-"Home cakes <span class=\"sc\">made with love</span>"
 ]
 ],
 "klinik": [
@@ -61237,12 +60872,6 @@
 [
 "Rehat sejenak,<br><em>serikan</em> diri.",
 "Take a short break,<br><em>brighten</em> your day."
-]
-],
-"shop-kedai-bunga": [
-[
-"Bunga segar untuk setiap <span style=\"color:var(--acc)\">detik</span>",
-"Fresh flowers for every <span style=\"color:var(--acc)\">moment</span>"
 ]
 ],
 "shop-petshop": [
@@ -61519,10 +61148,30 @@
 "Pakej": "Packages"
 },
 "bengkel": {
-"Servis": "Services",
-"SERVIS": "SERVICES",
-"PERKHIDMATAN": "SERVICES",
-"Tempah slot": "Book a slot"
+"Laman bengkel: seret untuk lihat bahagian dalam kereta, ketik bahagian untuk anggaran harga, tempah hari dan masa, dan kad kerja dengan nombor plat.": "Car workshop site: drag to see inside the car, tap a part for a price estimate, book a day and time, and get a job card with your plate number.",
+"Harga": "Prices",
+"Tempah": "Book",
+"Servis kereta tanpa drama.": "Car service without the drama.",
+"Seret garisan untuk lihat bahagian dalam. Ketik mana-mana titik untuk tahu harganya.": "Drag the line to see inside. Tap any dot to see its price.",
+"Kereta jingga dari sisi hadapan": "Orange car seen from the front side",
+"Lihat bahagian dalam kereta": "See inside the car",
+"Harga sebelum kerja bermula": "The price before work begins",
+"Bawah 1.5L": "Under 1.5L",
+"Atas 2.0L": "Over 2.0L",
+"Anggaran anda": "Your estimate",
+"Termasuk upah dan waranti 6 bulan. Harga akhir selepas pemeriksaan.": "Labour and 6 month warranty included. Final price after inspection.",
+"Pilih masa": "Choose a time",
+"Tempah slot": "Book a slot",
+"Nombor plat kereta": "Car plate number",
+"Taip nombor plat anda.": "Type your plate number.",
+"Sahkan tempahan": "Confirm booking",
+"Anda setuju dulu, baru kami buka skru": "You agree first, then we pick up the tools",
+"Tempah di sini atau datang terus.": "Book here or just walk in.",
+"Periksa": "Inspect",
+"Laporan bergambar dihantar ke WhatsApp.": "A photo report is sent to your WhatsApp.",
+"daripada 5": "out of 5",
+"Torka Auto. Templat, semua maklumat rekaan.": "Torka Auto. Template, all details are fictional.",
+"Nombor plat": "Plate number"
 },
 "lancar-kempen": {
 "Servis": "Services"
@@ -62668,6 +62317,124 @@
 },
 "acara-pameran": {
 "Karya": "Works"
+},
+"biz-gerai-menu-qr": {
+"Menu digital gerai makan: pusing meja makan 3D, pilih lauk, pesanan ikut nombor meja, QR meja sebenar dan status buka.": "A digital food stall menu: spin the 3D table, pick a dish, order by table number, real table QR codes and an open or closed status.",
+"Pusing meja, pilih lauk.": "Spin the table, pick a dish.",
+"Masak pagi ini, terus ke meja anda. Tidak perlu beratur.": "Cooked this morning, straight to your table. No queue.",
+"Meja berpusing, leret untuk lihat lauk": "Spinning table, swipe to see the dishes",
+"Cari menu": "Search the menu",
+"QR untuk setiap meja": "A QR for every table",
+"Pelanggan imbas, menu terbuka dengan nombor meja sudah terisi. Kod ini sebenar: cetak, potong dan letak di meja.": "Customers scan and the menu opens with their table number filled in. These codes are real: print, cut and place them on the tables.",
+"Alamat menu": "Menu address",
+"Lorong 3, Pasar Pagi": "Lane 3, Morning Market",
+"Alamat contoh. Sebelah kedai bunga, depan surau.": "Sample address. Beside the flower shop, facing the prayer hall.",
+"Peta lakar ke gerai": "Sketch map to the stall",
+"Padang": "Field",
+"Gerai": "Stall",
+"Mak Jah": "Mak Jah",
+"Kedai bunga": "Flower shop",
+"Surau": "Prayer hall",
+"Gerai Mak Jah. Templat, semua maklumat rekaan.": "Gerai Mak Jah. Template, all details are fictional.",
+"Pesan": "Order",
+"Pesanan": "Your order",
+"No. meja": "Table no.",
+"Contoh: kurang manis, tidak pedas": "E.g. less sweet, not spicy",
+"Hantar ke dapur (WhatsApp)": "Send to the kitchen (WhatsApp)",
+"Nombor WhatsApp ialah contoh. Tukar pemalar WA dalam skrip.": "The WhatsApp number is a sample. Change the WA constant in the script.",
+"Meja": "Table"
+},
+"sis-pos": {
+"POS kedai makan: gambar menu 3D, resit yang keluar dari mesin semasa mengira, wang tunai diketik, baki dikira ikut not, QR, kad dan laporan harian.": "POS for a food shop: 3D menu pictures, a receipt that prints as you add items, tap banknotes for cash, change worked out by note, QR, card and a daily report.",
+"KEDAI KITA": "OUR SHOP",
+"Jalan Contoh 1, Bandar Contoh": "1 Sample Road, Sample Town",
+"Jualan hari ini": "Sales today",
+"Pesanan semasa": "Current order",
+"Tutup pesanan": "Close order",
+"Kosongkan pesanan": "Clear the order",
+"Kad": "Card",
+"Diterima": "Received",
+"Tepat": "Exact",
+"Imbas dengan aplikasi bank": "Scan with your banking app",
+"Kod contoh. Tukar kepada QR kedai anda.": "Sample code. Replace it with your shop QR.",
+"Sentuh atau masukkan kad pada terminal": "Tap or insert the card at the terminal",
+"Pesanan baharu": "New order",
+"Jualan ikut jam": "Sales by hour",
+"Paling laku": "Best sellers",
+"Tiada": "None",
+"Diskaun": "Discount"
+},
+"shop-kedai-bunga": {
+"Kedai bunga: susun jambangan sendiri dengan bunga 3D, koleksi ikut majlis, troli ke WhatsApp dan kad ucapan yang boleh dimuat turun.": "Flower shop: arrange your own bouquet with 3D flowers, a collection by occasion, a WhatsApp cart and a greeting card to download.",
+"Kad": "Card",
+"Koleksi": "Collection",
+"Susun bunga sendiri.": "Arrange your own flowers.",
+"Ketik tangkai untuk tambah. Seret untuk ubah tempat, ketik bunga untuk buang.": "Tap a stem to add it. Drag to move it, tap a flower to remove it.",
+"Jambangan anda": "Your bouquet",
+"Warna kertas": "Paper colour",
+"Susun rawak": "Random arrangement",
+"Kosongkan jambangan": "Clear the bouquet",
+"Masuk troli": "Add to cart",
+"Atau pilih yang siap": "Or pick a ready one",
+"Cari jambangan": "Search bouquets",
+"Majlis": "Occasion",
+"Pratonton kad ucapan": "Greeting card preview",
+"Untuk": "To",
+"Ucapan": "Message",
+"Kelopak & Kasih. Templat, semua maklumat rekaan.": "Kelopak & Kasih. Template, all details are fictional.",
+"Pesanan": "Your order",
+"Termasuk penghantaran RM10 (contoh).": "Includes RM10 delivery (sample).",
+"Alamat dan masa hantar": "Delivery address and time",
+"Alamat, tarikh dan masa": "Address, date and time",
+"Nombor WhatsApp ialah contoh. Tukar pemalar WA dalam skrip.": "The WhatsApp number is a sample. Change the WA constant in the script."
+},
+"biz-futsal-sewa": {
+"Tempahan gelanggang futsal: gerakkan jam dan lihat arena bertukar senja ke malam, ketik gelanggang kosong untuk tempah, jadual 7 hari dan bahagi kos pemain.": "Futsal court booking: move the hour and watch the arena turn from dusk to night, tap a free court to book, a 7 day schedule and a cost splitter.",
+"Malam ini, pukul berapa?": "Tonight, what time?",
+"Tiga gelanggang futsal dilihat dari atas waktu senja": "Three futsal courts seen from above at dusk",
+"Pilih jam": "Pick the hour",
+"Jadual tujuh hari": "The next seven days",
+"Gelanggang": "Court",
+"Harga naik RM10 mulai 8 malam dan RM15 pada hujung minggu. Slot penuh ialah contoh.": "Prices go up RM10 from 8 pm and RM15 on weekends. Full slots are samples.",
+"Tempahan anda": "Your booking",
+"Nama pasukan atau anda": "Team name or yours",
+"Bahagi kos, tiada siapa terlepas": "Split the cost, nobody gets away",
+"Pemain di atas gelanggang": "Players on the court",
+"Tempahan (RM)": "Booking (RM)",
+"Bola/jersi (RM)": "Ball/jerseys (RM)",
+"Salin mesej untuk group": "Copy a message for the group",
+"Arena Futsal 7. Tiga gelanggang, lampu LED dan kafe. Templat, semua maklumat rekaan.": "Arena Futsal 7. Three courts, LED lights and a café. Template, all details are fictional.",
+"Semak": "Review",
+"Kurang pemain": "Fewer players",
+"Tambah pemain": "More players"
+},
+"kek": {
+"Kedai kek dengan pembina kek 3D sebenar: tukar saiz, perisa, krim dan hiasan, pusing kek dengan jari, tiup lilin dan hantar pesanan ke WhatsApp.": "Cake shop with a real 3D cake builder: change size, flavour, cream and toppings, spin the cake with a finger, blow out the candles and send the order on WhatsApp.",
+"Cara tempah": "How to order",
+"Reka kek anda, pusing dan lihat.": "Design your cake, spin it and see.",
+"Pratonton kek 3D": "3D cake preview",
+"Tiup lilin": "Blow out the candles",
+"Hiasan": "Toppings",
+"1 tingkat": "1 tier",
+"2 tingkat": "2 tiers",
+"3 tingkat": "3 tiers",
+"Coklat": "Chocolate",
+"Bunga": "Flowers",
+"Bintang": "Stars",
+"Lilin": "Candles",
+"Strawberi": "Strawberry",
+"Tempah": "Order",
+"Tulisan": "Message",
+"Tarikh ambil": "Pickup date",
+"Siap diambil hari ini": "Ready to collect today",
+"Empat langkah sampai tiup lilin": "Four steps until the candles",
+"Pilih saiz, perisa dan hiasan di atas.": "Pick the size, flavour and toppings above.",
+"Kek segar pada hari anda, atau kami hantar.": "Fresh cake on your day, or we deliver.",
+"Kek pandan paling lembut pernah saya rasa. Anak-anak habiskan!": "The softest pandan cake I have ever tasted. The kids finished it!",
+"Tempah 3 tingkat untuk majlis tunang, cantik macam gambar.": "Ordered 3 tiers for an engagement party, as lovely as the picture.",
+"Tak terlalu manis. Penghantaran tepat masa.": "Not too sweet. Delivered on time.",
+"Puan Zura": "Mrs Zura",
+"Dapur Manis. Tempah sekurang-kurangnya 3 hari awal. Templat, semua maklumat, ulasan dan nombor telefon ialah rekaan.": "Dapur Manis. Order at least 3 days ahead. Template, all details, reviews and phone numbers are fictional."
 }
 },
 "kit": {

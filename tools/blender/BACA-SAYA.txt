@@ -12,3 +12,10 @@ sama.py      fungsi kongsi: bahan, bentuk, lampu, kamera, bakar cahaya
 
 SP = sampel. Kecilkan (4) untuk cubaan pantas. Tanpa kad grafik, satu cahaya 2048 px mengambil kira-kira 12 minit.
 Bebas digunakan dan diubah, termasuk untuk projek komersial.
+
+Aset enam templat (templates/aset):
+t_makan.py    18 makanan dan minuman   W=480 SP=44 python3 t_makan.py [nama ...]
+t_kuih.py     4 kek dan kuih           mkdir k; W=440 SP=44 python3 t_kuih.py
+t_bunga.py    10 jambangan + 12 bunga  W=440 SP=40 python3 t_bunga.py [nama ...]
+t_kereta.py   kereta luar / dalam      W=1440 SP=60 python3 t_kereta.py luar
+t_futsal.py   arena petang / malam     W=1440 SP=48 python3 t_futsal.py malam

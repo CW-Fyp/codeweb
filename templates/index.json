@@ -1965,21 +1965,21 @@
   },
   {
    "fail": "bengkel",
-   "nama": "Torka Auto — Bengkel kereta",
+   "nama": "Torka Auto — Bengkel kereta tembus pandang",
    "kategori": "Perniagaan & Servis",
-   "gaya": "Gelap industri, kuning",
-   "penerangan": "Bengkel servis dengan kalkulator anggaran (checkbox), tempahan hari & slot dan proses kerja.",
+   "gaya": "Hitam + jingga api",
+   "penerangan": "Bengkel dengan kereta 3D: seret garisan untuk nampak enjin di dalam, ketik bahagian untuk harga, taip nombor plat dan dapat kad kerja.",
    "ciri": [
-    "Gear berputar",
-    "Kalkulator servis",
-    "Pilih slot",
-    "Pita amaran"
+    "Kereta tembus pandang",
+    "Titik servis",
+    "Nombor plat",
+    "Kad kerja"
    ],
    "warna": [
-    "#121417",
-    "#ffc400",
-    "#ff4d3d",
-    "#eef0f3"
+    "#05060a",
+    "#ff9d0a",
+    "#f5f7fa",
+    "#14171e"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/bengkel.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/bengkel.html",
@@ -2141,21 +2141,21 @@
   },
   {
    "fail": "kek",
-   "nama": "Dapur Manis — Kedai kek & tempahan",
+   "nama": "Dapur Manis — Pembina kek 3D",
    "kategori": "E-dagang & Kedai",
-   "gaya": "Pastel merah jambu",
-   "penerangan": "Kedai kek dengan pembina kek (pratonton SVG berubah warna), kira harga dan hantar pesanan terus ke WhatsApp.",
+   "gaya": "Warna ikut perisa",
+   "penerangan": "Kedai kek dengan kek 3D sebenar: tukar saiz, perisa, krim dan hiasan, pusing dengan jari, nampak isi dalamnya, tiup lilin dan hantar pesanan ke WhatsApp.",
    "ciri": [
-    "Pembina kek SVG",
+    "Kek 3D boleh pusing",
+    "Tiup lilin",
     "Kira harga",
-    "Pesanan WhatsApp",
-    "Menu kad"
+    "Pesanan WhatsApp"
    ],
    "warna": [
-    "#fff7f4",
-    "#e85d8a",
-    "#ffb4c8",
-    "#3b2230"
+    "#ffd58c",
+    "#c3123f",
+    "#33130d",
+    "#ffffff"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/kek.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/kek.html",
@@ -2759,21 +2759,21 @@
   },
   {
    "fail": "sis-pos",
-   "nama": "KedaiPOS — Sistem POS kaunter",
+   "nama": "KedaiPOS — POS dengan resit dicetak langsung",
    "kategori": "Sistem & Aplikasi Web",
-   "gaya": "POS terang, biru",
-   "penerangan": "POS kedai makan: grid produk, troli, diskaun, SST 6%, bayaran tunai/QR/kad, resit cetak dan sejarah.",
+   "gaya": "Biru kobalt + jingga",
+   "penerangan": "POS kedai makan: gambar menu 3D, resit keluar dari mesin semasa mengira, not RM diketik, baki dikira ikut not, QR, kad, SST 6% dan laporan harian.",
    "ciri": [
-    "Troli + diskaun",
-    "SST 6%",
-    "Resit cetak",
-    "Sejarah jualan"
+    "Resit dicetak langsung",
+    "Ketik not RM",
+    "Baki ikut not",
+    "Laporan harian"
    ],
    "warna": [
-    "#f4f6fb",
-    "#2563eb",
-    "#16a34a",
-    "#111827"
+    "#e6ebf5",
+    "#1a44e0",
+    "#ff7a1a",
+    "#0f1830"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/sis-pos.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/sis-pos.html",
@@ -4653,21 +4653,21 @@
   },
   {
    "fail": "shop-kedai-bunga",
-   "nama": "Kelopak & Kasih — Kedai bunga",
+   "nama": "Kelopak & Kasih — Susun jambangan sendiri",
    "kategori": "E-dagang & Kedai",
-   "gaya": "Merah jambu lembut",
-   "penerangan": "Kedai bunga: koleksi jambangan ikut majlis, troli ke WhatsApp dan penjana kad ucapan di canvas yang boleh dimuat turun sebagai PNG.",
+   "gaya": "Merah jambu kabus + hijau hutan",
+   "penerangan": "Kedai bunga dengan meja susun: ketik tangkai bunga 3D, seret ke tempatnya, tukar kertas, harga dikira terus. Ada koleksi siap, troli WhatsApp dan kad ucapan PNG.",
    "ciri": [
-    "Tapis majlis",
-    "Troli WhatsApp",
-    "Kad canvas PNG",
-    "Soalan lazim"
+    "Susun jambangan 3D",
+    "Seret bunga",
+    "Kad ucapan PNG",
+    "Troli WhatsApp"
    ],
    "warna": [
-    "#fff8fa",
-    "#be185d",
-    "#16a34a",
-    "#3b0a24"
+    "#ffffff",
+    "#d3125a",
+    "#f9cfe0",
+    "#0f3326"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/shop-kedai-bunga.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/shop-kedai-bunga.html",
@@ -4697,21 +4697,21 @@
   },
   {
    "fail": "biz-futsal-sewa",
-   "nama": "Arena Futsal 7 — Tempahan gelanggang",
+   "nama": "Arena Futsal 7 — Arena 3D senja ke malam",
    "kategori": "Perniagaan & Servis",
-   "gaya": "Gelap hijau + kuning",
-   "penerangan": "Sewa gelanggang futsal: grid slot 7 hari dengan harga puncak, slot penuh, kalkulator bahagi kos setiap pemain dan WhatsApp.",
+   "gaya": "Biru gelanggang + kuning jersi",
+   "penerangan": "Tempah gelanggang futsal pada gambar arena 3D: gerakkan jam dan arena bertukar senja ke malam, ketik gelanggang kosong, jadual 7 hari dan bahagi kos ikut pemain.",
    "ciri": [
-    "Grid slot",
-    "Harga puncak",
-    "Bahagi kos",
-    "Tema gelap"
+    "Arena senja ke malam",
+    "Ketik gelanggang",
+    "Jadual 7 hari",
+    "Bahagi kos"
    ],
    "warna": [
-    "#0b1a10",
-    "#15803d",
-    "#facc15",
-    "#ecfdf5"
+    "#1a50cf",
+    "#ffd21f",
+    "#0c1226",
+    "#ffffff"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/biz-futsal-sewa.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/biz-futsal-sewa.html",
@@ -4719,21 +4719,21 @@
   },
   {
    "fail": "biz-gerai-menu-qr",
-   "nama": "Gerai Mak Jah — Menu QR & pesanan meja",
+   "nama": "Gerai Mak Jah — Meja makan 3D berpusing & QR meja",
    "kategori": "Perniagaan & Servis",
-   "gaya": "Merah + kuning gerai",
-   "penerangan": "Menu digital gerai makan: tapis kategori, pesanan dengan nombor meja ke WhatsApp dapur, penjana QR meja boleh cetak dan status buka.",
+   "gaya": "Merah cili + kuning kunyit",
+   "penerangan": "Menu gerai dengan meja makan 3D yang boleh dipusing dengan jari: ketik lauk, ia terbang ke dulang, hantar ikut nombor meja dan cetak QR meja yang betul-betul boleh diimbas.",
    "ciri": [
-    "Menu digital",
-    "Nombor meja",
-    "QR meja SVG",
+    "Meja 3D berpusing",
+    "Lauk terbang ke dulang",
+    "QR meja sebenar",
     "Status buka"
    ],
    "warna": [
-    "#fffbeb",
-    "#b91c1c",
-    "#f59e0b",
-    "#33140a"
+    "#ffffff",
+    "#c8141f",
+    "#ffc21c",
+    "#1d1210"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/biz-gerai-menu-qr.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/biz-gerai-menu-qr.html",

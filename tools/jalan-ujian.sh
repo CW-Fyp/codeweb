@@ -80,6 +80,7 @@ echo "== mcp_katalog"; python3 tools/tests/mcp_katalog.py || { echo "GAGAL: mcp_
 echo "== bina_baharu"; python3 tools/tests/bina_baharu.py || { echo "GAGAL: bina_baharu"; GAGAL=1; }
 echo "== ops"; python3 tools/tests/ops.py || { echo "GAGAL: ops"; GAGAL=1; }
 echo "== pameran"; python3 tools/tests/pameran.py || { echo "GAGAL: pameran"; GAGAL=1; }
+echo "== enam"; python3 tools/tests/enam.py || { echo "GAGAL: enam"; GAGAL=1; }
 echo "== kristal_chalet"; python3 tools/tests/kristal_chalet.py || { echo "GAGAL: kristal_chalet"; GAGAL=1; }
 echo "== php_sistem"; python3 tools/tests/php_sistem_test.py > "$T/php.txt" 2>&1; cat "$T/php.txt" | cut -c1-200 | tail -15
 grep -qE "GAGAL|Traceback" "$T/php.txt" && { echo "GAGAL: php_sistem"; GAGAL=1; }
