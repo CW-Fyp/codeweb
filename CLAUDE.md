@@ -399,6 +399,19 @@ Pengguna menghantar 5 video; semuanya dibina semula dengan rekaan dan kod sendir
 - Jangan tulis domain sebenar dalam repo awam ini.
 - Keselamatan: blok `# BEGIN katalog` dalam `.htaccess` laman ditulis oleh skrip (baris cPanel dikekalkan): tiada senarai folder, PHP/ini/fail tersembunyi disekat, HTTPS dipaksa, pengepala keselamatan. Tukar peraturan dalam `cpanel_deploy.sh`, bukan di cPanel.
 
+## v9.64 — Sepuluh laman penuh lagi (225 templat)
+Permintaan: "buat lagi 10, macam website biasa: full page, semua halaman ada, kemas, functional, gempak, mewah dan cantik". Enam baharu dan empat dibina semula, setiap satu 19–90 halaman dalam satu fail, enjin sama dengan v9.63.
+- **Baharu:** `shop-jam` (Zohra), `shop-perabot` (Selasar, perancang bilik), `biz-bank-digital` (Laras), `app-filem` (Panggung), `app-makan` (Lapar), `konten-berita` (Suluh). **Dibina semula (id kekal):** `acara-konsert`, `hartanah`, `klinik`, `kursus`.
+- **Kedai:** objek `DG` mengawal troli, kod diskaun, kos hantar, bayaran 3 langkah, resit dan jejak dalam `shop-jam` dan `shop-perabot`.
+- **Jam:** jarum = SVG yang dipusing `animation` CSS dari sudut masa sebenar; kepala 800px dan tali 400x1820px dirender pada skala sama (2.9 unit = 800px), jadi tali boleh ditukar tanpa melaras.
+- **Perancang bilik:** potongan `x<barang>.webp` dan `l` (cm) memberi ukuran sebenar; tukar `l` jika gambar ditukar.
+- **Pemain filem** = tiga foto bergerak + sari kata; ganti `.ly` dengan `<video src>` untuk filem sebenar.
+- **Kursus:** semakan pelajaran ialah fungsi `v(dokumen, kod, tetingkap)` dalam senarai `K`. Kod pelajar berjalan dalam iframe sandbox; `allow-scripts` hanya untuk pelajaran `js:1`.
+- **Bank dan klinik:** jalur "bank rekaan" dan ayat "bukan diagnosis / hubungi 999" WAJIB kekal selagi ia contoh.
+- Imej: `templates/aset/{jam,perabot,bank}` (Blender, `tools/blender/t_jam.py`, `t_perabot.py`, `t_kad.py`), `{filem,berita,rumah,klinik,kursus,konsert}` (Burst).
+- Ujian: `tools/tests/laman_penuh.py` kini 15 laman dengan aliran masing-masing, serta semakan alamat palsu pada setiap laluan (`palsu()`, menangkap "undefined").
+- Pengajaran: titik di atas gambar `object-fit:cover` mesti dikira semula ikut potongan (`letakTitik()`); `.induk>div{position:absolute}` menangkap semua anak, guna id; margin negatif `.gulung` mesti ikut `--e`. Nama jenama yang juga perkataan biasa (Laras, Jelajah, Kilat) mesti didaftar dalam `kekal` di `tools/en_templat.json`, jika tidak versi English menukarnya.
+
 ## v9.63 — Lima laman penuh berbilang halaman (219 templat)
 Maklum balas: demo lama "straightforward" (tekan terus keluar) dan terlalu minimum. Kini setiap satu ialah laman lengkap 14–32 halaman dalam satu fail HTML, dengan laluan `#/halaman/id`, butang Back berfungsi dan data dalam `localStorage`.
 - **Baharu:** `shop-minyak-wangi` (Senjakala, promosi + jualan), `app-muzik` (Gema, penstriman + langganan; muzik dijana Web Audio, tiada fail lagu), `korp-jentera` (Jenteraya, korporat mesin + pembina barisan). **Dibina semula:** `hotel` (The Seraya), `travel` (Jelajah).

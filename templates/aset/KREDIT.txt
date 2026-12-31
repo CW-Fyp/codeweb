@@ -4,6 +4,9 @@ wangi/ (botol, set, lilin, kumpulan) dan korporat/ (mesin, baris): dijana untuk 
 wangi/fern, daun, hujan2; korporat/kompleks, jurutera, mesyuarat; hotel/spa, laut, sarapan, karang;
 jelajah/ selain turki, turki2: foto dari Burst (https://burst.shopify.com), lesen Burst.
 
+jam/ , perabot/ , bank/: dijana untuk CodeWeb dengan Blender (tools/blender/t_jam.py, t_perabot.py, t_kad.py), bebas digunakan.
+filem/ , berita/ , rumah/ , klinik/ , kursus/ , konsert/: foto dari Burst (https://burst.shopify.com), lesen Burst. Orang dalam foto tiada kaitan dengan nama atau cerita rekaan dalam templat.
+
 hotel/kolam, lobi, sofa, perpustakaan, senja, makan, katil, mandi:
   Amantaka, Luang Prabang, Laos. Foto oleh Basile Morin, CC BY-SA 4.0, melalui Wikimedia Commons. Saiz dikecilkan.
   https://commons.wikimedia.org/wiki/Category:Amantaka

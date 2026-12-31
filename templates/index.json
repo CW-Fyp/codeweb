@@ -1,6 +1,6 @@
 {
  "arahan": "Bila pengguna beri pautan mana-mana templat: hasil akhir sebiji macam asal, tukar maklumat sahaja. Lihat GUNA-TEMPLAT.md.",
- "jumlah": 219,
+ "jumlah": 225,
  "templat": [
   {
    "fail": "penuh-pelancongan",
@@ -1456,6 +1456,138 @@
    "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/dashboard-gelap.jpg"
   },
   {
+   "fail": "shop-jam",
+   "nama": "Zohra — Jenama jam tangan mewah (laman penuh)",
+   "kategori": "E-dagang & Kedai",
+   "gaya": "Biru malam, kelabu perak, huruf nipis",
+   "penerangan": "Laman jenama jam: jam yang berdetik ikut waktu sebenar, pembina jam dengan enam tali dan ukiran, banding model, servis, temu janji butik, troli dan bayaran 3 langkah.",
+   "ciri": [
+    "Jarum ikut waktu sebenar",
+    "Bina jam + ukiran",
+    "Banding 5 model",
+    "Temu janji butik"
+   ],
+   "warna": [
+    "#0a1526",
+    "#e4e7e9",
+    "#2356a8",
+    "#d99a72"
+   ],
+   "pautan": "https://cw-fyp.github.io/codeweb/templates/shop-jam.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/shop-jam.html",
+   "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/shop-jam.jpg"
+  },
+  {
+   "fail": "shop-perabot",
+   "nama": "Selasar — Kedai perabot & perancang bilik (laman penuh)",
+   "kategori": "E-dagang & Kedai",
+   "gaya": "Hijau lumut, karat, bucu bulat",
+   "penerangan": "Kedai perabot: gambar bilik dengan titik harga, perancang bilik ikut ukuran sebenar (seret dan lepas), warna kain, contoh kain percuma, semak penghantaran, troli dan bayaran.",
+   "ciri": [
+    "Perancang bilik",
+    "Titik harga atas gambar",
+    "Tukar warna kain",
+    "Semak poskod"
+   ],
+   "warna": [
+    "#e6e9e0",
+    "#1b2a20",
+    "#b8431f",
+    "#f0c65a"
+   ],
+   "pautan": "https://cw-fyp.github.io/codeweb/templates/shop-perabot.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/shop-perabot.html",
+   "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/shop-perabot.jpg"
+  },
+  {
+   "fail": "biz-bank-digital",
+   "nama": "Laras — Bank digital & aplikasi akaun (laman penuh)",
+   "kategori": "Perniagaan & Servis",
+   "gaya": "Jingga terang, hijau tua, huruf sempit",
+   "penerangan": "Laman bank rekaan dengan aplikasi yang berfungsi: buka akaun, pindah wang, tabung, bekukan kad, carta belanja, kod QR dan kalkulator pembiayaan. Semuanya wang contoh.",
+   "ciri": [
+    "Aplikasi akaun hidup",
+    "Pindah wang + papan nombor",
+    "Tabung yang mengisi",
+    "Kalkulator pembiayaan"
+   ],
+   "warna": [
+    "#ff5a2c",
+    "#141519",
+    "#c9f27a",
+    "#0e4a39"
+   ],
+   "pautan": "https://cw-fyp.github.io/codeweb/templates/biz-bank-digital.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/biz-bank-digital.html",
+   "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/biz-bank-digital.jpg"
+  },
+  {
+   "fail": "app-filem",
+   "nama": "Panggung — Penstriman filem & langganan (laman penuh)",
+   "kategori": "App Mobile",
+   "gaya": "Hitam, kuning lampu, tajuk filem berlainan",
+   "penerangan": "Aplikasi filem: profil keluarga, sambung tonton, pemain dengan sari kata dan bunyi, senarai saya, muat turun, carian ikut mood, pelan bulanan dan tahunan serta bayaran.",
+   "ciri": [
+    "Pemain + sari kata",
+    "Profil keluarga",
+    "Sambung tonton",
+    "Pelan bulanan/tahunan"
+   ],
+   "warna": [
+    "#0b0b0d",
+    "#ffd23f",
+    "#1b1b20",
+    "#f5f3ee"
+   ],
+   "pautan": "https://cw-fyp.github.io/codeweb/templates/app-filem.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/app-filem.html",
+   "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/app-filem.jpg"
+  },
+  {
+   "fail": "app-makan",
+   "nama": "Lapar — Penghantaran makanan (laman penuh)",
+   "kategori": "App Mobile",
+   "gaya": "Merah, putih, makanan 3D",
+   "penerangan": "Aplikasi penghantaran makanan: lapan kedai, pilihan pedas dan tambahan, troli, tip rider, bayaran, peta rider bergerak, pesan semula, kegemaran dan borang rider.",
+   "ciri": [
+    "Peta rider bergerak",
+    "Ubah suai hidangan",
+    "Pesan semula",
+    "Bar troli melekat"
+   ],
+   "warna": [
+    "#e5202a",
+    "#ffffff",
+    "#2a0a0c",
+    "#ffd44f"
+   ],
+   "pautan": "https://cw-fyp.github.io/codeweb/templates/app-makan.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/app-makan.html",
+   "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/app-makan.jpg"
+  },
+  {
+   "fail": "konten-berita",
+   "nama": "Suluh — Portal berita (laman penuh)",
+   "kategori": "Kandungan & Acara",
+   "gaya": "Akhbar putih, biru kobalt, serif besar",
+   "penerangan": "Portal berita: ruang berita, artikel dengan bacaan suara, liputan langsung, undian, teka kata harian, akhbar digital, carian, simpanan, langganan dan bayaran.",
+   "ciri": [
+    "Dengar artikel",
+    "Teka kata harian",
+    "Liputan langsung",
+    "Akhbar digital"
+   ],
+   "warna": [
+    "#ffffff",
+    "#101214",
+    "#1a35d6",
+    "#eef0f3"
+   ],
+   "pautan": "https://cw-fyp.github.io/codeweb/templates/konten-berita.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/konten-berita.html",
+   "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/konten-berita.jpg"
+  },
+  {
    "fail": "app-muzik",
    "nama": "Gema — Penstriman muzik & langganan (laman penuh)",
    "kategori": "App Mobile",
@@ -1701,21 +1833,21 @@
   },
   {
    "fail": "klinik",
-   "nama": "Klinik Sihat Sentosa — Klinik",
+   "nama": "Klinik Sihat Sentosa — Pusat perubatan (laman penuh)",
    "kategori": "Perniagaan & Servis",
-   "gaya": "Bersih, teal",
-   "penerangan": "Klinik dengan servis, doktor bertugas, tempahan slot masa dan FAQ.",
+   "gaya": "Aqua lembut, teal, kuning",
+   "penerangan": "Pusat perubatan: cari doktor, janji temu tiga langkah, tukar dan batal, nombor giliran langsung, lapan jabatan, bantuan memilih jabatan, pakej saringan dan waktu melawat.",
    "ciri": [
-    "Pilih tarikh & slot",
-    "Status dibuka",
-    "Accordion FAQ",
-    "Kad doktor"
+    "Janji temu 3 langkah",
+    "Giliran langsung",
+    "Cari doktor",
+    "Bantu pilih jabatan"
    ],
    "warna": [
-    "#e8f7f5",
-    "#0fa39a",
-    "#0f2e2b",
-    "#ff7a59"
+    "#0b4a4f",
+    "#cdeeea",
+    "#ffd76a",
+    "#b3261e"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/klinik.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/klinik.html",
@@ -1723,21 +1855,21 @@
   },
   {
    "fail": "hartanah",
-   "nama": "Rumahku — Hartanah",
+   "nama": "Rumahku — Portal hartanah (laman penuh)",
    "kategori": "Perniagaan & Servis",
-   "gaya": "Earthy, terakota",
-   "penerangan": "Senarai rumah dengan carian, tapisan, simpan kegemaran dan kalkulator pinjaman.",
+   "gaya": "Ungu tua, jingga lembut",
+   "penerangan": "Portal hartanah: carian dengan peta yang boleh digerakkan, tapisan, galeri, pelan lantai, ansuran, banding tiga rumah, tempah lawatan, ejen dan anggaran nilai rumah.",
    "ciri": [
-    "Carian & tapisan",
-    "Jual / sewa",
-    "Kegemaran",
-    "Kalkulator pinjaman"
+    "Peta + senarai",
+    "Pelan lantai",
+    "Banding rumah",
+    "Tempah lawatan"
    ],
    "warna": [
-    "#faf7f2",
-    "#c2643d",
-    "#26302b",
-    "#e8e1d5"
+    "#35103c",
+    "#ff7a59",
+    "#efecf2",
+    "#ffffff"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/hartanah.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/hartanah.html",
@@ -1833,21 +1965,21 @@
   },
   {
    "fail": "kursus",
-   "nama": "Akademi Kod — Kursus online",
+   "nama": "Akademi Kod — Kursus dalam talian (laman penuh)",
    "kategori": "Kandungan & Acara",
-   "gaya": "Playful neo-brutal",
-   "penerangan": "Platform kursus dengan kad kemajuan, silibus accordion, tenaga pengajar dan harga.",
+   "gaya": "Biru langit, tomato, kuning",
+   "penerangan": "Laman kursus: editor kod hidup yang menyemak jawapan, kuiz, kemajuan harian, sijil dengan nama, laluan kerjaya, pelan, bayaran dan halaman untuk sekolah.",
    "ciri": [
-    "Progress bar",
-    "Silibus accordion",
-    "Butang tekan",
-    "Testimoni snap"
+    "Editor kod hidup",
+    "Semakan jawapan",
+    "Sijil cetak",
+    "Kemajuan harian"
    ],
    "warna": [
-    "#fffbea",
-    "#5b5bd6",
-    "#ffd23f",
-    "#ff7ab6"
+    "#a9dcff",
+    "#0d1b3d",
+    "#ff4a26",
+    "#ffd94a"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/kursus.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/kursus.html",
@@ -3551,21 +3683,21 @@
   },
   {
    "fail": "acara-konsert",
-   "nama": "PULSE Fest — Konsert & Festival",
+   "nama": "PULSE Fest — Konsert & festival (laman penuh)",
    "kategori": "Pelancaran",
-   "gaya": "Neon gelap, glitch",
-   "penerangan": "Festival muzik: tajuk glitch, visualizer audio simulasi, kiraan detik, barisan artis tilt 3D, jadual tab, tiket flip + troli dan peta SVG.",
+   "gaya": "Merah jambu, hitam, foto dua warna",
+   "penerangan": "Laman festival: dua belas artis dengan pratonton rentak, jadual peribadi, peta zon dan kerusi, pilihan kerusi terbaik, pemasa tempahan, bayaran dan tiket QR.",
    "ciri": [
-    "Visualizer canvas",
-    "Glitch + tilt 3D",
-    "Tiket flip + troli",
-    "Jadual tab"
+    "Peta kerusi",
+    "Pilih kerusi terbaik",
+    "Tiket QR",
+    "Pratonton rentak"
    ],
    "warna": [
-    "#0a0714",
-    "#ff2d95",
-    "#00e5ff",
-    "#faff3d"
+    "#ff62a5",
+    "#120309",
+    "#ffa3cb",
+    "#ffffff"
    ],
    "pautan": "https://cw-fyp.github.io/codeweb/templates/acara-konsert.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/acara-konsert.html",

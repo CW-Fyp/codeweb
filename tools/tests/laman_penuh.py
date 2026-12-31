@@ -3,7 +3,8 @@
 import sys, re
 from playwright.sync_api import sync_playwright
 U = sys.argv[1] if len(sys.argv) > 1 else 'http://127.0.0.1:8770/codeweb'
-SEMUA = ['app-muzik', 'shop-minyak-wangi', 'korp-jentera', 'hotel', 'travel']
+SEMUA = ['app-muzik', 'shop-minyak-wangi', 'korp-jentera', 'hotel', 'travel',
+         'shop-jam', 'shop-perabot', 'biz-bank-digital', 'app-filem', 'app-makan', 'konten-berita', 'acara-konsert', 'hartanah', 'klinik', 'kursus']
 IDS = sys.argv[2:] or SEMUA
 LULUS = GAGAL = 0
 MELAYU = re.compile(r'\b(yang|untuk|dengan|anda|kami|tidak|semua|boleh|sudah|dalam|daripada|sebelum|selepas|pilih|tambah|hari|malam|bilik|jumlah|bayaran|kembali)\b', re.I)
@@ -114,7 +115,90 @@ def travel(g, en):
     p = g.evaluate("(()=>{const o=simpan('beli')[0];return [o.jum,o.by]})()"); ok('deposit 20%', p[1] == -(-p[0] * 2 // 10), p); tanda(g, '[data-p="0"]'); g.reload(); g.wait_for_timeout(500); ok('senarai bawaan kekal', g.is_checked('[data-p="0"]'))
     ke(g, 'khas'); isi(g, dict(mana='<i>x</i>', bila='2027-05', nama='Aina', telefon='0123456789')); g.click('#kf .bt'); g.wait_for_timeout(1300); ok('trip khas selamat', 'KH-' in T(g, '#kf') and g.locator('#kf i').count() == 0)
 
-F = {'app-muzik': muzik, 'shop-minyak-wangi': wangi, 'korp-jentera': jentera, 'hotel': hotel, 'travel': travel}
+def klik(g, s, t=350): g.locator(s).first.evaluate("x=>x.scrollIntoView({block:'center',behavior:'instant'})"); g.locator(s).first.click(); g.wait_for_timeout(t)
+ORANG = dict(nama='Aina Contoh', emel='aina@contoh.my', telefon='012-345 6789')
+
+def beli(g, awal):
+    """Troli kongsi: 3 langkah bayaran, resit dan jejak."""
+    ke(g, 'bayar'); klik(g, '.lk .on .bt'); ok('borang kosong ditolak', g.locator('.lk .on [aria-invalid=true]').count() >= 3)
+    isi(g, ORANG); klik(g, '.lk .on .bt'); isi(g, dict(alamat='1 Jalan Contoh', poskod='84000', bandar='Muar')); klik(g, '.lk .on .bt')
+    kad(g, '.lk .on form'); klik(g, '.lk .on .bt.p', 1500); ok('pesanan siap', f'#/selesai/{awal}-' in g.url, g.url)
+    r = g.url.split('/')[-1]; ok('troli kosong', g.evaluate('kira().n') == 0); ke(g, 'jejak'); g.fill('#jr', r.lower()); klik(g, '#jf .bt'); ok('jejak', g.locator('.ps .on').count() >= 1)
+
+def jamtangan(g, en):
+    ke(g, 'jam/subuh'); a = g.evaluate("getComputedStyle($('.wj .sa')).transform"); g.wait_for_timeout(700); ok('jarum bergerak', a != g.evaluate("getComputedStyle($('.wj .sa')).transform"))
+    d = g.evaluate("(()=>{const n=new Date(),m=new DOMMatrix(getComputedStyle($('.wj .mi')).transform),a=(Math.atan2(m.b,m.a)*180/Math.PI+360)%360;return Math.abs(a-(n.getMinutes()+n.getSeconds()/60)*6)%360})()"); ok('minit tepat', d < 1 or d > 359, d)
+    klik(g, '[data-a=tali][data-v="subuh|emas"]'); ok('tali tukar harga', '5,540' in T(g, '.hg'), T(g, '.hg')); ke(g, 'bina/subuh'); klik(g, '[data-a=bl][data-v=ukir]'); g.fill('#ukir', '<b>Aina</b>'); ok('ukiran selamat', g.locator('#uk b').count() == 0 and '5,690' in T(g, '.pd div .hg')); klik(g, '[data-a=beli]')
+    ke(g, 'troli'); g.fill('#kod', 'zohra5'); klik(g, '[data-a=kod]'); ok('diskaun 5%', '284.5' in T(g, '.rs'), T(g, '.rs')); beli(g, 'ZH')
+    ke(g, 'temu'); isi(g, dict(nama='Aina', telefon='0123456789')); klik(g, '#tm .bt'); ok('masa wajib', T(g, '#tr2') != ''); klik(g, '[data-a=masa]:not(:disabled)'); klik(g, '#tm .bt', 1300); ok('temu janji', g.evaluate("simpan('temu').length") == 1)
+
+def perabot(g, en):
+    ke(g, ''); klik(g, '.tk:not([hidden])'); ok('titik harga', 'RM' in T(g, '.kad3')); ke(g, 'susun'); n = g.locator('.pr2').count(); klik(g, '[data-a=letak][data-v=lampu]'); ok('tambah barang', g.locator('.pr2').count() == n + 1)
+    e = g.locator('.pr2.on'); x = g.evaluate('S.I.at(-1).x'); e.focus(); g.keyboard.press('ArrowLeft'); ok('anak panah', g.evaluate('S.I.at(-1).x') == x - 2)
+    b = g.locator('.pr2.on').bounding_box(); g.evaluate("$('#pn').scrollIntoView({block:'center'})"); b = g.locator('.pr2.on').bounding_box(); x = g.evaluate('S.I.at(-1).x'); g.mouse.move(b['x'] + b['width'] / 2, b['y'] + b['height'] / 2); g.mouse.down(); g.mouse.move(b['x'] + b['width'] / 2 - 40, b['y'] + b['height'] / 2, steps=4); g.mouse.up(); ok('seret', g.evaluate('S.I.at(-1).x') < x or x <= 2, x)
+    a = g.locator('.pr2').first.evaluate('x=>x.offsetWidth'); g.evaluate("$('#lb').value=640;$('#lb').dispatchEvent(new Event('input',{bubbles:true}))"); ok('skala ikut dinding', g.locator('.pr2').first.evaluate('x=>x.offsetWidth') < a); klik(g, '[data-a=beliBilik]'); ok('bilik ke troli', g.evaluate('kira().n') == n + 1)
+    beli(g, 'SL'); ke(g, 'kain')
+    for k in range(4): g.locator('.kf input').nth(k).click()
+    ok('maksimum tiga kain', g.locator('.kf input:checked').count() == 3); ke(g, 'hantar'); g.fill('#ht [name=poskod]', '88000'); klik(g, '#ht .bt'); ok('poskod Sabah', 'Sabah' in T(g, '#hs')); g.evaluate("$('#q').value='meja';$('#cr').requestSubmit()") if not en else g.evaluate("$('#q').value='table';$('#cr').requestSubmit()"); g.wait_for_timeout(300); ok('carian', g.locator('.pr article').count() >= 2)
+
+def bank(g, en):
+    ke(g, 'buka'); klik(g, '#wf .bt'); ok('nama wajib', g.locator('#wf [aria-invalid=true]').count() == 1); isi(g, dict(nama='Aina Contoh')); klik(g, '#wf .bt'); isi(g, dict(emel='a@contoh.my', telefon='0123456789')); klik(g, '#wf .bt'); g.locator('.op label').nth(2).click(); klik(g, '#wf .bt'); g.check('[name=setuju]'); klik(g, '#wf .bt', 1400); ok('akaun dibuka', g.url.endswith('#/akaun') and 'Aina' in T(g, '#u h1'), g.url)
+    b = g.evaluate('S.baki'); ke(g, 'pindah'); klik(g, '[data-a=semakT]', 100); ok('jumlah wajib', T(g, '#te') != ''); [klik(g, f'[data-a=papan][data-v="{x}"]', 40) for x in '25.505']; ok('dua perpuluhan', T(g, '#tj') == 'RM 25.50', T(g, '#tj')); klik(g, '[data-a=semakT]'); klik(g, '[data-a=hantarT]', 1300); ok('baki tepat', abs(g.evaluate('S.baki') - (b - 25.5)) < .001, g.evaluate('S.baki'))
+    klik(g, '[data-a=lagiT]'); [klik(g, f'[data-a=papan][data-v="{x}"]', 30) for x in '99999']; klik(g, '[data-a=semakT]'); ok('lebih baki ditolak', g.evaluate('T.l') == 0)
+    ke(g, 'tabung'); isi(g, dict(n='<i>Uji</i>', mahu='100')); klik(g, '#tf .bt'); ok('tabung selamat', g.locator('.tg').count() == 4 and g.locator('.tg i').count() == 0); g.locator('.tg').nth(3).locator('button').first.click(); ok('isi tabung', 'RM 50' in g.locator('.tg').nth(3).inner_text())
+    ke(g, 'kadsaya'); g.check('[data-k=beku]'); ke(g, 'akaun'); ok('kad beku', g.evaluate('S.kad.beku')); ke(g, 'pinjam'); ok('ansuran betul', '1,826' in T(g, '#pa'), T(g, '#pa')); ke(g, 'imbas'); ok('kod QR', g.locator('#qr svg').count() == 1); ke(g, 'belanja'); klik(g, '[data-a=tapis]'); ok('tapis jenis', g.locator('.ur li').count() < g.evaluate('S.trx.length'))
+
+def filem(g, en):
+    ke(g, 'pelan'); klik(g, '[data-a=kitar][data-v="1"]'); ok('tahunan', '350' in T(g, '.pl .u')); klik(g, '.pl .u .bt'); klik(g, '#df > .bt'); ok('borang ditolak', g.locator('#df [aria-invalid=true]').count() >= 2); isi(g, dict(nama='Aina', emel='a@contoh.my')); kad(g, '#df'); klik(g, '#df > .bt', 1400); ok('ke profil', g.url.endswith('#/profil')); g.locator('.pf button').nth(3).click(); g.wait_for_timeout(400)
+    ok('profil budak hanya U', g.evaluate("[...document.querySelectorAll('.br .kd')].every(a=>f(a.hash.split('/')[2]).u==='U')")); ke(g, 'profil'); g.locator('.pf button').first.click(); g.wait_for_timeout(400); ke(g, 'filem/kota'); klik(g, '[data-a=senarai]'); klik(g, '[data-a=turun]', 1700); ok('muat turun', g.evaluate("D.turun.includes('kota')&&D.senarai.includes('kota')"))
+    ke(g, 'main/kota'); g.wait_for_timeout(900); t = g.evaluate('P.t'); ok('tayangan berjalan', t > .3, t); g.evaluate('A.pLompat(10)'); g.wait_for_timeout(300); ok('sari kata', T(g, '#sk') != '', g.evaluate('P.t')); g.keyboard.press(' '); g.wait_for_timeout(100); a = g.evaluate('P.t'); g.wait_for_timeout(300); ok('jeda', g.evaluate('P.t') == a); g.evaluate('A.pBunyi()'); ok('bunyi', g.evaluate('!!P.ac')); ke(g, 'rumah'); ok('sambung tonton', g.evaluate('D.maju.kota>5&&P===null'))
+    ke(g, 'cari'); g.fill('#cr', 'zzz'); ok('carian kosong', g.locator('#ch .kosong').count() == 1); ke(g, 'akaun'); klik(g, '[data-a=batal]'); ok('batal langganan', g.evaluate("simpan('ahli')===null"))
+
+def makan(g, en):
+    ke(g, 'r/utara'); klik(g, '.hd button'); g.check('#of [name=x] >> nth=0'); klik(g, '#q\\+', 100); ok('harga pilihan', '28.00' in T(g, '#ob'), T(g, '#ob')); klik(g, '#ob'); ok('diskaun kedai', abs(g.evaluate('kira().dk') - 5.6) < .01); ke(g, 'r/bara'); klik(g, '.hd button'); klik(g, '#ob'); ok('satu kedai sahaja', g.evaluate("S.kedai==='bara'&&S.I.length===1&&kira().p===0"))
+    ke(g, 'troli'); klik(g, '#by'); ok('borang ditolak', g.locator('#bf [aria-invalid=true]').count() >= 2); isi(g, dict(nama='Aina', telefon='0123456789', nota='<b>x</b>')); tanda(g, '#bf input[name=tip][value="4"]'); ok('tip', '18.90' in T(g, '#by'), T(g, '#by')); kad(g, '#bf'); klik(g, '#by', 1500); ok('jejak langsung', '#/jejak/LP-' in g.url and T(g, '#je') != '', g.url)
+    r = g.url.split('/')[-1]; g.evaluate("r=>{const O=simpan('pesan');O[r].t-=8e4;simpan('pesan',O);segar()}", r); g.wait_for_timeout(300); ok('sampai', g.locator('#lk .on').count() == 5); ke(g, 'pesanan'); klik(g, '[data-a=lagi]'); ok('pesan semula', g.evaluate('S.I.length') == 1); ke(g, 'kedai'); klik(g, '.ht'); ok('kegemaran', g.evaluate('S.suka.length') == 1); g.fill('#ci', 'laksa'); ok('carian', g.locator('#hs article').count() == 1)
+
+def berita(g, en):
+    ke(g, 'berita/padi'); klik(g, '[data-a=simpanB]'); isi(g, dict(nama='Aina', teks='<img src=x onerror=alert(1)>')); klik(g, '#uf .bt', 1300); ok('pendapat selamat', g.locator('#u section li img').count() == 0 and g.locator('#u section li').count() == 1); ke(g, 'simpanan'); ok('simpanan', g.locator('.g3 article').count() == 1)
+    ke(g, ''); klik(g, '[data-a=undi]'); j = sum(int(x.strip('%')) for x in g.locator('.un button b').all_inner_texts()); ok('undian', 98 <= j <= 102, j); ke(g, 'teka'); w = g.evaluate('TK.j'); ok('huruf berulang', g.evaluate("nilai('SAWAH','HUJAN').join('')") == 'tttbk'); [klik(g, f'[data-a=huruf][data-v="{h}"]', 20) for h in w + '↵']; ok('teka kata menang', g.locator('.tk .b').count() == 5); ke(g, 'langsung'); g.wait_for_timeout(4800); ok('kemas kini langsung', g.locator('.lb article').count() == 6)
+    ke(g, 'cari'); g.fill('#cr', 'goats' if en else 'kambing'); ok('carian', g.locator('#hs article').count() >= 1); ke(g, 'bayar/penuh'); isi(g, dict(nama='Aina', emel='a@contoh.my')); kad(g, '#bf'); klik(g, '#bf > .bt', 1400); ok('langganan', 'SU-' in T(g, '#bf'))
+
+def konsert(g, en):
+    ke(g, 'jadual'); klik(g, '.jd button.s'); ok('jadual saya', T(g, '#nj') == '1'); ke(g, 'artis/kilat'); klik(g, '#dg', 700); ok('bunyi', g.evaluate("(()=>{const d=new Uint8Array(64);au.an.getByteFrequencyData(d);return d.some(x=>x>20)})()")); klik(g, '#dg')
+    ke(g, 'tiket'); klik(g, '[data-a=bil][data-v="3"]'); klik(g, 'button[data-a=zon][data-v=b]'); ok('belum pilih', g.locator('#tr:disabled').count() == 1); klik(g, '[data-a=auto]'); k = g.evaluate('B.k.map(x=>x.split("-").map(Number))'); ok('sebelah-menyebelah', len(k) == 3 and len({x[0] for x in k}) == 1 and k[2][1] - k[0][1] == 2, k); ok('jumlah', '765' in T(g, '#tr'), T(g, '#tr')); klik(g, '#tr'); isi(g, ORANG); kad(g, '#bf'); klik(g, '#bf > .bt', 1500); ok('tiga tiket QR', g.locator('.tk svg').count() == 3 and '#/tiketku/PF-' in g.url, g.url)
+    ke(g, 'tiket'); klik(g, 'button[data-a=zon][data-v=pit]'); ok('pemasa', re.match(r'[78]:\d\d', T(g, '.jam')) is not None); g.evaluate('B.t-=9*6e4'); g.wait_for_timeout(900); ok('masa tamat', g.url.endswith('#/tiket') and g.evaluate('B.z') is None, g.url)
+
+def rumah(g, en):
+    ke(g, 'cari/beli'); n = g.locator('#ls .kd').count(); g.select_option('#tf [name=b]', '5'); ok('tapis bilik', 0 < g.locator('#ls .kd').count() < n and g.locator('.pn').count() == g.locator('#ls .kd').count()); g.select_option('#tf [name=h]', '600000'); ok('tiada hasil', g.locator('#ls .kosong').count() == 1); klik(g, '[data-a=kosongT]'); g.locator('.pn').first.evaluate('x=>x.click()'); ok('kad peta', g.locator('.kpt').count() == 1)
+    klik(g, '[data-a=zum]'); ok('zum', g.evaluate('P.z') == 1.4); [g.locator('#ls .bdg').nth(k).evaluate('x=>x.click()') for k in range(4)]; ok('maksimum tiga', g.evaluate('D.banding.length') == 3); ke(g, 'banding'); ok('banding', g.locator('#u thead th').count() == 3)
+    ke(g, 'rumah/senja'); klik(g, '.gl button'); ok('galeri', g.locator('#lb[open]').count() == 1); g.click('#lb [data-a=tutup]'); klik(g, '.pl g', 100); ok('ukuran bilik', '320' in T(g, '#pj'), T(g, '#pj')); ok('ansuran', '12,394' in T(g, '#ao'), T(g, '#ao')); isi(g, dict(nama='Aina', telefon='0123456789')); klik(g, '#lf .bt.p'); ok('masa wajib', T(g, '#lr') != ''); klik(g, '[data-a=lMasa]:not(:disabled)'); klik(g, '#lf .bt.p', 1300); ke(g, 'lawatan'); ok('lawatan', g.locator('#u li').count() == 1); klik(g, '[data-a=batalL]'); ok('batal lawatan', g.evaluate('D.lawat.length') == 0)
+    ke(g, 'jual'); isi(g, dict(s='1200', b='3', nama='Aina', telefon='0123456789')); klik(g, '#jf .bt', 1300); ok('anggaran', 'RM' in T(g, '#ng'))
+
+def klinik(g, en):
+    ke(g, 'doktor'); g.select_option('#df [name=j]', 'kan'); ok('tapis jabatan', g.locator('#dl article').count() == 2); ke(g, 'janji/wei'); ok('teruskan ditahan', g.locator('#wt:disabled').count() == 1); klik(g, '[data-a=wM]:not(:disabled)'); klik(g, '#wt'); klik(g, '#wf .bt'); ok('borang ditolak', g.locator('#wf [aria-invalid=true]').count() >= 2); isi(g, dict(nama='Aina Contoh', telefon='0123456789')); klik(g, '#wf .bt', 1400); ok('disahkan', '#/urus/KS-' in g.url, g.url)
+    with g.expect_download() as d: klik(g, '[data-a=kalendar]')
+    s = open(d.value.path()).read(); ok('kalendar', 'DTSTART' in s and 'END:VCALENDAR' in s); j = g.evaluate("Object.values(JT())[0]"); ok('slot diambil', g.evaluate("j=>penuh(dr(j.d),new Date(j.h),MS.indexOf(j.m))", j)); klik(g, '[data-a=batalJ]'); ok('batal', g.evaluate("Object.keys(JT()).length") == 0)
+    ke(g, 'giliran'); klik(g, '[data-a=ambilG]', 700); ok('nombor giliran', g.evaluate("simpan('giliran').n>0")); g.evaluate("(()=>{const x=simpan('giliran');x.t-=3e4;simpan('giliran',x)})();segar()"); g.wait_for_timeout(700); ok('giliran sampai', '3' in T(g, '#gk .td')); ke(g, 'pilih'); klik(g, '.gj button >> nth=6'); ok('cadangan jabatan', g.locator('#cd h2').count() == 1)
+
+def kursus(g, en):
+    ke(g, 'belajar/html/1'); klik(g, '#sk', 600); ok('jawapan asal ditolak', 'tk' in g.get_attribute('#sm', 'class'))
+    J = {1: '<h1>Siti</h1>', 2: '<ul><li>a</li><li>b</li><li>c</li></ul>', 3: '<a href="https://contoh.my">x</a>'}
+    for n, k in J.items(): ke(g, f'belajar/html/{n}'); g.wait_for_timeout(200); g.fill('#ek', k); g.wait_for_timeout(350); klik(g, '#sk', 600); ok(f'html {n}', 'ok' in g.get_attribute('#sm', 'class'), T(g, '#sm'))
+    ke(g, 'belajar/html/4')
+    for j in (1, 0, 2): g.locator('.op button').nth(j).click(); g.wait_for_timeout(1300)
+    ok('kuiz lulus', '3 / 3' in T(g, '#kz')); klik(g, '#kz .bt'); g.fill('#ns', '<u>Siti</u>'); ok('sijil selamat', g.locator('#nj u').count() == 0 and 'Siti' in T(g, '#nj'))
+    for n, k in ((1, '<style>body{background:gold}</style>'), (2, '<style>.kad{padding:20px}</style><div class="kad">x</div>')): ke(g, f'belajar/css/{n}'); g.wait_for_timeout(200); g.fill('#ek', k); klik(g, '#sk', 600); ok(f'css {n}', 'ok' in g.get_attribute('#sm', 'class'), T(g, '#sm'))
+    ke(g, 'belajar/js/1'); ok('perlu langganan', g.locator('.pl article').count() == 3); ke(g, 'bayar/bulan'); isi(g, dict(nama='Aina', emel='a@contoh.my')); kad(g, '#bf'); klik(g, '#bf > .bt', 1400); ke(g, 'belajar/js/1'); g.wait_for_timeout(200); g.fill('#ek', '<button id="b">x</button><p id="mesej">.</p><script>b.onclick=()=>{mesej.textContent="Siap"}</script>'); klik(g, '#sk', 700); ok('js', 'ok' in g.get_attribute('#sm', 'class'), T(g, '#sm'))
+
+def palsu(g, i):  # alamat yang tiada mesti ditolak elok, bukan "undefined"
+    for r in g.evaluate("Object.keys(H)"):
+        for x in ('', '/tiadaxyz', '/1/tiadaxyz'):
+            g.evaluate("h=>location.hash=h", f'#/{r}{x}'); g.wait_for_timeout(70); m = re.search(r".{0,30}\b(undefined|NaN)\b|\[object ", g.inner_text('body') + ' ' + g.title()); ok(f'{i} alamat palsu {r}{x}', not m, m and m.group(0))
+    g.evaluate("location.hash='#/'"); g.wait_for_timeout(200)
+
+J = {}
+F = {'shop-jam': jamtangan, 'shop-perabot': perabot, 'biz-bank-digital': bank, 'app-filem': filem, 'app-makan': makan, 'konten-berita': berita, 'acara-konsert': konsert, 'hartanah': rumah, 'klinik': klinik, 'kursus': kursus, 'app-muzik': muzik, 'shop-minyak-wangi': wangi, 'korp-jentera': jentera, 'hotel': hotel, 'travel': travel}
 with sync_playwright() as p:
     b = p.chromium.launch(args=['--autoplay-policy=no-user-gesture-required'])
     for d, w, h, en in (('templates', 390, 844, 0), ('templates', 1280, 800, 0), ('templates-en', 360, 740, 1)):
@@ -123,7 +207,7 @@ with sync_playwright() as p:
             g.on('pageerror', lambda e: E.append(str(e)[:200])); g.on('console', lambda m: E.append(m.text[:160]) if m.type == 'error' else None)
             print(f'== {i} {w}px {"EN" if en else "BM"}', flush=True)
             try:
-                g.goto(f'{U}/{d}/{i}.html'); g.wait_for_timeout(500); n = rangkak(g, i, en, w); ok(i + ' banyak halaman', n >= 14, n); F[i](g, en); print('  ', n, 'halaman', flush=True)
+                g.goto(f'{U}/{d}/{i}.html'); g.wait_for_timeout(500); palsu(g, i) if w > 1000 else 0; J.setdefault(i, g.title().split('—')[-1]); ok(i + ' jenama tak diterjemah', J[i] == g.title().split('—')[-1], g.title()); n = rangkak(g, i, en, w); ok(i + ' banyak halaman', n >= 14, n); F[i](g, en); print('  ', n, 'halaman', flush=True)
             except Exception as e: ok(f'{i} aliran', False, str(e)[:500])
             ok(i + ' tiada ralat', not E, E[:3]); c.close()
     b.close()
