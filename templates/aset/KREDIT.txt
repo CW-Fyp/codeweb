@@ -5,6 +5,7 @@ wangi/fern, daun, hujan2; korporat/kompleks, jurutera, mesyuarat; hotel/spa, lau
 jelajah/ selain turki, turki2: foto dari Burst (https://burst.shopify.com), lesen Burst.
 
 jam/ , perabot/ , bank/: dijana untuk CodeWeb dengan Blender (tools/blender/t_jam.py, t_perabot.py, t_kad.py), bebas digunakan.
+daging/: foto dari Burst, latar dibuang; kiub, hirisan, rusuk, brisket, sirloin dan jalur dijana dengan Blender (tools/blender/t_daging.py).
 filem/ , berita/ , rumah/ , klinik/ , kursus/ , konsert/: foto dari Burst (https://burst.shopify.com), lesen Burst. Orang dalam foto tiada kaitan dengan nama atau cerita rekaan dalam templat.
 
 hotel/kolam, lobi, sofa, perpustakaan, senja, makan, katil, mandi:

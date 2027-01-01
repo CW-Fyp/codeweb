@@ -399,6 +399,15 @@ Pengguna menghantar 5 video; semuanya dibina semula dengan rekaan dan kod sendir
 - Jangan tulis domain sebenar dalam repo awam ini.
 - Keselamatan: blok `# BEGIN katalog` dalam `.htaccess` laman ditulis oleh skrip (baris cPanel dikekalkan): tiada senarai folder, PHP/ini/fail tersembunyi disekat, HTTPS dipaksa, pengepala keselamatan. Tukar peraturan dalam `cpanel_deploy.sh`, bukan di cPanel.
 
+## v9.65 — `shop-daging`: kedai daging penuh daripada video (226 templat)
+Rujukan: video aplikasi kedai daging (merah pekat, helaian krem bulat, nav bawah dengan bulatan bergerak, mod gelap). Jenama rekaan "Kerat"; nama dan tulisan dalam video TIDAK disalin.
+- Telefon = rupa aplikasi (kepala merah, kategori bulat, sepanduk, `.nb` nav bawah; halaman potongan menyembunyikan nav dan menunjukkan bar berat + Tambah). Komputer = laman web penuh.
+- Produk `P`: `h` RM sekilo, `s` langkah berat (0.25 kg jika tiada), `z` bahagian pada peta `Z`, `po` soalan pilihan. Gambar: `<id>.webp` (potongan lutsinar) dan `g_<id>.webp` (latar gelap).
+- `_dagang.js` kini menyokong barang timbang: pilihan `DG.lg`, `f`, `mx`, `jeda`, `jam`, `roti` (kedai lain tidak berubah).
+- Panduan suhu: 63°C + rehat 3 minit (steak), 71°C (cincang). Kekalkan. Tulisan halal mesti diganti dengan nombor sijil sebenar pemilik.
+- Imej: foto Burst dipotong latarnya; `kiub, hirisan, rusuk, brisket, sirloin, jalur` dari `tools/blender/t_daging.py` (tekstur diambil daripada foto daging).
+- Ujian: fungsi `daging` dalam `tools/tests/laman_penuh.py`.
+
 ## v9.64 — Sepuluh laman penuh lagi (225 templat)
 Permintaan: "buat lagi 10, macam website biasa: full page, semua halaman ada, kemas, functional, gempak, mewah dan cantik". Enam baharu dan empat dibina semula, setiap satu 19–90 halaman dalam satu fail, enjin sama dengan v9.63.
 - **Baharu:** `shop-jam` (Zohra), `shop-perabot` (Selasar, perancang bilik), `biz-bank-digital` (Laras), `app-filem` (Panggung), `app-makan` (Lapar), `konten-berita` (Suluh). **Dibina semula (id kekal):** `acara-konsert`, `hartanah`, `klinik`, `kursus`.

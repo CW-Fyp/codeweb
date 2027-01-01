@@ -1,6 +1,6 @@
 {
  "arahan": "Bila pengguna beri pautan mana-mana templat: hasil akhir sebiji macam asal, tukar maklumat sahaja. Lihat GUNA-TEMPLAT.md.",
- "jumlah": 225,
+ "jumlah": 226,
  "templat": [
   {
    "fail": "penuh-pelancongan",
@@ -1586,6 +1586,28 @@
    "pautan": "https://cw-fyp.github.io/codeweb/templates/konten-berita.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/konten-berita.html",
    "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/konten-berita.jpg"
+  },
+  {
+   "fail": "shop-daging",
+   "nama": "Kerat — Kedai daging halal premium (laman penuh)",
+   "kategori": "E-dagang & Kedai",
+   "gaya": "Merah pekat, krem, serif tebal, mod gelap",
+   "penerangan": "Kedai daging gaya aplikasi: pilih tebal dan berat, tahap masak, peta potongan lembu, resipi dengan pemasa, kotak bulanan, kira kenduri, troli terbang, bayaran dan mod gelap.",
+   "ciri": [
+    "Timbang ikut gram",
+    "Peta potongan lembu",
+    "Resipi + pemasa",
+    "Mod gelap"
+   ],
+   "warna": [
+    "#fbf5f2",
+    "#1c0d0b",
+    "#8f0d17",
+    "#a5121e"
+   ],
+   "pautan": "https://cw-fyp.github.io/codeweb/templates/shop-daging.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/shop-daging.html",
+   "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/shop-daging.jpg"
   },
   {
    "fail": "app-muzik",
