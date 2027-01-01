@@ -1,6 +1,6 @@
 {
  "arahan": "Bila pengguna beri pautan mana-mana templat: hasil akhir sebiji macam asal, tukar maklumat sahaja. Lihat GUNA-TEMPLAT.md.",
- "jumlah": 226,
+ "jumlah": 228,
  "templat": [
   {
    "fail": "penuh-pelancongan",
@@ -1608,6 +1608,50 @@
    "pautan": "https://cw-fyp.github.io/codeweb/templates/shop-daging.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/shop-daging.html",
    "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/shop-daging.jpg"
+  },
+  {
+   "fail": "konten-undang-web",
+   "nama": "Pagar — 20 semakan undang-undang laman web (laman penuh)",
+   "kategori": "Kandungan & Acara",
+   "gaya": "Putih, hitam, highlighter hijau limau",
+   "penerangan": "Laman penerangan 20 perkara supaya laman tidak disaman: contoh salah dan betul, penjana notis privasi dwibahasa, semakan banner kuki, penguji kontras, undang-undang ikut perniagaan dan arahan AI.",
+   "ciri": [
+    "20 perkara + contoh",
+    "Penjana polisi",
+    "Penguji kontras",
+    "Senarai semak"
+   ],
+   "warna": [
+    "#ffffff",
+    "#101411",
+    "#d9f545",
+    "#f0f3ee"
+   ],
+   "pautan": "https://cw-fyp.github.io/codeweb/templates/konten-undang-web.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/konten-undang-web.html",
+   "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/konten-undang-web.jpg"
+  },
+  {
+   "fail": "shop-seramik",
+   "nama": "Jeluk — Kedai seramik patuh undang-undang (laman penuh)",
+   "kategori": "E-dagang & Kedai",
+   "gaya": "Kuning kunyit, biru kobalt, huruf lebar",
+   "penerangan": "Kedai lengkap yang memakai 20 perkara undang-undang: pilihan kuki, notis dwibahasa, muat turun dan padam data, mohon pulangan, ulasan pembeli sahaja, bukti dakwaan dan tetapan paparan.",
+   "ciri": [
+    "Persetujuan kuki",
+    "Data anda",
+    "Mohon pulangan",
+    "Ulasan pembeli sahaja"
+   ],
+   "warna": [
+    "#ffc02e",
+    "#0a1740",
+    "#123a9e",
+    "#e9eff9"
+   ],
+   "pautan": "https://cw-fyp.github.io/codeweb/templates/shop-seramik.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/shop-seramik.html",
+   "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/shop-seramik.jpg"
   },
   {
    "fail": "app-muzik",

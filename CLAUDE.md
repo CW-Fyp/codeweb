@@ -399,6 +399,14 @@ Pengguna menghantar 5 video; semuanya dibina semula dengan rekaan dan kod sendir
 - Jangan tulis domain sebenar dalam repo awam ini.
 - Keselamatan: blok `# BEGIN katalog` dalam `.htaccess` laman ditulis oleh skrip (baris cPanel dikekalkan): tiada senarai folder, PHP/ini/fail tersembunyi disekat, HTTPS dipaksa, pengepala keselamatan. Tukar peraturan dalam `cpanel_deploy.sh`, bukan di cPanel.
 
+## v9.66 — Undang-undang: tip + dua templat daripada video (228 templat)
+- `tips.html`: topik baharu `#t-sah` (data-k `sah`): 20 tip undang-undang + kotak arahan AI (`.tp-u`, butang `#tp-sl`, disorok semasa carian). Setiap tip memaut ke `konten-undang-web.html#/perkara/N`. Jumlah 99 tip.
+- `konten-undang-web` "Pagar": penerangan 20 perkara (`perkara/1..20`), `penjana` (notis privasi, pulangan, terma; BM+EN), `kuki`, `kontras`, `undang`, `semak`, `arahan`, `sumber`. Kemajuan dalam localStorage.
+- `shop-seramik` "Jeluk": kedai yang memakai semua 20 perkara. Izin kuki: `VK` (versi), `boleh(j)`, `setKuki`; statistik dan peta mati sebelum izin. `data` = lihat/muat turun/betulkan/padam; padam membuang nama dan emel tetapi menyimpan rekod jualan. Ulasan hanya jika barang ada dalam pesanan. Gambar: `templates/aset/seramik/` daripada `tools/blender/t_seramik.py`.
+- `_dagang.js` (sumber dikongsi): pilihan `DG.notis`, `DG.syarat` (kotak terma wajib), `DG.lepas(d, ruj)`.
+- Fakta undang-undang disemak 2 Jan 2027 (sumber dalam `#/sumber`). Undang-undang berubah: semak semula sebelum mengubah angka.
+- Dijumpai semasa ujian: tulisan gergasi di kaki laman menutup kotak persetujuan (kini `pointer-events:none`); panel kuki lebih tinggi daripada skrin pendek; borang kaki laman melimpah 2px dalam English.
+
 ## v9.65 — `shop-daging`: kedai daging penuh daripada video (226 templat)
 Rujukan: video aplikasi kedai daging (merah pekat, helaian krem bulat, nav bawah dengan bulatan bergerak, mod gelap). Jenama rekaan "Kerat"; nama dan tulisan dalam video TIDAK disalin.
 - Telefon = rupa aplikasi (kepala merah, kategori bulat, sepanduk, `.nb` nav bawah; halaman potongan menyembunyikan nav dan menunjukkan bar berat + Tambah). Komputer = laman web penuh.
@@ -580,7 +588,7 @@ Hosting menghantar CSS dengan max-age 7 hari. `sw.js` menyalin CSS lama dari cac
 ## v9.44 — 10 Tip UX, menu Tips, susunan menu baharu, 8 penomboran, direktori
 - **`tip-ux.html`** (Belajar) dan **`efek.html`** berkongsi enjin `js/tip-ux.js` + `css/tip-ux.css`. `<div class="tux tux-l" data-tux="pulse" data-kata="sebelum|selepas">` = dua kotak + Cuba/Ulang; `class="demo tux tux-1"` = versi Selepas sahaja. `--k` melambatkan demo (3 di Belajar, 1 di Katalog); tip 7 dan 10 sengaja ikut masa sebenar.
 - Entri Katalog: `#e-pulse`, `#e-expand`, `#e-crossfade`, `#e-stage` (Komponen UI), `#e-band` (Scroll), `#e-mask` (menggantikan "Wipe (inset) reveal" lama), dan kategori baharu `#ux` Prinsip UX (`#e-freq`, `#e-fitts`, `#e-hick`, `#e-doherty`). Kod dalam `<pre class="code">` dijalankan satu per satu oleh ujian.
-- **`tips.html`**: 79 tip, 10 topik. Tambah tip = salin satu `<article class="tp-k">`; kemas kini angka dalam tajuk, meta dan `index.html`. Pautan "Sumber" hanya untuk dakwaan yang disemak (Laws of UX, NN/g, web.dev, W3C).
+- **`tips.html`**: 99 tip, 11 topik. Tambah tip = salin satu `<article class="tp-k">`; kemas kini angka dalam tajuk, meta dan `index.html`. Pautan "Sumber" hanya untuk dakwaan yang disemak (Laws of UX, NN/g, web.dev, W3C).
 - **Menu (`MENU` dalam `js/site.js`)**: Mula · Belajar (9 kumpulan) · Katalog (5) · Templat · Tips. Bentuk kumpulan: `[ikon, nama, penerangan, [[href, ikon, nama, penerangan], …]]`. Setiap halaman SEKALI sahaja (kecuali tip-ux); `tip_ux.py` gagal jika ada halaman yang tiada dalam menu atau berulang. "Utama" kini ialah logo. Komputer: kumpulan di kiri, isi di kanan. Telefon: helaian dengan kumpulan boleh dilipat, satu terbuka pada satu masa.
 - Pepijat lama dibaiki: React, Tailwind dan Framer Motion terselit dalam entri lain, jadi tidak pernah muncul dalam menu.
 - `komponen-salin.html`: kategori Penomboran halaman (8 gaya, 29 komponen). Entri asas lama digantikan.

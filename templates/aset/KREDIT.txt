@@ -14,3 +14,4 @@ hotel/kolam, lobi, sofa, perpustakaan, senja, makan, katil, mandi:
 jelajah/turki: "Hot air balloon start in Cappadocia 2014" oleh Wolfgang Moroder, CC BY-SA 3.0, Wikimedia Commons. Saiz dikecilkan.
 
 Foto CC BY-SA: kekalkan kredit jika anda menggunakannya. Lebih baik gantikan dengan foto anda sendiri.
+seramik/: dijana sendiri dengan Blender (tools/blender/t_seramik.py), bebas digunakan.
