@@ -43,13 +43,19 @@ $('#catgrid').innerHTML = cats.map(c => {
 cats.forEach(c => c.querySelector('h2').insertAdjacentHTML('beforeend', `<small data-c></small>`));
 
 /* 4. Tapisan */
-const state = { b: 'all', g: 'all', cat: 'all' };
+const state = { b: 'all', g: 'all', cat: 'all', q: [] };
+/* Carian: nama, penerangan dan kategori. Teks BM disimpan sebelum halaman diterjemah, jadi kedua-dua bahasa boleh dicari. */
+const teksFx = el => [...el.querySelectorAll('.info h4,.info p')].map(x => x.textContent).join(' ') + ' ' + el.closest('.cat').querySelector('h2').textContent;
+const asalFx = new Map(items.map(el => [el, teksFx(el) + ' ' + el.closest('.cat').dataset.name + ' ' + el.dataset.k]));
+const SAMA = { api: 'api fire', hujan: 'hujan salji', air: 'air riak ombak', bintang: 'bintang starfield', muat: 'muat loader spinner skeleton', loading: 'muat loader spinner skeleton', slider: 'slider geser carousel', popup: 'modal popover dialog', zoom: 'zoom zum kanta', glass: 'glass kaca', menu: 'menu nav drawer hamburger', bunyi: 'bunyi muzik piano', glow: 'glow neon cahaya' };
+const padanFx = (el, t) => state.q.every(w => (SAMA[w] || w).split(' ').some(x => new RegExp('(^|[^\\p{L}\\p{N}])' + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'iu').test(t)));
 function apply() {
   let shown = 0;
   items.forEach(el => {
     const ok = (state.b === 'all' || el.dataset.b === state.b) &&
                (state.g === 'all' || el.dataset.g === state.g) &&
-               (state.cat === 'all' || el.closest('.cat').id === state.cat);
+               (state.cat === 'all' || el.closest('.cat').id === state.cat) &&
+               (!state.q.length || padanFx(el, asalFx.get(el) + ' ' + teksFx(el)));
     el.classList.toggle('hide', !ok);
     if (ok) shown++;
   });
@@ -59,7 +65,7 @@ function apply() {
     c.querySelector('[data-c]').textContent = v === t ? `${t} efek` : `${v} daripada ${t} efek`;
   });
   $('#count').innerHTML = `Papar <b>${shown}</b> / ${items.length} efek` +
-    (state.b !== 'all' || state.g !== 'all' || state.cat !== 'all' ? ` · <button class="reset" data-reset>Reset</button>` : '');
+    (state.b !== 'all' || state.g !== 'all' || state.cat !== 'all' || state.q.length ? ` · <button class="reset" data-reset>Reset</button>` : '');
   $('#empty').classList.toggle('show', shown === 0);
   $('#filters').dataset.count = `Papar ${shown} / ${items.length} efek · geser ke tepi untuk tapisan lain`;
 }
@@ -69,9 +75,14 @@ $$('.fg[data-f]').forEach(g => g.addEventListener('click', e => {
   state[g.dataset.f] = btn.dataset.v; apply();
 }));
 sel.addEventListener('change', () => { state.cat = sel.value; apply(); if (sel.value !== 'all') document.getElementById(sel.value).scrollIntoView(); });
+$('#fcari').addEventListener('input', e => {
+  state.q = e.target.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  document.body.classList.toggle('mencari', state.q.length > 0); apply();
+  const atas = $('#catgrid').getBoundingClientRect().bottom + scrollY - 60; if (scrollY > atas) scrollTo({ top: atas, behavior: 'instant' });   // hasil pertama sentiasa kelihatan
+});
 document.addEventListener('click', e => {
   if (!e.target.closest('[data-reset]')) return;
-  Object.assign(state, { b: 'all', g: 'all', cat: 'all' }); sel.value = 'all';
+  Object.assign(state, { b: 'all', g: 'all', cat: 'all', q: [] }); sel.value = 'all'; $('#fcari').value = ''; document.body.classList.remove('mencari');
   $$('.fg[data-f]').forEach(g => $$('.fb', g).forEach(x => x.classList.toggle('on', x.dataset.v === 'all')));
   apply();
 });

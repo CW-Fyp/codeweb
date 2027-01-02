@@ -399,6 +399,12 @@ Pengguna menghantar 5 video; semuanya dibina semula dengan rekaan dan kod sendir
 - Jangan tulis domain sebenar dalam repo awam ini.
 - Keselamatan: blok `# BEGIN katalog` dalam `.htaccess` laman ditulis oleh skrip (baris cPanel dikekalkan): tiada senarai folder, PHP/ini/fail tersembunyi disekat, HTTPS dipaksa, pengepala keselamatan. Tukar peraturan dalam `cpanel_deploy.sh`, bukan di cPanel.
 
+## v9.68 — Carian efek + `biz-arked-retro` "Gegar" (229 templat)
+- `efek.html`: kotak carian `#fcari` (logik dalam `js/main.js`: `state.q`, `padanFx`, sinonim `SAMA`). Mencari nama, penerangan dan kategori dalam BM dan English; tiada animasi; butang Reset turut mengosongkannya.
+- `biz-arked-retro` "Gegar": arked retro, 14 jenis halaman. Syiling fizik di wira (`wira`, `langkah`), 3 permainan (`GM.ular/bata/pong`, dijalankan oleh `konsol`), skor, tempahan (`PK`, `SL`, `sisa` = ketersediaan contoh), tiket + .ics, kurungan 2–16 pemain, makan, kad gores sekali sehari, bilik fizik. Semua gambar ialah sprite piksel dalam teks (`GP`, `MK`, fungsi `pik`).
+- `app-muzik`: muat turun WAV dijadualkan sebar demi sebar (`o.suspend`), 8x lebih laju; dahulu 40–65 s satu lagu.
+- Bunyi mati secara lalai. `prefers-reduced-motion`: syiling terus diam, permainan demo beku.
+
 ## v9.67 — 300 efek (65 baharu, 25 kategori)
 - `efek.html`: 4 kategori baharu: `#fizik` (15, canvas), `#corak` (12, generatif), `#retro` (12), `#bunyi` (5, Web Audio, Web Speech, sensor). Tambahan dalam Teks (4), 3D (6), Gambar (4), Komponen UI (4), CSS Moden (3: `corner-shape`, `sibling-index()`, spring `linear()`).
 - CSS kelas `.q9`–`.q69` di hujung `css/demos.css`; JS di hujung `js/demos.js`. Setiap blok JS mesti bermula dengan `$('...')` elemen demonya sendiri, supaya `efek_penuh.js` boleh memotong kodnya untuk Salin kod penuh dan MCP.

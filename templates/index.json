@@ -1,6 +1,6 @@
 {
  "arahan": "Bila pengguna beri pautan mana-mana templat: hasil akhir sebiji macam asal, tukar maklumat sahaja. Lihat GUNA-TEMPLAT.md.",
- "jumlah": 228,
+ "jumlah": 229,
  "templat": [
   {
    "fail": "penuh-pelancongan",
@@ -1652,6 +1652,28 @@
    "pautan": "https://cw-fyp.github.io/codeweb/templates/shop-seramik.html",
    "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/shop-seramik.html",
    "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/shop-seramik.jpg"
+  },
+  {
+   "fail": "biz-arked-retro",
+   "nama": "Gegar — Arked retro (laman penuh, boleh main)",
+   "kategori": "Perniagaan & Servis",
+   "gaya": "Merah tomato, kuning syiling, huruf padat",
+   "penerangan": "Arked lengkap yang memakai efek fizik dan retro: syiling bergolek yang boleh digegar, tiga permainan dengan papan skor, tempahan sesi, tiket, kurungan pertandingan, kad gores harian dan bilik fizik.",
+   "ciri": [
+    "3 permainan sebenar",
+    "Tempah sesi + tiket",
+    "Kurungan pertandingan",
+    "Kad gores harian"
+   ],
+   "warna": [
+    "#e23d1f",
+    "#fff0d2",
+    "#ffb81c",
+    "#0b6e66"
+   ],
+   "pautan": "https://cw-fyp.github.io/codeweb/templates/biz-arked-retro.html",
+   "asal_raw": "https://raw.githubusercontent.com/CW-Fyp/codeweb/main/templates/biz-arked-retro.html",
+   "thumbnail": "https://cw-fyp.github.io/codeweb/templates/thumbs/biz-arked-retro.jpg"
   },
   {
    "fail": "app-muzik",

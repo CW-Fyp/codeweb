@@ -10,8 +10,11 @@ with sync_playwright() as p:
     b = p.chromium.launch(args=['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--autoplay-policy=no-user-gesture-required'])
     for w in (390, 1280):
         g = b.new_page(viewport={'width': w, 'height': 900}); R = []; g.on('pageerror', lambda e: R.append(str(e)[:150])); g.goto(A + 'efek.html', wait_until='load'); g.wait_for_timeout(500)
-        g.add_style_tag(content='.owl,#owl,[class*=owl],nav.bnav,.filters{display:none!important}')
+        g.add_style_tag(content='.owl,#owl,[class*=owl],nav.bnav{display:none!important}.filters{position:static!important}')
         ok('300 efek', g.locator('article.fx').count() == 300); ok('25 kategori', g.locator('.catcard').count() == 25); ok('id unik', g.evaluate("(()=>{const a=[...document.querySelectorAll('[id]')].map(e=>e.id);return a.length===new Set(a).size})()"), g.evaluate("(()=>{const a=[...document.querySelectorAll('[id]')].map(e=>e.id);return a.filter((x,i)=>a.indexOf(x)!==i)+''})()")); ok('tiada limpahan', g.evaluate('document.documentElement.scrollWidth<=innerWidth'))
+        n_ = lambda: g.locator('.fx:not(.hide)').count()
+        g.fill('#fcari', 'kain'); ok('cari kain', n_() == 1 and 'Kain' in g.locator('.fx:not(.hide) h4').inner_text()); g.fill('#fcari', 'flip 3d'); ok('cari dua kata', n_() == 2); g.fill('#fcari', 'xyzq'); ok('cari kosong', n_() == 0 and g.is_visible('#empty')); g.evaluate("scrollTo(0,0)"); g.fill('#fcari', '(*['); ok('simbol tidak ralat', not R and n_() == 0); g.locator('#empty [data-reset]').click(); ok('reset carian', n_() == 300 and g.input_value('#fcari') == '')
+        g.evaluate('scrollTo(0,20000)'); g.fill('#fcari', 'piano'); g.wait_for_timeout(200); q = g.locator('.fx:not(.hide)').bounding_box(); ok('hasil kelihatan', 0 <= q['y'] < 700, q); g.fill('#fcari', '')
         D = lambda sel: g.locator('.demo', has=g.locator(sel)).first
         def ke(d): d.evaluate("e=>e.scrollIntoView({block:'center',behavior:'instant'})"); g.wait_for_timeout(250); return d
         for c in 'bola kain tali lava kawan hidup riak pasir bandul rumput aliran api kilat zarah spiro pokok voronoi sesat titik bukit poli matahari'.split():
@@ -32,7 +35,7 @@ with sync_playwright() as p:
         for k in 'tik', 'pop', 'siap': g.click(f'.q42 [data-n={k}]')
         ke(D('#bacab')); t = g.inner_text('#bacap'); g.click('#bacab'); g.wait_for_timeout(600); ok('baca serlah', g.locator('#bacap mark').count() == 1); g.wait_for_timeout(4000); ok('baca habis', g.inner_text('#bacap') == t and g.locator('#bacap mark').count() == 0)
         d = ke(D('#condong')); q = d.bounding_box(); g.mouse.move(q['x'] + 12, q['y'] + 12); g.wait_for_timeout(60); ok('condong', '-' in g.evaluate("document.querySelector('#condong i').style.transform")); g.evaluate("window.DeviceOrientationEvent.requestPermission=async()=>'granted'"); g.click('#condongb'); g.wait_for_timeout(100); g.evaluate("dispatchEvent(new DeviceOrientationEvent('deviceorientation',{gamma:30,beta:40,alpha:0}))"); ok('sensor', not g.is_visible('#condongb') and '15px' in g.evaluate("document.querySelector('#condong i').style.transform"))
-        d = ke(D('#gugur')); d.click(); g.wait_for_timeout(700); ok('huruf gugur', g.evaluate("getComputedStyle(document.querySelector('#gugur span')).translate") not in ('none', '0px'))
+        d = ke(D('#gugur')); d.click(); L_ = [g.wait_for_timeout(200) or g.evaluate("getComputedStyle(document.querySelector('#gugur span')).translate") for _ in range(6)]; ok('huruf gugur', any(x not in ('none', '0px') for x in L_), L_)   # demo juga berjalan sendiri setiap 5 saat
         ke(D('#cf')); g.locator('#cf button').nth(4).click(force=True); ok('coverflow', g.evaluate("document.querySelectorAll('#cf button')[4].style.zIndex") == '9')
         ke(D('#sfera')); t = g.evaluate("document.querySelector('#sfera span').style.transform"); g.wait_for_timeout(300); ok('sfera', g.evaluate("document.querySelector('#sfera span').style.transform") != t and g.locator('#sfera span').count() == 18)
         for i in 'foil', 'kanta', 'sinar':
@@ -44,5 +47,7 @@ with sync_playwright() as p:
         ke(D('#tahan')); q = g.locator('#tahan').bounding_box(); g.mouse.move(q['x'] + 40, q['y'] + 25); g.mouse.down(); g.wait_for_timeout(400); g.mouse.up(); g.wait_for_timeout(900); ok('tahan batal', 'ok' not in (g.get_attribute('#tahan', 'class') or '')); g.mouse.down(); g.wait_for_timeout(1250); ok('tahan siap', g.inner_text('#tahan') == '✓'); g.mouse.up(); g.wait_for_timeout(1500); ok('tahan semula', g.inner_text('#tahan') == 'Tahan untuk padam')
         ke(D('#geser')); q = g.locator('#geser button').bounding_box(); g.mouse.move(q['x'] + 25, q['y'] + 25); g.mouse.down(); g.mouse.move(q['x'] + 90, q['y'] + 25, steps=4); g.mouse.up(); ok('geser separuh', g.get_attribute('#geser button', 'aria-valuenow') == '0'); g.mouse.move(q['x'] + 25, q['y'] + 25); g.mouse.down(); g.mouse.move(q['x'] + 190, q['y'] + 25, steps=6); g.mouse.up(); ok('geser siap', 'ok' in g.get_attribute('#geser', 'class')); g.wait_for_timeout(1700)
         ok('ralat JS', not R, R[:4]); g.close()
+    c = b.new_context(viewport={'width': 1280, 'height': 900}, service_workers='block'); c.add_init_script("localStorage.setItem('lang','en')"); g = c.new_page(); g.goto(A + 'efek.html', wait_until='load'); g.wait_for_timeout(2000)
+    for q, nama in (('cloth', 'Cloth in the wind'), ('kain', 'Cloth in the wind')): g.fill('#fcari', q); ok('cari English ' + q, nama in ' '.join(g.locator('.fx:not(.hide) h4').all_inner_texts()))
     b.close()
 print('GAGAL ' + str(bad) if bad else f'efek 300 OK: {n} semakan'); sys.exit(bool(bad))
