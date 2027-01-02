@@ -2,7 +2,7 @@
 
 ## Ringkasan
 Laman statik berbilang page (GitHub Pages + PWA) sebagai katalog peribadi untuk bina website:
-- **Efek & Animasi** — 235 efek dalam 21 kategori, demo hidup, tapis ikut beban / GPU / kategori.
+- **Efek & Animasi** — 300 efek dalam 25 kategori, demo hidup, tapis ikut beban / GPU / kategori.
 - **Reka Bentuk** — 20 gaya visual (pratonton hidup), 16 palet warna, 11 pasangan font, 12 corak susun atur, 8 prinsip.
 - **Teknologi** — 62 teknologi (HTML, CSS, Tailwind, Bootstrap, JS, React, PHP, Python, Java…), tapis ikut jenis & cPanel, perbandingan "butang sama 6 cara", 8 stack disyorkan.
 - **Pustaka Animasi** — 602 demo hidup (termasuk 65 motion graphic dalam `js/pustaka-motion.js`) (keyframes, easing, butang, kad, loader, teks, 188 latar & corak dalam 10 kumpulan termasuk 10 aurora, 11 motif Nusantara (dengan nota) & motif Islamik, 44 mikro-interaksi) + Penjana corak (warna/saiz) + 210 baris rujukan (sifat CSS ikut kos, Tailwind, Bootstrap, JS API, GSAP, Motion, AOS). Tapis ikut kos C/P/L/H + carian.
@@ -398,6 +398,13 @@ Pengguna menghantar 5 video; semuanya dibina semula dengan rekaan dan kod sendir
 - Fail yang dipadam dari repo turut dibuang dari laman; fail lain dalam folder laman tidak disentuh. `<base>` 404 ditukar kepada `/`.
 - Jangan tulis domain sebenar dalam repo awam ini.
 - Keselamatan: blok `# BEGIN katalog` dalam `.htaccess` laman ditulis oleh skrip (baris cPanel dikekalkan): tiada senarai folder, PHP/ini/fail tersembunyi disekat, HTTPS dipaksa, pengepala keselamatan. Tukar peraturan dalam `cpanel_deploy.sh`, bukan di cPanel.
+
+## v9.67 — 300 efek (65 baharu, 25 kategori)
+- `efek.html`: 4 kategori baharu: `#fizik` (15, canvas), `#corak` (12, generatif), `#retro` (12), `#bunyi` (5, Web Audio, Web Speech, sensor). Tambahan dalam Teks (4), 3D (6), Gambar (4), Komponen UI (4), CSS Moden (3: `corner-shape`, `sibling-index()`, spring `linear()`).
+- CSS kelas `.q9`–`.q69` di hujung `css/demos.css`; JS di hujung `js/demos.js`. Setiap blok JS mesti bermula dengan `$('...')` elemen demonya sendiri, supaya `efek_penuh.js` boleh memotong kodnya untuk Salin kod penuh dan MCP.
+- Bunyi hanya bermula selepas ditekan. Kilat sengaja lembut dan paling kerap sekali setiap 2.6 saat.
+- Gambar demo: `img/efek/` (seramik Blender sendiri). Ujian interaksi: `tools/tests/efek300.py`.
+- Dijumpai: `id="tilt"` sudah dipakai oleh demo lama (kini `condong`; ujian menyemak id unik).
 
 ## v9.66 — Undang-undang: tip + dua templat daripada video (228 templat)
 - `tips.html`: topik baharu `#t-sah` (data-k `sah`): 20 tip undang-undang + kotak arahan AI (`.tp-u`, butang `#tp-sl`, disorok semasa carian). Setiap tip memaut ke `konten-undang-web.html#/perkara/N`. Jumlah 99 tip.

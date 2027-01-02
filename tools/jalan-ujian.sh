@@ -64,6 +64,7 @@ dash_tekad_arus
 slaid_kad
 dash_3d
 efek_penuh
+efek300
 suis_bar
 sistem_php
 susun_info

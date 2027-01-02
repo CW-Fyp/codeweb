@@ -1,17 +1,21 @@
-"""Kod penuh 235 efek (js/mcp-data.json) mesti berfungsi sendirian: tiada ralat JS, tidak kosong, rupa sama dengan demo asal. Juga butang Salin kod penuh."""
+"""Kod penuh 300 efek (js/mcp-data.json) mesti berfungsi sendirian: tiada ralat JS, tidak kosong, rupa sama dengan demo asal. Juga butang Salin kod penuh."""
 import json, os, re, sys
 import cv2, numpy as np
 from playwright.sync_api import sync_playwright
 R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')); A = 'http://127.0.0.1:8770/codeweb/'
 D = [x for x in json.load(open(R + '/js/mcp-data.json')) if x['jenis'] == 'efek']; bad = []
 RAWAK = {'Particle network', 'Matrix rain', 'Starfield (terbang angkasa)', 'Salji / hujan', 'Bunga api', 'Gelombang sinus', 'WebGL shader (gradient hidup)', 'SMIL <animate> (morph bentuk)', 'Blur-up (lazy load)',
-         'SVG mask reveal', 'Gradient SVG beranimasi', 'Latar video', 'Tema warna dinamik (satu nilai hue)'}   # rawak, berjalan ikut masa, atau butang ikut fon laman
+         'SVG mask reveal', 'Gradient SVG beranimasi', 'Latar video', 'Tema warna dinamik (satu nilai hue)',
+         'Bola graviti', 'Kain ditiup angin', 'Tali berayun', 'Lampu lava (metaball)', 'Kawanan burung (boids)', 'Game of Life', 'Riak air', 'Pasir jatuh', 'Gelombang bandul', 'Rumput ditiup angin', 'Medan aliran (flow field)', 'Api piksel', 'Kilat bercabang', 'Teks daripada zarah',
+         'Spirograf', 'Pokok fraktal tumbuh', 'Fraktal Julia (WebGL)', 'Jubin Truchet', 'Sel Voronoi', 'Labirin terjana sendiri', 'Titik halftone ikut tetikus', 'Bukit berlapis bergerak', 'Kristal segi tiga (low poly)', 'Plasma ASCII', 'Bunga matahari (sudut emas)',
+         'Papan lapangan terbang (split-flap)', 'Jam tujuh segmen', 'Gambar piksel jadi jelas', 'Visualizer muzik', 'Huruf gugur ke lantai', 'Sfera perkataan 3D', 'Kad foil hologram', 'Kanta pembesar', 'Sinar-X dalam bulatan', 'Jubin terbalik tukar gambar', 'Gambar bawah air'}   # rawak, berjalan ikut masa, atau butang ikut fon laman
 BEKU = "()=>document.getAnimations({subtree:true}).forEach(a=>{try{a.pause();a.currentTime=700}catch(e){}})"
 SOROK = '.demo.tap::after,nav,.bn,.owl,#owl,.filters,.fb-x,[class*=bn-],[class*=hantu]{display:none!important}.off *{animation-play-state:running!important}'
 imej = lambda e: cv2.imdecode(np.frombuffer(e.screenshot(), np.uint8), 1)
 with sync_playwright() as p:
     b = p.chromium.launch(args=['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader']); c = b.new_context(service_workers='block', viewport={'width': 1200, 'height': 900}, permissions=['clipboard-read', 'clipboard-write'])
     g = c.new_page()
+    c.route('https://kataloghtml.unisoc.cc/**', lambda r: r.fulfill(path=p2) if os.path.isfile(p2 := R + '/' + r.request.url.split('.cc/')[1].split('?')[0]) else r.continue_())   # gambar baharu belum live
     for hal, pilih, jangka in (('index.html', '.kc button', 'https://kataloghtml.unisoc.cc/mcp/api'), ('index.html', '.sl', 'button{transition')):
         g.goto(A + hal, wait_until='load'); k = g.locator(pilih).first; asal = k.inner_text(); k.click(); g.wait_for_timeout(300); t = g.evaluate('navigator.clipboard.readText()'); siap = k.inner_text(); g.wait_for_timeout(2000)
         if not t.startswith(jangka) or siap != 'Disalin' or k.inner_text() != asal: bad.append(f'salin {pilih}: {t[:40]} {siap} {k.inner_text()}')

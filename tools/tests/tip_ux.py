@@ -40,7 +40,7 @@ with sync_playwright() as p:
     s = rd('efek.html'); t = rd('tip-ux.html')
     for n, i in enumerate(IDS): ok(f'id="e-{i}"' in s and f'tip-ux.html#tip-{n + 1}"' in s and f'efek.html#e-{i}"' in t, 'pautan ' + i)
     kod = {i: html.unescape(re.search(rf'id="e-{i}".*?<pre class="code">(.*?)</pre>', s, re.S)[1]) for i in IDS}
-    P = buka('efek.html', 390); ok(P.locator('#ux .fx').count() == 4 and P.locator('.cat .cat').count() == 0, 'kategori Prinsip UX'); ok(P.locator('.catcard').count() == 21, '21 kategori')
+    P = buka('efek.html', 390); ok(P.locator('#ux .fx').count() == 4 and P.locator('.cat .cat').count() == 0, 'kategori Prinsip UX'); ok(P.locator('.catcard').count() == 25, '25 kategori')
     P.locator('#e-hick summary').click(); P.locator('#e-hick .copy').click(); P.wait_for_timeout(200); ok(P.evaluate('navigator.clipboard.readText()').strip() == kod['hick'].strip(), 'salin kod')
     P.locator('#e-expand').scroll_into_view_if_needed(); P.locator('#e-expand .tx-k').click(); P.wait_for_timeout(500); ok(P.locator('#e-expand .tux-p').bounding_box()['width'] > 200, 'demo mengecil'); tamat(P)
     UJI = {'pulse': ".simpan|.simpan.ok", 'expand': ".kad|.kad.buka", 'crossfade': ".ikon|.ikon.ok", 'stage': ".pentas button|[aria-pressed=true]", 'hick': "summary|details[open]"}

@@ -95,7 +95,7 @@ window.VF = ((document.currentScript || {}).src || '').match(/\?v=.*|$/)[0]; /* 
     { t: 'Katalog', g: [
       ['✨', 'Efek & animasi', 'Benda yang bergerak', [
         ['pameran.html', '🌌', 'Pameran 3D', '13 karya Blender dan WebGL'],
-        ['efek.html', '✨', 'Efek', '235 efek, ada demo dan kod'],
+        ['efek.html', '✨', 'Efek', '300 efek, ada demo dan kod'],
         ['pustaka.html', '📚', 'Pustaka animasi', '600+ animasi, latar dan corak'],
         ['corak-skrol.html', '📜', 'Corak skrol', '9 cara laman bergerak bila diskrol'],
         ['skrin-memuat.html', '⏳', 'Skrin memuat', '10 loading siap salin'],

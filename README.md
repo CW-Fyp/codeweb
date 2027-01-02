@@ -4,7 +4,7 @@ Kod HTML dan CSS siap salin, template website percuma dan pelajaran bina website
 
 | Page | Isi |
 |---|---|
-| `efek.html` | 235 efek & animasi dalam 21 kategori, demo hidup, tapis ikut beban / GPU / kategori |
+| `efek.html` | 300 efek & animasi dalam 25 kategori, demo hidup, tapis ikut beban / GPU / kategori |
 | `reka-bentuk.html` | 20 gaya reka bentuk, 16 palet warna, 11 pasangan font, 12 corak susun atur |
 | `teknologi.html` | 62 teknologi (HTML, CSS, Tailwind, Bootstrap, JS, React, PHP, Python, Java…) + perbandingan + stack disyorkan |
 | `pameran.html` | Pameran 3D: 13 karya skrin penuh (Blender, Three.js, shader) dengan kod, ZIP dan prompt AI; `belajar-blender.html` mengajar caranya |
